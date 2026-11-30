@@ -4,7 +4,7 @@ ticker: ADI
 company: Analog Devices
 sector: Technology
 held_by: [SMH, SOXX]
-updated: 2026-11-27
+updated: 2026-11-30
 tags: [stock]
 ---
 

@@ -4,18 +4,18 @@ ticker: QQQ
 issuer: Invesco
 aum: $490B
 expense_ratio: 0.18%
-return_ytd: 3.5
-return_1y: 4.6
-data_as_of: 2026-11-25
+return_ytd: 6.3
+return_1y: 6.5
+data_as_of: 2026-11-27
 tags: [etf]
 ---
 
 # QQQ — Invesco QQQ Trust
 
-> [!info] Snapshot (as of Nov 25, 2026)
+> [!info] Snapshot (as of Nov 27, 2026)
 > **Tracks:** Nasdaq-100 (100 largest non-financial Nasdaq companies)  
 > **Issuer:** Invesco · **Assets:** $490B · **Expense ratio:** 0.18%  
-> **Return:** +3.5% this year · +4.6% over 1 year (dividends reinvested)  
+> **Return:** +6.3% this year · +6.5% over 1 year (dividends reinvested)  
 > **Holdings:** 101 stocks · top 10 ≈ 50% of the fund
 
 ## Top 10 holdings
@@ -23,17 +23,17 @@ tags: [etf]
 | # | Stock | Weight |
 |---|---|---|
 | 1 | [[AAPL]] — Apple | 9.4% |
-| 2 | [[NVDA]] — NVIDIA | 6.9% |
-| 3 | [[MSFT]] — Microsoft | 6.7% |
-| 4 | [[GOOGL]] — Alphabet (Google) | 5.7% |
-| 5 | [[AMZN]] — Amazon | 4.9% |
+| 2 | [[MSFT]] — Microsoft | 6.5% |
+| 3 | [[NVDA]] — NVIDIA | 6.5% |
+| 4 | [[GOOGL]] — Alphabet (Google) | 5.5% |
+| 5 | [[AMZN]] — Amazon | 4.8% |
 | 6 | [[MU]] — Micron Technology | 3.6% |
-| 7 | [[TSLA]] — Tesla | 3.5% |
+| 7 | [[TSLA]] — Tesla | 3.6% |
 | 8 | [[AMD]] — Advanced Micro Devices | 3.4% |
-| 9 | [[WMT]] — Walmart | 3.2% |
-| 10 | [[META]] — Meta Platforms | 3.2% |
+| 9 | [[META]] — Meta Platforms | 3.3% |
+| 10 | [[WMT]] — Walmart | 3.2% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 24, 2026 prices.*
+*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. Microsoft (6.54%) edged back ahead of NVIDIA (6.52%), and Meta (3.32%) moved ahead of Walmart (3.17%); [[AVGO]] — Broadcom (2.64%) is #11.*
 
 ## Sector mix
 
@@ -46,6 +46,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-11-30** — Rose 1.10% to $658.15 as tech led the market higher on the last day of November, with the Nasdaq Composite up 1.4%; the fund still ended the month about 4.7% lower and about 13.4% below its Oct 6 record close. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026), [index](https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/))
 - **2026-11-27** — Rose 2.69% to $650.99 in the shortened Black Friday session, led by chip stocks, for a weekly gain of about 7%; the Nasdaq-100 closed up 2.61% at 26,726.39. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026), [index](https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d), [week](https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026))
 - **2026-11-25** — Fell 1.99% to $638.10 on Nov 24 as chip stocks reversed part of Monday's surge, then closed down only 0.65% on Nov 25 after trading as much as about 4.4% lower in the morning. IG estimates the fund lost about $3.2B in the week ended Nov 23, though it still took in about $17.8B from Oct 7 to Nov 23. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026), [Nov 25](https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026), [flows](https://www.ig.com/en-ch/news-and-trade-ideas/tech-sell-off-investor-sentiment-vix-etf-flows-261125))
 - **2026-11-20** — Closed down 5.67% at $608.45 as the Nasdaq-100 ended its worst week since 2020 and the Nasdaq Composite erased its 2026 gain; the fund's year-to-date total return turned slightly negative (about -0.6%). ([source](https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-stocks-plunge-as-ai-trade-unwinds/))

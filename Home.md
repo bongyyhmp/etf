@@ -6,20 +6,20 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 
 | ETF | What it holds | Assets | Fee | This year | 1 year |
 |---|---|---|---|---|---|
-| [[SCHD]] | Dow Jones U.S. Dividend 100 | $112B | 0.06% | +31.8% | +33.7% |
-| [[SOXX]] | NYSE Semiconductor Index | $48B | 0.33% | +27.7% | +35.8% |
-| [[VTV]] | CRSP US Large Cap Value | $189B | 0.04% | +17.5% | +20.0% |
-| [[SMH]] | MVIS US Listed Semiconductor 25 | $75B | 0.35% | +17.3% | +24.6% |
-| [[VGT]] | MSCI US IMI Information Technology 25/50 | $171B | 0.09% | +9.2% | +11.5% |
-| [[XLK]] | Technology Select Sector Index | $124B | 0.08% | +8.6% | +11.7% |
-| [[VTI]] | CRSP US Total Market | $633B | 0.03% | +6.2% | +7.5% |
-| [[IVV]] | S&P 500 | $888B | 0.03% | +6.0% | +7.4% |
-| [[VOO]] | S&P 500 | $939B | 0.03% | +6.0% | +7.4% |
-| [[SPY]] | S&P 500 | $781B | 0.0945% | +5.9% | +7.3% |
-| [[QQQ]] | Nasdaq-100 | $490B | 0.18% | +3.5% | +4.6% |
-| [[VUG]] | CRSP US Large Cap Growth | $198B | 0.04% | -2.4% | -1.7% |
+| [[SOXX]] | NYSE Semiconductor Index | $48B | 0.33% | +33.8% | +38.4% |
+| [[SCHD]] | Dow Jones U.S. Dividend 100 | $112B | 0.06% | +33.2% | +34.5% |
+| [[SMH]] | MVIS US Listed Semiconductor 25 | $75B | 0.35% | +22.2% | +27.0% |
+| [[VTV]] | CRSP US Large Cap Value | $191B | 0.04% | +19.0% | +20.7% |
+| [[VGT]] | MSCI US IMI Information Technology 25/50 | $171B | 0.09% | +12.0% | +13.1% |
+| [[XLK]] | Technology Select Sector Index | $124B | 0.08% | +11.6% | +13.4% |
+| [[VTI]] | CRSP US Total Market | $644B | 0.03% | +8.1% | +8.7% |
+| [[IVV]] | S&P 500 | $888B | 0.03% | +7.7% | +8.4% |
+| [[VOO]] | S&P 500 | $955B | 0.03% | +7.7% | +8.4% |
+| [[SPY]] | S&P 500 | $781B | 0.0945% | +7.6% | +8.3% |
+| [[QQQ]] | Nasdaq-100 | $490B | 0.18% | +6.3% | +6.5% |
+| [[VUG]] | CRSP US Large Cap Growth | $202B | 0.04% | -0.4% | -0.4% |
 
-*Returns as of the Nov 25, 2026 close, the latest the fund data sources show; Friday Nov 27's half-day rally (S&P 500 +1.6%, Nasdaq +2.3%, chip index +4.7%) is not yet reflected. Assets come from fund data that can lag by weeks. Returns include reinvested dividends. Past returns don't predict future ones.*
+*Returns as of the Nov 27, 2026 close, the latest the fund data sources show; Monday Nov 30's gains (S&P 500 +0.6%, Nasdaq +1.4%, chip index +2.7%) are not yet reflected. Assets come from fund data that can lag by weeks. Returns include reinvested dividends. Past returns don't predict future ones.*
 
 ## Stocks held by the most of your ETFs
 
@@ -27,15 +27,16 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 - [[AVGO]] — in 9 ETFs
 - [[AAPL]] — in 8 ETFs
 - [[MSFT]] — in 8 ETFs
-- [[AMD]] — in 6 ETFs
 - [[AMZN]] — in 6 ETFs
 - [[GOOGL]] — in 6 ETFs
 - [[META]] — in 6 ETFs
+- [[MU]] — in 6 ETFs
 - [[TSLA]] — in 6 ETFs
-- [[BRK-B]], [[LLY]] and [[MU]] — in 5 ETFs each
+- [[AMD]], [[BRK-B]] and [[LLY]] — in 5 ETFs each
 
 ## Market scans
 
+- [[2026-11-30 Market Scan]]
 - [[2026-11-27 Market Scan]]
 - [[2026-11-26 Market Scan]]
 - [[2026-11-25 Market Scan]]

@@ -4,7 +4,7 @@ ticker: AMGN
 company: Amgen
 sector: Healthcare
 held_by: [SCHD]
-updated: 2026-11-27
+updated: 2026-11-30
 tags: [stock]
 ---
 

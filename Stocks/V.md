@@ -4,7 +4,7 @@ ticker: V
 company: Visa
 sector: Financials
 held_by: [VUG]
-updated: 2026-11-27
+updated: 2026-11-30
 tags: [stock]
 ---
 
@@ -22,6 +22,8 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 ## Recent news
 
+- **2026-11-30** — A Zacks analyst-blog piece said Visa's Canadian holiday survey (54% deal-hunting, about 1 in 4 expecting to buy from foreign sellers) and fiscal Q4 cross-border volume growth of 14% position it to benefit from holiday spending shifts, but kept a Rank #3 (Hold) on a ~27.7x forward P/E vs. ~18.6x for the industry; JournalArta put Friday's close at $429.56 (+1.22%, +6.8% over five days). No Monday close was found; the S&P 500 rose 0.65%. ([source](https://www.zacks.com/stock/news/3037003/the-zacks-analyst-blog-highlights-visa-mastercard-and-american-express), [JournalArta](https://journalarta.com/en/2026/11/30/us-stocks-to-watch-today-hd-visa-ma-and-more-november-30-2026), [market](https://www.foxbusiness.com/markets/stocks-11-30-2026))
+- **2026-11-28** — Visa rolled out its first global brand refresh since 2021, designed by Base Design: a stand-alone "V" symbol, a graphic built from the original logo's bands and a new Visa Sans typeface, extending to sonic and motion branding. ([source](https://finance.yahoo.com/media-advertising/articles/visa-just-got-first-brand-110000803.html))
 - **2026-11-27** — Visa was quoted near $425.90 (+0.38%) early Friday, above its 7-, 20- and 50-day averages, per a Blockchain.News technical note (close not found; the S&P 500 rose 1.60% in the shortened session); it put consensus at Strong Buy across 41 analysts with an average target of $454.10 (StockAnalysis) and listed targets from Bernstein ($486), Citi ($490), Truist ($470) and Cantor Fitzgerald ($500). ([source](https://blockchain.news/news/20261127-price-prediction-v-visa-holds-above-short-term-averages), [market](https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/))
 - **2026-11-27** — Holiday card-spending backdrop: Adobe Analytics put U.S. Thanksgiving Day online spending at a record $7.1B, up 10.4% from a year earlier, and projected $12.9B for Black Friday (+9.2%); the report did not break out card networks. ([source](https://finchannel.com/black-friday-starts-after-7-1-billion-thanksgiving-online-spend/143244/american-business-trends/2026/11/))
 - **2026-11-26** — Entered [[VUG]]'s top 10 holdings at about 2.1% (ChartRow estimate at Nov 25 prices), edging past AMD. ([source](https://chartrow.com/quote/vug/holdings))
@@ -36,5 +38,5 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 ## Bull case / bear case
 
-- **Bull:** Supporters cite the fiscal Q4 beat with revenue up 13% and steady spending across travel, retail and dining, a Strong Buy/Buy consensus with average targets of roughly $445-454 (MarketBeat, StockAnalysis), Wedbush's new Outperform ($487) and Street-high targets up to $500 (Cantor), record holiday online spending (Adobe) and fading momentum for the Credit Card Competition Act after a key sponsor's defeat (Constantine LLP).
-- **Bear:** Risks cited include the pending DOJ lawsuit alleging a debit-card monopoly (Visa denies it; no trial date yet, Payments Dive), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat), and short-term technicals that Blockchain.News called mixed rather than trending.
+- **Bull:** Supporters cite the fiscal Q4 beat with revenue up 13%, payments volume up 9% and cross-border volume up 14%, a Strong Buy/Buy consensus with average targets of roughly $445-454 (MarketBeat, StockAnalysis), Wedbush's new Outperform ($487) and targets up to $500 (Cantor), a five-day gain of about 6.8% to $429.56 by Nov 27 (JournalArta), record holiday online spending (Adobe) and fading momentum for the Credit Card Competition Act (Constantine LLP).
+- **Bear:** Risks cited include a premium valuation near 27.7x forward earnings vs. ~18.6x for the industry that keeps Zacks at Hold, the pending DOJ debit-monopoly lawsuit (Visa denies it; no trial date yet, Payments Dive), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat), and technicals that JournalArta says are nearing resistance around $437.

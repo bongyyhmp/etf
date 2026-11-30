@@ -4,36 +4,36 @@ ticker: SMH
 issuer: VanEck
 aum: $75B
 expense_ratio: 0.35%
-return_ytd: 17.3
-return_1y: 24.6
-data_as_of: 2026-11-25
+return_ytd: 22.2
+return_1y: 27.0
+data_as_of: 2026-11-27
 tags: [etf]
 ---
 
 # SMH — VanEck Semiconductor ETF
 
-> [!info] Snapshot (as of Nov 25, 2026)
+> [!info] Snapshot (as of Nov 27, 2026)
 > **Tracks:** MVIS US Listed Semiconductor 25  
 > **Issuer:** VanEck · **Assets:** $75B · **Expense ratio:** 0.35%  
-> **Return:** +17.3% this year · +24.6% over 1 year (dividends reinvested)  
+> **Return:** +22.2% this year · +27.0% over 1 year (dividends reinvested)  
 > **Holdings:** 25 stocks · top 10 ≈ 69% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[NVDA]] — NVIDIA | 18.2% |
-| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 10.0% |
+| 1 | [[NVDA]] — NVIDIA | 17.7% |
+| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.9% |
 | 3 | [[AVGO]] — Broadcom | 6.4% |
-| 4 | [[TXN]] — Texas Instruments | 6.3% |
-| 5 | [[AMD]] — Advanced Micro Devices | 5.3% |
-| 6 | [[QCOM]] — Qualcomm | 4.9% |
+| 4 | [[TXN]] — Texas Instruments | 6.4% |
+| 5 | [[AMD]] — Advanced Micro Devices | 5.4% |
+| 6 | [[QCOM]] — Qualcomm | 5.0% |
 | 7 | [[ADI]] — Analog Devices | 4.9% |
-| 8 | [[ASML]] — ASML Holding | 4.6% |
-| 9 | [[KLAC]] — KLA | 4.5% |
-| 10 | [[AMAT]] — Applied Materials | 4.1% |
+| 8 | [[KLAC]] — KLA | 4.5% |
+| 9 | [[ASML]] — ASML Holding | 4.5% |
+| 10 | [[MU]] — Micron Technology | 4.1% |
 
-*Holdings from the fund's Sep 30, 2026 SEC filing; weights estimated at Nov 25, 2026 prices. On this list KLA (4.5%) is in the top 10 and Micron (4.0%) is #11.*
+*Holdings from the fund's Sep 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. After Micron's Nov 27 jump it (4.1%) moved into the top 10, and [[AMAT]] — Applied Materials (4.05%) slipped to #11, just ahead of SK hynix ADRs (3.95%).*
 
 ## Sector mix
 
@@ -41,6 +41,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-11-30** — Chip stocks extended their rebound into month-end, led by memory makers: holding SK hynix's US shares rose 6.7% and Micron led chip gains, while Broadcom also rose after Morgan Stanley swapped Nvidia for Broadcom as its top chip pick. Going into the session the fund was down 15.8% for November after a 14.2% drop in October, and 247 Wall St. noted the PHLX Semiconductor Index needed a 4.7% gain to avoid back-to-back double-digit monthly losses for the first time since 2008. ([source](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html), [stocks](https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026), [month](https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/))
 - **2026-11-27** — Rebounded 4.17% to $440.06 in the shortened Black Friday session, capping a week up about 10%, as the PHLX Semiconductor Index jumped 4.69% with all 30 of its members higher. Holdings Micron (+7.6%), AMD (+4.6%) and Broadcom (+3.8%) led, while top holding Nvidia added only 0.8% amid reports it paused some server shipments to four Southeast Asian countries. ([source](https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026), [stocks](https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d), [chip index](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey))
 - **2026-11-25** — Gave back much of Monday's rally (sparked by Nvidia reinstating Jensen Huang as CEO) on Nov 24: ChartRow's Nov 24 close puts the fund's year-to-date total return at 18.5%, down from 27.8% a day earlier, implying a one-day drop of roughly 7%. Holdings Analog Devices (-17.4%), Micron (-11.0%), AMD (-8.9%), Nvidia (-5.9%) and Broadcom (-4.0%) all fell. On Nov 25 Nvidia slid another 3.9% and Micron 4.5%, while AMD (-1.8%) and Broadcom (about flat) held up better as the market recovered most of a sharp morning drop. IG estimates the fund took in about $4.6B from Oct 7 to Nov 23. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026), [Nov 25](https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026), [returns](https://chartrow.com/lists/biggest-etfs), [flows](https://www.ig.com/en-ch/news-and-trade-ideas/tech-sell-off-investor-sentiment-vix-etf-flows-261125))
 - **2026-11-20** — Closed out a week down roughly 17-18%, per Yahoo Finance, which put Friday's drop at close to 8%; ChartRow's closing data show a 10.6% fall to $400.06. Top holding Nvidia closed down about 14% at $125.53 and Broadcom about 12%. ([source](https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-ends-worst-week-013025833.html), [close](https://chartrow.com/quote/smh), [stocks](https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-stocks-plunge-as-ai-trade-unwinds/))

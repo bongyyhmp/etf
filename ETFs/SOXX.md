@@ -4,36 +4,36 @@ ticker: SOXX
 issuer: BlackRock iShares
 aum: $48B
 expense_ratio: 0.33%
-return_ytd: 27.7
-return_1y: 35.8
-data_as_of: 2026-11-25
+return_ytd: 33.8
+return_1y: 38.4
+data_as_of: 2026-11-27
 tags: [etf]
 ---
 
 # SOXX — iShares Semiconductor ETF
 
-> [!info] Snapshot (as of Nov 25, 2026)
+> [!info] Snapshot (as of Nov 27, 2026)
 > **Tracks:** NYSE Semiconductor Index (30 US-listed chip companies)  
 > **Issuer:** BlackRock iShares · **Assets:** $48B · **Expense ratio:** 0.33%  
-> **Return:** +27.7% this year · +35.8% over 1 year (dividends reinvested)  
-> **Holdings:** 30 stocks · top 10 ≈ 61% of the fund
+> **Return:** +33.8% this year · +38.4% over 1 year (dividends reinvested)  
+> **Holdings:** 30 stocks · top 10 ≈ 60% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AMD]] — Advanced Micro Devices | 9.3% |
-| 2 | [[NVDA]] — NVIDIA | 8.4% |
-| 3 | [[AVGO]] — Broadcom | 8.0% |
-| 4 | [[MU]] — Micron Technology | 7.3% |
+| 1 | [[AMD]] — Advanced Micro Devices | 9.2% |
+| 2 | [[NVDA]] — NVIDIA | 8.1% |
+| 3 | [[AVGO]] — Broadcom | 7.9% |
+| 4 | [[MU]] — Micron Technology | 7.5% |
 | 5 | [[TXN]] — Texas Instruments | 5.2% |
-| 6 | [[TSM]] — Taiwan Semiconductor (TSMC) | 5.1% |
+| 6 | [[TSM]] — Taiwan Semiconductor (TSMC) | 5.0% |
 | 7 | [[ADI]] — Analog Devices | 4.7% |
-| 8 | [[NXPI]] — NXP Semiconductors | 4.5% |
+| 8 | [[NXPI]] — NXP Semiconductors | 4.4% |
 | 9 | [[MPWR]] — Monolithic Power Systems | 4.2% |
 | 10 | [[KLAC]] — KLA | 4.1% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 25, 2026 prices. In these estimates KLA (4.11%) moved into the top 10 and [[AMAT]] — Applied Materials (4.02%) slipped to #11.*
+*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. KLA (4.12%) holds the #10 spot ahead of [[INTC]] — Intel (4.04%) and [[QCOM]] — Qualcomm (3.98%); [[AMAT]] — Applied Materials is no longer among the top 12.*
 
 ## Sector mix
 
@@ -41,6 +41,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-11-30** — Chip stocks extended their rebound into month-end, led by memory makers, with holding Micron leading chip gains and Broadcom rising after Morgan Stanley swapped Nvidia for Broadcom as its top chip pick. Going into the session the fund was down 14.7% for November after a 17.1% drop in October, and 247 Wall St. noted the PHLX Semiconductor Index needed a 4.7% gain to avoid back-to-back double-digit monthly losses for the first time since 2008. ([source](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html), [stocks](https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026), [month](https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/))
 - **2026-11-27** — Chip stocks rallied in the shortened Black Friday session, with the PHLX Semiconductor Index up 4.69% and all 30 of its members higher; the fund finished the holiday week up about 8.7%. Holdings Micron (+7.6%), AMD (+4.6%) and Broadcom (+3.8%) led, while Nvidia added only 0.8% amid reports it paused some server shipments to four Southeast Asian countries. ([source](https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026), [stocks](https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d), [chip index](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey))
 - **2026-11-25** — Gave back much of Monday's rally (sparked by Nvidia reinstating Jensen Huang as CEO) on Nov 24: ChartRow's Nov 24 close puts the fund's year-to-date total return at 28.4%, down from 39.9% a day earlier, implying a one-day drop of roughly 8%. Holdings Analog Devices (-17.4%), Micron (-11.0%), AMD (-8.9%), Intel (-8.2%), Nvidia (-5.9%) and Broadcom (-4.0%) all fell. On Nov 25 Nvidia slid another 3.9% and Micron 4.5%, while top holding AMD (-1.8%) and Broadcom (about flat) held up better as the market recovered most of a sharp morning drop. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026), [Nov 25](https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026), [returns](https://chartrow.com/lists/biggest-etfs))
 - **2026-11-20** — Closed out a week down roughly 17-18%, per Yahoo Finance, which put Friday's drop at close to 8%; ChartRow's year-to-date figures imply a steeper one-day fall of about 10-11%. Holdings Nvidia (about -14%) and Broadcom (about -12%) were among the hardest hit. ([source](https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-ends-worst-week-013025833.html), [stocks](https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-stocks-plunge-as-ai-trade-unwinds/))

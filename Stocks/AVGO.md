@@ -4,7 +4,7 @@ ticker: AVGO
 company: Broadcom
 sector: Technology
 held_by: [SOXX, SMH, XLK, VGT, VUG, IVV, SPY, VOO, VTI]
-updated: 2026-11-27
+updated: 2026-11-30
 tags: [stock]
 ---
 
@@ -30,6 +30,8 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 
 ## Recent news
 
+- **2026-11-30** — Broadcom closed up 3.8% at $324.30, extending the chip rebound as the SOX rose 2.74%, after trading as high as about $328 midday; it finished November nearly flat (-0.5%), far better than Nvidia's 25.5% drop. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [Investing.com](https://www.investing.com/analysis/broadcom-stock-gains-as-ai-investment-rotates-away-from-nvidia-200692574))
+- **2026-11-30** — An Investing.com analysis said a major brokerage's semiconductor ranking named Broadcom its top pick with a $505 target, replacing Nvidia (which kept an overweight rating), and framed the gain as rotation within AI toward custom silicon and networking; it cited a consensus target near $525 with 49 buy-rated analysts, 2 holds and no sells. ([source](https://www.investing.com/analysis/broadcom-stock-gains-as-ai-investment-rotates-away-from-nvidia-200692574))
 - **2026-11-27** — Broadcom rose about 3% in the shortened session (Anadolu put the gain at 3.1%; it was at $309.44, up 2.85%, mid-morning) as chip stocks rebounded and the Philadelphia chip index gained 4.69%; no company-specific news was reported. ([source](https://www.aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642)) ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey))
 - **2026-11-25** — Broadcom closed nearly flat (-0.1%) at $300.86 after sliding as much as 7.7% intraday, as chip stocks recovered most of an early selloff on hot PCE inflation and reported tariff plans; JKN's mid-session tally had it down 4.6% near $287 and found no company-specific catalyst. ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/)) ([source](https://news.jkn.co.kr/editions/english/post/1123112))
 - **2026-11-24** — Broadcom finished down 3.98% in Stock Titan's closing tally as AI chip stocks retreated; GuruFocus, which quoted it at $301.08 midmorning, said Ming-Chi Kuo's unconfirmed report of a possible ~20% cut in Google's 2027 TPU 8i orders still clouds the outlook, while putting its GF Value near $458. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026)) ([source](https://www.tradingview.com/news/gurufocus:c5ba9cb4f094b:0-broadcom-stocks-fall-3-98-as-google-tpu-order-report-clouds-ai-outlook/))
@@ -40,8 +42,6 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 - **2026-11-19** — Broadcom rose about 3% before the open as Anthropic's record IPO lifted chip stocks worldwide, then reversed with the AI trade and was down about 2.3% in mid-afternoon as Anthropic slid from its $111.50 opening price (Broadcom's closing figure not found); CNBC described Broadcom as one of the market's Anthropic proxies. ([source](https://www.investing.com/news/stock-market-news/global-chip-stocks-rally-as-anthropics-record-ipo-boosts-confidence-in-ai-trade-5038371)) ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026))
 - **2026-11-18** — Broadcom rose 3.6% to $354.05 the day after Nvidia's report, outperforming as investors favored makers of Nvidia alternatives and networking gear while Nvidia fell 2.9%. ([source](https://www.techi.com/nvidia-stock-falls-day-after-earnings-ten-report-record/))
 - **2026-11-18** — Futurum analyst Rolf Bulk said Broadcom, as a custom AI-chip supplier, and AMD could catch up materially during Nvidia's leadership transition; interim Nvidia CEO Colette Kress rejected the view that hyperscaler chips are eroding Nvidia's position. ([source](https://www.tradingview.com/news/benzinga:d8d1b376d094b:0-why-is-broadcom-stock-gaining-wednesday/))
-- **2026-11-18** — Anthropic priced its IPO at $83 a share, above the $70-78 range, with Nasdaq trading as ANT expected Thursday, per a Reuters source; Broadcom has a $1B allotment in the concurrent private placement. ([source](https://www.marketscreener.com/news/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says-ce785edddc80f624))
-- **2026-11-17** — Broadcom rose 2.46% to $341.60 per Investing.com's closing quotes, gaining while the S&P 500 fell about 1% and the Dow 1.6%. ([source](https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-164-5034091))
 
 ## Coming up
 
@@ -49,5 +49,5 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 
 ## Bull case / bear case
 
-- **Bull:** Goldman Sachs (Buy, $460) names Broadcom a top pick, Benzinga cites a Buy consensus near $508 and GuruFocus sees its GF Value (~$458) well above the share price; supporters point to AI semiconductor revenue up 221% to $16.7B in fiscal Q3 with a ~$21.7B fiscal Q4 guide, its Anthropic stake, and Kuo's own caveat that Google's TPU plans are not final.
-- **Bear:** Kuo's report that Google may cut 2027 TPU 8i shipments by about 20% in favor of MediaTek has kept Broadcom lagging (up ~3% on Nov. 23, down ~4% on Nov. 24), sharpening customer-concentration worries; Rothschild & Co Redburn (Neutral, $398) and William Blair flag valuation (GuruFocus estimates ~10x forward sales), and coverage cites Anthropic-related lending exposure, a ~73% gross-margin guide, VMware friction and export rules ahead of Dec. 9 results.
+- **Bull:** Goldman Sachs (Buy, $460) and, per Investing.com, another brokerage ($505 top pick replacing Nvidia) favor Broadcom, with a consensus target near $525 (49 buys, 2 holds) and GuruFocus's GF Value (~$458) well above the share price; supporters point to AI semiconductor revenue up 221% to $16.7B in fiscal Q3, a ~$21.7B fiscal Q4 AI guide, a $115B fiscal 2027 AI revenue outlook and $179B backlog, rotation toward custom silicon, its Anthropic stake, and Kuo's caveat that Google's TPU plans are not final.
+- **Bear:** Kuo's report that Google may cut 2027 TPU 8i shipments by about 20% in favor of MediaTek sharpens customer-concentration worries; Rothschild & Co Redburn (Neutral, $398) and William Blair flag valuation (GuruFocus estimates ~10x forward sales), and coverage cites large Anthropic exposure (a loan facility of up to $42B and lease backstops of up to $43B, per Investing.com), reliance on OpenAI and Anthropic, a ~73% gross-margin guide, VMware friction and export rules, with the stock still about a third below its June high ahead of Dec. 9 results.
