@@ -4,7 +4,7 @@ ticker: KLAC
 company: KLA
 sector: Technology
 held_by: [SMH, SOXX]
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [stock]
 ---
 
@@ -23,6 +23,7 @@ Sells inspection and measurement equipment that chipmakers use to find defects a
 
 ## Recent news
 
+- **2026-12-01** — KLA rose 3.81% to $151.53 around 2 p.m. ET, per Finexus, after management told the UBS Global Technology and AI Conference that 2027 wafer-fab equipment spending should exceed $200B (vs. mid-$150B for 2026), with a strong, growing backlog and some customer talks now about 2028 deliveries; its quarterly dividend was also paid Dec. 1. ([source](https://api.finexus.net/api/news/earnings/131064/html))
 - **2026-11-30** — KLA rose 3.32% to $145.54 by 10:30 a.m. ET (S&P 500 +0.22% at the time), per Finexus, which cited AI and high-bandwidth-memory tool demand and an early recovery across wafer-fab equipment makers after the November selloff; peer Lam Research jumped 4.76% (JournalArta) after Morgan Stanley strategist Mike Wilson added it to his fresh-money buy list. A closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/130608/html)) ([source](https://journalarta.com/en/2026/11/30/lam-research-shares-jump-4-76-in-monday-trading/)) ([source](https://www.roic.ai/news/morgan-stanleys-wilson-says-correction-is-over-unveils-10-fresh-money-buys-11-30-2026))
 - **2026-11-27** — KLA rose 5.19% to $141.16 near the 1 p.m. ET early close (Finexus, 1:08 p.m.), after about +4.9% premarket; Finexus attributed the premarket move to an Evercore ISI upgrade to Outperform with a higher target (analyst and figure not given) citing KLA's yield-management role at 2nm and 1.4nm, and also cited Senate bill S.5809 to extend the CHIPS investment tax credit five years and a new ~200,000-share Utah Retirement Systems stake. ([source](https://api.finexus.net/api/news/earnings/130154/html)) ([source](https://api.finexus.net/api/news/earnings/129969/html))
 - **2026-11-25** — KLA held up better than other equipment names in the afternoon, down about 0.6% at $132.88 per 24/7 Wall St. (versus Applied -6% and Lam -7%), after a steeper early drop (a GuruFocus headline cited -6.72%); a confirmed close was not found, and 24/7 Wall St. tied the group's weakness to the proposed MATCH Act's China tool curbs, noting KLA had said its China revenue would come down in Q4. ([source](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/)) ([source](https://www.gurufocus.com/news/9220419/kla-stocks-fall-672-as-equipment-selloff-spreads-to-process-control))
@@ -34,14 +35,12 @@ Sells inspection and measurement equipment that chipmakers use to find defects a
 - **2026-11-18** — Shares edged up about 0.2% to roughly $144.83 in regular trading and slipped about 0.3% after hours, per StockMarketWatch (data may be delayed); Nvidia, whose AI build-out drives leading-edge capex, closed down about 2.9% despite its beat, with its guide assuming no China data-center chip sales. ([source](https://stockmarketwatch.com/indices/sp500/today))
 - **2026-11-17** — Shares edged up about 0.3% to roughly $144.44 in regular trading on a down day for the major indexes, then rose about 1.8% after hours following Nvidia's report, per StockMarketWatch's index quote page (data may be delayed). ([source](https://stockmarketwatch.com/indices/sp500/today))
 - **2026-11-17** — Nvidia, whose AI-chip demand drives much of the leading-edge capex KLA's tools serve, reported after the close: EPS of $2.68 vs. $2.47 expected, revenue of $115.8B vs. $108.8B, and a Q4 revenue guide of $130B (±3%); its shares were up about 1.6% after hours, per Kiplinger. ([source](https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026))
-- **2026-11-16** — Shares fell 5.25% ($7.99) to close at $144.10 as chip-equipment stocks slid again; JKN found no KLA-specific catalyst and cited profit-taking, capex-cycle sensitivity and valuation multiples. ([source](https://news.jkn.co.kr/editions/english/post/1099798))
 
 ## Coming up
 
-- **2026-12-01** — dividend payment date
 - **January 2027** — Fiscal Q2 earnings (expected per Trefis; date not yet announced)
 
 ## Bull case / bear case
 
-- **Bull:** Trefis cites accelerating sales tied to leading-edge AI chips and advanced packaging (September-quarter revenue up about 29% to $4.14B, December quarter guided to about $4.7B), roughly 12-month lead times and its best operating margin since 2017 (45%); S&P Global upgraded its credit rating to A, the new Singapore expansion adds packaging and silicon-photonics capacity, Finexus reported an Evercore ISI upgrade to Outperform on Nov. 27 alongside a proposed CHIPS tax-credit extension, and Morgan Stanley's strategist turned bullish on chip stocks on Nov. 30.
-- **Bear:** The stock swings with AI-spending sentiment (roughly -9% to -10% on Nov. 20, +14% on Nov. 23, -7% to -8% on Nov. 24, about +5% on Nov. 27 and +3% early on Nov. 30); Finexus noted it was still about 20% below its Oct. 28 post-earnings level, Trefis notes high memory costs, some customers delaying deliveries until fabs are ready, a gross margin (61.9%) flat for five quarters and a valuation near 38x trailing earnings, GuruFocus puts its GF Value below the share price, and 24/7 Wall St. flags MATCH Act risk to China sales.
+- **Bull:** Trefis cites accelerating sales tied to leading-edge AI chips and advanced packaging (September-quarter revenue +29% to $4.14B, December quarter guided near $4.7B) and a 45% operating margin; management sees 2027 WFE above $200B with backlog extending into 2028, process-control intensity rising at sub-2nm and gate-all-around, an Evercore ISI upgrade (Nov. 27), S&P's upgrade to A and the new Singapore expansion.
+- **Bear:** The stock swings with AI-spending sentiment (roughly -9% Nov. 20, +14% Nov. 23, -7% Nov. 24, then gains into December) and remains below its late-October level; Trefis notes high memory costs, some customers delaying deliveries, flat gross margin and ~38x trailing earnings, GuruFocus puts its GF Value below the price, and 24/7 Wall St. flags MATCH Act risk to China sales.

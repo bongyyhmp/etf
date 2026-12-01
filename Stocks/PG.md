@@ -4,7 +4,7 @@ ticker: PG
 company: Procter & Gamble
 sector: Consumer Staples
 held_by: [SCHD, VTV]
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [stock]
 ---
 

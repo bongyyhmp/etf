@@ -19,7 +19,7 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 | [[QQQ]] | Nasdaq-100 | $490B | 0.18% | +6.3% | +6.5% |
 | [[VUG]] | CRSP US Large Cap Growth | $202B | 0.04% | -0.4% | -0.4% |
 
-*Returns as of the Nov 27, 2026 close, the latest the fund data sources show; Monday Nov 30's gains (S&P 500 +0.6%, Nasdaq +1.4%, chip index +2.7%) are not yet reflected. Assets come from fund data that can lag by weeks. Returns include reinvested dividends. Past returns don't predict future ones.*
+*Returns as of the Nov 27, 2026 close, the latest the fund data sources show; Monday Nov 30's gains (S&P 500 +0.6%, Nasdaq +1.4%, chip index +2.7%) are not yet reflected, nor are Tuesday Dec 1's (S&P 500 +0.8%, Nasdaq +1.3%, chip index +4.7%) — fund data couldn't be refreshed in the Dec 1 update. Assets come from fund data that can lag by weeks. Returns include reinvested dividends. Past returns don't predict future ones.*
 
 ## Stocks held by the most of your ETFs
 
@@ -36,6 +36,7 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 
 ## Market scans
 
+- [[2026-12-01 Market Scan]]
 - [[2026-11-30 Market Scan]]
 - [[2026-11-27 Market Scan]]
 - [[2026-11-26 Market Scan]]

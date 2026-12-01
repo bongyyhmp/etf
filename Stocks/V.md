@@ -4,7 +4,7 @@ ticker: V
 company: Visa
 sector: Financials
 held_by: [VUG]
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [stock]
 ---
 
@@ -22,6 +22,7 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 ## Recent news
 
+- **2026-12-01** — Visa completed its $2.4B all-cash purchase of BioCatch, whose behavioral-biometrics fraud tools serve more than 400 financial institutions, folding it into Value-Added Services (PYMNTS); Guggenheim started coverage at Neutral with no target given (Ad-hoc News), and shares opened at $429.85, per MarketBeat, which puts consensus at Buy with an average target near $444.60. CFO Chris Suh was scheduled at UBS's tech and AI conference (company notice). No close was found; the S&P 500 rose 0.81%. ([source](https://www.pymnts.com/news/acquiring/2026/visa-acquires-biocatch-to-enhance-fraud-detection/), [Guggenheim](https://www.ad-hoc-news.de/boerse/news/corporate-news/visa-stock-guggenheim-starts-coverage-with-neutral-rating/70572845), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-visa-nyse-v-stock-picked-up-by-analysts-at-guggenheim-2026-12-01/), [events](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22871.html), [market](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html))
 - **2026-11-30** — A Zacks analyst-blog piece said Visa's Canadian holiday survey (54% deal-hunting, about 1 in 4 expecting to buy from foreign sellers) and fiscal Q4 cross-border volume growth of 14% position it to benefit from holiday spending shifts, but kept a Rank #3 (Hold) on a ~27.7x forward P/E vs. ~18.6x for the industry; JournalArta put Friday's close at $429.56 (+1.22%, +6.8% over five days). No Monday close was found; the S&P 500 rose 0.65%. ([source](https://www.zacks.com/stock/news/3037003/the-zacks-analyst-blog-highlights-visa-mastercard-and-american-express), [JournalArta](https://journalarta.com/en/2026/11/30/us-stocks-to-watch-today-hd-visa-ma-and-more-november-30-2026), [market](https://www.foxbusiness.com/markets/stocks-11-30-2026))
 - **2026-11-28** — Visa rolled out its first global brand refresh since 2021, designed by Base Design: a stand-alone "V" symbol, a graphic built from the original logo's bands and a new Visa Sans typeface, extending to sonic and motion branding. ([source](https://finance.yahoo.com/media-advertising/articles/visa-just-got-first-brand-110000803.html))
 - **2026-11-27** — Visa was quoted near $425.90 (+0.38%) early Friday, above its 7-, 20- and 50-day averages, per a Blockchain.News technical note (close not found; the S&P 500 rose 1.60% in the shortened session); it put consensus at Strong Buy across 41 analysts with an average target of $454.10 (StockAnalysis) and listed targets from Bernstein ($486), Citi ($490), Truist ($470) and Cantor Fitzgerald ($500). ([source](https://blockchain.news/news/20261127-price-prediction-v-visa-holds-above-short-term-averages), [market](https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/))
@@ -33,10 +34,11 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 ## Coming up
 
+- **2026-12-08** — CEO Ryan McInerney at the Wells Fargo TMT Summit, 8:00 a.m. PT (webcast; company notice)
 - Fiscal Q1 2027 earnings: date not yet announced (Visa usually reports in late January)
 - DOJ debit-monopolization lawsuit (filed Sept 2024, S.D.N.Y.): no trial date set; scheduling disputes pointed to a trial no earlier than late 2027 (Payments Dive, Jan 2026)
 
 ## Bull case / bear case
 
-- **Bull:** Supporters cite the fiscal Q4 beat with revenue up 13%, payments volume up 9% and cross-border volume up 14%, a Strong Buy/Buy consensus with average targets of roughly $445-454 (MarketBeat, StockAnalysis), Wedbush's new Outperform ($487) and targets up to $500 (Cantor), a five-day gain of about 6.8% to $429.56 by Nov 27 (JournalArta), record holiday online spending (Adobe) and fading momentum for the Credit Card Competition Act (Constantine LLP).
-- **Bear:** Risks cited include a premium valuation near 27.7x forward earnings vs. ~18.6x for the industry that keeps Zacks at Hold, the pending DOJ debit-monopoly lawsuit (Visa denies it; no trial date yet, Payments Dive), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat), and technicals that JournalArta says are nearing resistance around $437.
+- **Bull:** Supporters cite the fiscal Q4 beat with revenue up 13% and cross-border volume up 14%, a Buy/Strong Buy consensus with average targets of roughly $445-454 (MarketBeat, StockAnalysis), Wedbush's Outperform ($487) and targets up to $500 (Cantor), the completed $2.4B BioCatch deal expanding fraud-prevention services (PYMNTS), record holiday online spending (Adobe) and fading momentum for the Credit Card Competition Act (Constantine LLP).
+- **Bear:** Risks cited include a premium valuation near 27.7x forward earnings vs. ~18.6x for the industry that keeps Zacks at Hold, Guggenheim's new Neutral, the pending DOJ debit-monopoly lawsuit (Visa denies it; no trial date yet), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat) and technical resistance near $437 (JournalArta).
