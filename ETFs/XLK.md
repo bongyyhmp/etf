@@ -2,7 +2,7 @@
 type: etf
 ticker: XLK
 issuer: State Street SPDR
-aum: $124B
+aum: $113B
 expense_ratio: 0.08%
 return_ytd: 11.6
 return_1y: 13.4
@@ -12,9 +12,9 @@ tags: [etf]
 
 # XLK — Technology Select Sector SPDR Fund
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
 > **Tracks:** Technology Select Sector Index (S&P 500 tech stocks)  
-> **Issuer:** State Street SPDR · **Assets:** $124B · **Expense ratio:** 0.08%  
+> **Issuer:** State Street SPDR · **Assets:** $113B · **Expense ratio:** 0.08%  
 > **Return:** +11.6% this year · +13.4% over 1 year (dividends reinvested)  
 > **Holdings:** 74 stocks · top 10 ≈ 67% of the fund
 
@@ -22,18 +22,18 @@ tags: [etf]
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AAPL]] — Apple | 18.7% |
-| 2 | [[MSFT]] — Microsoft | 13.0% |
-| 3 | [[NVDA]] — NVIDIA | 13.0% |
-| 4 | [[AVGO]] — Broadcom | 5.3% |
+| 1 | [[AAPL]] — Apple | 16.9% |
+| 2 | [[NVDA]] — NVIDIA | 12.5% |
+| 3 | [[MSFT]] — Microsoft | 11.6% |
+| 4 | [[AVGO]] — Broadcom | 5.4% |
 | 5 | [[AMD]] — Advanced Micro Devices | 4.5% |
 | 6 | [[MU]] — Micron Technology | 3.6% |
-| 7 | [[PLTR]] — Palantir Technologies | 2.6% |
-| 8 | [[CSCO]] — Cisco Systems | 2.5% |
-| 9 | [[PANW]] — Palo Alto Networks | 1.9% |
-| 10 | [[INTC]] — Intel | 1.8% |
+| 7 | [[PLTR]] — Palantir Technologies | 2.8% |
+| 8 | [[CSCO]] — Cisco Systems | 2.7% |
+| 9 | [[PANW]] — Palo Alto Networks | 2.2% |
+| 10 | [[INTC]] — Intel | 2.1% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. Microsoft (13.03%) moved just ahead of NVIDIA (13.00%) and Palantir (2.56%) ahead of Cisco (2.50%). Intel (1.75%) holds the #10 spot ahead of [[TXN]] — Texas Instruments (1.67%), [[AMAT]] — Applied Materials (1.64%) and Lam Research (1.57%).*
+*Holdings and weights from State Street's daily fund holdings as of Dec 1, 2026, replacing estimates rolled forward from the Jun 30 SEC filing. Same ten names as before; NVIDIA (12.47%) is now ahead of Microsoft (11.63%).*
 
 ## Sector mix
 
@@ -49,3 +49,4 @@ tags: [etf]
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/xlk)
 - [Fund holdings](https://chartrow.com/quote/xlk/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Issuer fund page (assets, daily holdings)](https://www.ssga.com/us/en/individual/etfs/technology-select-sector-spdr-fund-xlk)

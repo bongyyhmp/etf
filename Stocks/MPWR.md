@@ -4,7 +4,7 @@ ticker: MPWR
 company: Monolithic Power Systems
 sector: Technology
 held_by: [SOXX]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -22,6 +22,7 @@ Designs power-management chips and modules that regulate electricity in AI serve
 
 ## Recent news
 
+- **2026-12-02** — Shares fell 3.05% to $1,382.27 by 10:30 a.m. ET with the S&P 500 roughly flat, per Finexus, which cited sympathy selling and profit-taking in high-beta AI power and chip stocks after Tuesday's jump, with no company news; the chip index closed down 2.59%. A closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/131412/html), [index](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026))
 - **2026-12-01** — Shares jumped 8.9% to $1,433.57 by 3 p.m. ET, about four times their typical daily move, with no company news as the chip sector rose about 4.2% (AMD +8.7%, Broadcom +6.3%, Nvidia +3.0% in the same tally), per GuruFocus. ([source](https://www.gurufocus.com/news/9233300/why-monolithic-power-mpwr-stock-is-up-89-today-chip-rally-lifts-peers))
 - **2026-11-30** — Shares rose 3.67% to $1,311.49 in early trading (9:55 a.m. ET, S&P 500 +0.66%), per Finexus, which pointed to reports that MPS has held its share in high-performance power stages for 2027 GPU platforms and to an analyst upgrade it did not identify; a closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/130568/html))
 - **2026-11-27** — Shares rose 6.56% to $1,273.00 shortly after the 1 p.m. ET early close, per Finexus, as AI-infrastructure chips rebounded; Finexus said Truist lifted its target to $1,906 (rating not stated) and put consensus 2027 revenue near $6.4B, and a MarketBeat filing alert showed Toronto Dominion Bank bought 36,030 shares (a 13F-based disclosure). ([source](https://api.finexus.net/api/news/earnings/130152/html)) ([source](https://www.marketbeat.com/instant-alerts/filing-36030-monolithic-power-systems-inc-mpwr-shares-bought-by-toronto-dominion-bank-2026-11-27/))
@@ -41,4 +42,4 @@ Designs power-management chips and modules that regulate electricity in AI serve
 ## Bull case / bear case
 
 - **Bull:** Trefis cites 63% revenue growth to a first $1B-plus quarter, a gross margin guided higher for Q4, enterprise data-center demand expected to carry into 2027, first 48-volt automotive orders, $450M+ of quarterly buybacks and capacity rising toward $8B of annual revenue by late 2027; Finexus reported a Truist target of $1,906 and reports that MPS held share in power stages for 2027 GPU platforms.
-- **Bear:** Trefis notes a valuation near 20x trailing sales, and the stock's tie to AI data-center sentiment shows in sharp swings without company news (about -12% Nov. 20, +17% Nov. 23, -11% Nov. 24, +8.9% by 3 p.m. Dec. 1); coverage also flags competition in 800-volt AI power, insider sales and China exposure, and the stock remains below its June closing high of $1,689.89.
+- **Bear:** Trefis notes a valuation near 20x trailing sales, and the stock's tie to AI data-center sentiment shows in sharp swings without company news (about -12% Nov. 20, +17% Nov. 23, -11% Nov. 24, +8.9% Dec. 1, about -3% early Dec. 2); coverage also flags competition in 800-volt AI power, insider sales and China exposure, and the stock remains below its June closing high of $1,689.89.

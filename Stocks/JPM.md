@@ -4,7 +4,7 @@ ticker: JPM
 company: JPMorgan Chase
 sector: Financials
 held_by: [VTV]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -44,5 +44,5 @@ The largest US bank: consumer banking, credit cards, investment banking and asse
 
 ## Bull case / bear case
 
-- **Bull:** Analysts cite a raised 2026 net interest income outlook of about $106B, 10% loan growth, a dividend raised about 10% to $1.65 and $16.1B of buybacks through September, ROTCE near 20% that Zacks says justifies its premium, Rothschild Redburn's new Buy ($390), Barclays' $425 and UBS's $400 against averages near $368-377 (Blockchain.News), roughly 12x forward earnings, its $1.5T security initiative (including $10B in UK defense, Bloomberg) and an orderly CFO succession.
-- **Bear:** Michael Burry disclosed a short position (TipRanks) and Jefferies (Hold) trimmed its target to $360 on expected easing of AI-linked fees; commentators also flag a November slide, the bank's own strategists naming Fed tightening as 2027's main risk, the Q3 miss, 2026 expenses near $108.6B rising toward $114B and trimmed estimates (Zacks, Hold), a lower CET1 ratio, industry unrealized securities losses up about 50% in Q3 (FDIC), a doubled UK bank surcharge (~£120M) and cyber risk after the Nov 19 vendor breach.
+- **Bull:** Analysts cite a raised 2026 net interest income outlook of about $106B, 10% loan growth, a dividend raised to $1.65 with heavy buybacks, ROTCE near 20% that Zacks says supports its premium, roughly 12x forward earnings, Rothschild Redburn's new Buy ($390) and targets up to $425 (Barclays), plus its $1.5T security initiative (including $10B in UK defense, per Bloomberg) and an orderly CFO succession.
+- **Bear:** Michael Burry disclosed a short (TipRanks) and Jefferies (Hold) cut its target to $360 on expected easing of AI-linked fees; others flag November's slide, rising expenses (2026 near $108.6B) and trimmed estimates (Zacks, Hold), the bank's own strategists naming Fed tightening as 2027's main risk, industry unrealized securities losses up about 50% in Q3 (FDIC), a doubled UK bank surcharge (~£120M) and cyber risk after the Nov 19 vendor breach.

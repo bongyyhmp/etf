@@ -4,7 +4,7 @@ ticker: PLTR
 company: Palantir Technologies
 sector: Technology
 held_by: [XLK, VGT]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -18,11 +18,12 @@ Builds data-analysis and AI software for governments and large companies.
 
 | ETF | Weight |
 |---|---|
-| [[XLK]] | 2.4% |
+| [[XLK]] | 2.8% |
 | [[VGT]] | 1.7% |
 
 ## Recent news
 
+- **2026-12-02** — Palantir added to its gains, up 1.45% at $183.17 at 10:17 a.m. ET while the S&P 500 dipped (JournalArta), as investors weighed a 13F showing Stanley Druckenmiller's Duquesne Family Office bought 80,100 shares (~$15M) in Q3 after exiting in early 2025, though JournalArta said the filing doesn't establish a cause; the stock was up about 13.6% over five sessions. A Dec. 2 close was not found. ([source](https://journalarta.com/en/2026/12/02/palantir-shares-rise-to-183-17-as-they-outpace-the-sp-500/), [13F](https://thecompanychronicle.com/story/druckenmiller-duquesne-13f-palantir-back-natera-unity-gold-miners-november-30-2026))
 - **2026-12-01** — Palantir jumped as Stifel initiated at Buy with a $205 target, citing rising demand for government- and company-controlled "sovereign AI" and its forward-deployed engineering model, a day after Bernstein's Outperform ($274) start (24/7 Wall St., which flagged a ~239x P/E and 6% contract-value growth); a JournalArta headline put the close at $180.55 (+7.22%). ([source](https://247wallst.com/investing/2026/12/01/palantir-rallies-7-as-bernstein-sets-274-target-and-stifel-starts-at-buy-snowflake-and-c3-ai-rise-3/)) ([close](https://journalarta.com/en/2026/12/02/palantir-closes-at-180-55-resistance-after-analyst-coverage-begins/))
 - **2026-12-01** — Italian drugmaker F.I.S. Pharma signed a five-year agreement to use Palantir's Foundry and AIP platforms (value undisclosed), per GuruFocus, which had shares up 7.8% at $181.54 at 3 p.m. ET. ([source](https://www.gurufocus.com/news/9233297/why-palantir-pltr-stock-is-up-78-today-fiveyear-ai-deal-with-italian-drugmaker))
 - **2026-11-30** — Bernstein started coverage at Outperform with a $274 target, describing Palantir as an AI-enhanced decision-making platform for some of the largest companies that could support a $100B annual-recurring-revenue business, and modeling 54% revenue growth and 69% free-cash-flow margins a year out (The Fly via TipRanks); the stock was roughly flat at $172.07 (-0.06%) at 2:11 p.m. ET after a five-session gain of about 20% (JournalArta; close not found). ([source](https://www.tipranks.com/news/the-fly/bernstein-starts-palantir-with-outperform-on-transformative-ai-thefly-news)) ([price](https://journalarta.com/en/2026/12/01/palantir-stock-holds-below-178-34-resistance-after-five-day-advance/))
@@ -34,7 +35,6 @@ Builds data-analysis and AI software for governments and large companies.
 - **2026-11-24** — A Form 4 filed Tuesday showed director Peter Thiel bought 850,100 Class A shares on Nov 20 at weighted averages of about $142.91-$144.61 (roughly $122M), through PLTR Holdings II LLC under a 10b5-1 plan adopted Aug 19. ([source](https://www.sec.gov/Archives/edgar/data/0001321655/000121106026000012/form4-11252026_011156.xml))
 - **2026-11-24** — Palantir closed up 1.14% ($1.82) at $161.18, a second straight gain, bucking a chip-led tech selloff (S&P 500 -0.50%), per JournalArta, which also noted CTO Shyam Sankar sold 300,000 shares (~$48M) on Nov 19 under a plan set Aug 10 and that the stock sits about 23% below its Oct 9 high of $209.05. ([source](https://journalarta.com/en/2026/11/25/palantir-stock-rises-as-shares-buck-tech-selloff/))
 - **2026-11-24** — Euro-quoted shares were down about 3.1% at EUR 140.98 on Lang & Schwarz by mid-afternoon CET, per ad-hoc-news, which flagged scrutiny of CEO Alex Karp's sale notices; a U.S. close was not found. ([source](https://www.ad-hoc-news.de/boerse/news/corporate-news/palantir-stock-draws-scrutiny-after-alex-karp-files-sale-notices/70549846))
-- **2026-11-23** — Palantir closed up about 11%, gaining $15.87 to $159.36, per a Seeking Alpha AI-generated recap (TradingKey: +10.42%), leading software names in the broad tech rebound after Nvidia reinstated Jensen Huang; neither cited a company-specific catalyst. ([source](https://seekingalpha.com/news/4675855-palantir-technologies-jumps-11-percent-as-broad-market-advances), [TradingKey](https://www.tradingkey.com/news/market-movers/262318555-market-movers-pltr-20261123))
 
 ## Coming up
 
@@ -43,5 +43,5 @@ Builds data-analysis and AI software for governments and large companies.
 
 ## Bull case / bear case
 
-- **Bull:** Bulls (Bernstein Outperform at $274, Barclays $273, Rosenblatt $260, BofA $255, Stifel initiating at Buy with $205) point to 96% Q3 revenue growth, US commercial revenue (+148%) now larger than government, a raised ~$8.53B 2026 outlook and 47% operating margins; Bernstein sees a potential $100B ARR platform, Stifel cites sovereign-AI demand, and recent wins include a Pentagon commitment of up to $243.9M, a ~$300M Maven contract with Poland and a five-year F.I.S. Pharma deal, alongside Peter Thiel's ~$122M share purchase; shares rose about 7% on Dec. 1.
+- **Bull:** Bulls (Bernstein Outperform at $274, Barclays $273, Rosenblatt $260, BofA $255, Stifel initiating at Buy with $205) point to 96% Q3 revenue growth, US commercial revenue (+148%) now larger than government, a raised ~$8.53B 2026 outlook and 47% operating margins; Bernstein sees a potential $100B ARR platform, Stifel cites sovereign-AI demand, and recent wins include a Pentagon commitment of up to $243.9M, a ~$300M Maven contract with Poland and a five-year F.I.S. Pharma deal, alongside Peter Thiel's ~$122M share purchase and a new ~$15M Druckenmiller stake.
 - **Bear:** Bears (RBC at Underperform, $90; Michael Burry's short) cite a valuation above 200x earnings (24/7 Wall St. cites ~239x), contract value growing only about 6%, slowing commercial bookings, stock-based pay rising to $319M in Q3 and heavy insider selling (CEO Karp sold about $75M over Nov 23-27, per JournalArta), sensitivity to rate-hike odds, growth expected to slow to about 53% in 2027, political pushback in Europe over its data and defence work, and reliance on the US government (41% of revenue).

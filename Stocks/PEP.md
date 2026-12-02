@@ -4,7 +4,7 @@ ticker: PEP
 company: PepsiCo
 sector: Consumer Staples
 held_by: [SCHD]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 

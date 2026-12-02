@@ -2,7 +2,7 @@
 type: etf
 ticker: SCHD
 issuer: Schwab
-aum: $112B
+aum: $123B
 expense_ratio: 0.06%
 return_ytd: 33.2
 return_1y: 34.5
@@ -12,9 +12,9 @@ tags: [etf]
 
 # SCHD — Schwab U.S. Dividend Equity ETF
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
 > **Tracks:** Dow Jones U.S. Dividend 100 (quality dividend payers)  
-> **Issuer:** Schwab · **Assets:** $112B · **Expense ratio:** 0.06%  
+> **Issuer:** Schwab · **Assets:** $123B · **Expense ratio:** 0.06%  
 > **Return:** +33.2% this year · +34.5% over 1 year (dividends reinvested)  
 > **Holdings:** 102 holdings · top 10 ≈ 42% of the fund
 
@@ -24,16 +24,16 @@ tags: [etf]
 |---|---|---|
 | 1 | [[PG]] — Procter & Gamble | 4.6% |
 | 2 | [[TXN]] — Texas Instruments | 4.6% |
-| 3 | [[KO]] — Coca-Cola | 4.4% |
-| 4 | [[HD]] — Home Depot | 4.3% |
-| 5 | [[AMGN]] — Amgen | 4.0% |
-| 6 | [[PEP]] — PepsiCo | 4.0% |
-| 7 | [[COP]] — ConocoPhillips | 4.0% |
-| 8 | [[CVX]] — Chevron | 4.0% |
-| 9 | [[QCOM]] — Qualcomm | 3.9% |
+| 3 | [[HD]] — Home Depot | 4.4% |
+| 4 | [[KO]] — Coca-Cola | 4.2% |
+| 5 | [[AMGN]] — Amgen | 4.2% |
+| 6 | [[COP]] — ConocoPhillips | 4.0% |
+| 7 | [[CVX]] — Chevron | 4.0% |
+| 8 | [[PEP]] — PepsiCo | 4.0% |
+| 9 | [[QCOM]] — Qualcomm | 4.0% |
 | 10 | [[ABT]] — Abbott Laboratories | 3.8% |
 
-*Holdings and weights from Schwab's daily fund holdings as of Nov 19, 2026, replacing estimates rolled forward from the Aug 31 SEC filing. On this list Texas Instruments (4.57%) and Qualcomm (3.89%) are in the top 10, while Merck and UnitedHealth Group are not.*
+*Holdings and weights from Schwab's daily fund holdings as of Dec 1, 2026 (previously Nov 19). Same ten names; Home Depot moved up to #3 and ConocoPhillips to #6.*
 
 ## Sector mix
 
@@ -57,3 +57,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/schd/holdings)
 - [Issuer page: daily holdings and net assets](https://www.schwabassetmanagement.com/products/schd)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Issuer fund page (assets, daily holdings)](https://www.schwabassetmanagement.com/products/schd)

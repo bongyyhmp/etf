@@ -4,7 +4,7 @@ ticker: MU
 company: Micron Technology
 sector: Technology
 held_by: [SOXX, SMH, QQQ, XLK, VGT, VTV]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -21,12 +21,13 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 | [[SOXX]] | 7.3% |
 | [[SMH]] | 4.1% (entered top 10 Nov 27) |
 | [[QQQ]] | 3.6% |
-| [[XLK]] | 3.5% |
+| [[XLK]] | 3.6% |
 | [[VGT]] | 3.1% |
 | [[VTV]] | 2.5% |
 
 ## Recent news
 
+- **2026-12-02** — Micron swung in a wide range as chip stocks fell (SOX -2.59%): TECHi had it as high as $757.55 (about +3.5%) before trading at $728.44 (-0.4%) around midday from Tuesday's $731.58 close, after a premarket dip near $707, and a 24/7 Wall St. headline later put it down about 2% as Nvidia's DOJ subpoena news weighed on AI chip and memory names; a confirmed close was not found. ([source](https://www.techi.com/midday-ai-hardware-stocks-recover-premarket-losses-nvidia-falls-marvell-wednesday/), [24/7 Wall St.](https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/))
 - **2026-12-01** — Micron rose for a third straight session as the chip index gained 4.7%: JournalArta had it up 4.73% at $723.10 at 1:47 p.m. ET and GuruFocus's 3 p.m. tally +5.9%; JournalArta pointed to South Korea's November chip exports jumping 264.9% y/y to $62.98B. ([source](https://journalarta.com/en/2026/12/02/micron-shares-rise-to-723-10-as-memory-demand-supports-rebound/), [GuruFocus](https://www.gurufocus.com/news/9233300/why-monolithic-power-mpwr-stock-is-up-89-today-chip-rally-lifts-peers))
 - **2026-12-01** — WSTS's autumn forecast raised its 2026 global chip-market estimate to about $1.80T (+126.6%), with memory up 344.8% to about $1.02T, the first year above $1T, and projected 2027 sales of about $2.60T, including roughly $1.53T of memory. ([source](https://www.vlsi.kr/en/wsts-autumn-2026-forecast-flash-en/))
 - **2026-11-30** — Micron closed up 6.7% at $690.46 (it was up about 8.3% near $701 in the early afternoon), among the day's strongest chip gainers as the SOX rose 2.74%; it still ended November down 22.0%. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [Motley Fool](https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/))
@@ -38,12 +39,11 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 - **2026-11-25** — Micron closed down 4.5% at $601.25, a second straight decline, after falling as much as 13% intraday; ABC News also put the drop near 4%, and Seoul memory makers had fallen overnight. ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/)) ([source](https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070))
 - **2026-11-25** — The Motley Fool tied the morning slide (about -9.8% near $566) to TrendForce's view that Chinese cloud providers have cut 2027 memory orders and NAND is heading into oversupply, while noting TrendForce still expects DRAM to stay undersupplied in 2027; TradingKey said Goldman Sachs reportedly trimmed 2028 DRAM and NAND price forecasts by about 20%. ([source](https://www.fool.com/investing/2026/11/25/why-micron-stock-just-dropped-again/)) ([source](https://www.tradingkey.com/news/market-movers/262322276-market-movers-mu-20261125))
 - **2026-11-24** — Micron closed down 11.01% at $629.79, erasing more than two-thirds of Monday's 19% jump; SK Hynix also fell more than 10%. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026)) ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html))
-- **2026-11-24** — BNP Paribas analyst Karl Ackerman cut Micron to Neutral from Outperform and slashed his target to $775 from $1,700, worrying that hyperscaler orders are outrunning real needs and that DRAM and NAND supply could approach demand from mid-2027, a year earlier than he previously expected. ([source](https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-dove-today-164752382.html))
 
 ## Coming up
 
 - **2026-12-09** — CHIPS Act buyback limits expire; repurchases can start under a record $35.16B authorization (per Seeking Alpha via TradingView)
-- **2026-12-17** — fiscal Q1 2027 earnings (date announced by Micron on Nov 19, per Pluang and FinanceFeeds; an earlier TIKR listing said Dec 16; company guided revenue of about $61.5B)
+- **2026-12-17** — fiscal Q1 2027 earnings (date announced by Micron on Nov 19, per Pluang and FinanceFeeds and confirmed by TECHi and the Motley Fool; company guided revenue of about $61.5B and adjusted EPS of about $38.15)
 
 ## Bull case / bear case
 

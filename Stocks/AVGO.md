@@ -4,7 +4,7 @@ ticker: AVGO
 company: Broadcom
 sector: Technology
 held_by: [SOXX, SMH, XLK, VGT, VUG, IVV, SPY, VOO, VTI]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -20,7 +20,7 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 |---|---|
 | [[SOXX]] | 8.0% |
 | [[SMH]] | 6.4% |
-| [[XLK]] | 5.2% |
+| [[XLK]] | 5.4% |
 | [[VGT]] | 3.9% |
 | [[VUG]] | 3.7% |
 | [[IVV]] | 2.3% |
@@ -30,6 +30,7 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 
 ## Recent news
 
+- **2026-12-02** — Broadcom held up better than most chip names, closing down 0.44% at $340.36 as the chip index fell 2.59% on Nvidia's congressional and DOJ headlines; TECHi put Tuesday's close at $341.86 and noted the Dec. 9 report ahead. ([source](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026), [TECHi](https://www.techi.com/midday-ai-hardware-stocks-recover-premarket-losses-nvidia-falls-marvell-wednesday/))
 - **2026-12-01** — Broadcom extended its rebound ahead of its Dec. 9 report, up 5.46% at $342.01 by 11:10 a.m. ET per GuruFocus (about +6.3% in its 3 p.m. tally), as the chip index rose 4.7%; Yahoo Finance said Broadcom added more than $85B in market value as chips had their best start to a December in nearly 30 years. ([source](https://www.gurufocus.com/news/9232920/broadcom-stocks-jump-546-as-217-billion-ai-quarter-looms), [Yahoo Finance](https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html))
 - **2026-11-30** — Broadcom closed up 3.8% at $324.30, extending the chip rebound as the SOX rose 2.74%, after trading as high as about $328 midday; it finished November nearly flat (-0.5%), far better than Nvidia's 25.5% drop. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [Investing.com](https://www.investing.com/analysis/broadcom-stock-gains-as-ai-investment-rotates-away-from-nvidia-200692574))
 - **2026-11-30** — An Investing.com analysis said a major brokerage's semiconductor ranking named Broadcom its top pick with a $505 target, replacing Nvidia (which kept an overweight rating), and framed the gain as rotation within AI toward custom silicon and networking; it cited a consensus target near $525 with 49 buy-rated analysts, 2 holds and no sells. ([source](https://www.investing.com/analysis/broadcom-stock-gains-as-ai-investment-rotates-away-from-nvidia-200692574))
@@ -41,7 +42,6 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 - **2026-11-20** — Broadcom closed down just over 12% ($42) at $304.65 as the AI-chip selloff deepened and a report on Google's TPU plans added pressure. ([source](https://www.tokenpost.com/news/business/62338))
 - **2026-11-20** — TF International's Ming-Chi Kuo said his industry survey shows Google cutting 2027 shipments of the Broadcom-designed TPU 8i by about 1M units (roughly 20%), mostly the higher-end 8i Max, while shipping more of MediaTek's TPU 8t; he said plans aren't final, and neither Google nor Broadcom commented. ([source](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/))
 - **2026-11-19** — Broadcom rose about 3% before the open as Anthropic's record IPO lifted chip stocks worldwide, then reversed with the AI trade and was down about 2.3% in mid-afternoon as Anthropic slid from its $111.50 opening price (Broadcom's closing figure not found); CNBC described Broadcom as one of the market's Anthropic proxies. ([source](https://www.investing.com/news/stock-market-news/global-chip-stocks-rally-as-anthropics-record-ipo-boosts-confidence-in-ai-trade-5038371)) ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026))
-- **2026-11-18** — Broadcom rose 3.6% to $354.05 the day after Nvidia's report, outperforming as investors favored makers of Nvidia alternatives and networking gear while Nvidia fell 2.9%. ([source](https://www.techi.com/nvidia-stock-falls-day-after-earnings-ten-report-record/))
 
 ## Coming up
 

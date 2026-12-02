@@ -2,7 +2,7 @@
 type: etf
 ticker: SPY
 issuer: State Street SPDR
-aum: $781B
+aum: $784B
 expense_ratio: 0.0945%
 return_ytd: 7.6
 return_1y: 8.3
@@ -12,9 +12,9 @@ tags: [etf]
 
 # SPY — SPDR S&P 500 ETF Trust
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
 > **Tracks:** S&P 500 (the oldest US ETF, launched 1993)  
-> **Issuer:** State Street SPDR · **Assets:** $781B · **Expense ratio:** 0.0945%  
+> **Issuer:** State Street SPDR · **Assets:** $784B · **Expense ratio:** 0.0945%  
 > **Return:** +7.6% this year · +8.3% over 1 year (dividends reinvested)  
 
 
@@ -60,3 +60,4 @@ This fund tracks the same index as [[VOO]], so its holdings are the same; the we
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/spy)
 - [Fund holdings](https://chartrow.com/quote/voo/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Issuer fund page (assets)](https://www.ssga.com/us/en/individual/etfs/state-street-spdr-s-p-500-etf-trust-spy)

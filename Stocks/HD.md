@@ -4,7 +4,7 @@ ticker: HD
 company: Home Depot
 sector: Consumer Discretionary
 held_by: [SCHD, VTV]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -18,11 +18,12 @@ Runs the largest U.S. home-improvement store chain, selling tools, building mate
 
 | ETF | Weight |
 |---|---|
-| [[SCHD]] | 4.3% |
+| [[SCHD]] | 4.4% |
 | [[VTV]] | 1.3% |
 
 ## Recent news
 
+- **2026-12-02** — Shares were up 0.31% at $356.39 around 1 p.m. ET with no clear company-specific catalyst (JournalArta), and MarketBeat flagged unusually high options volume; the stock goes ex-dividend on Dec 3 for the $2.33 quarterly payout (Futu). No close was found as the Dow rose 0.63%. ([source](https://journalarta.com/en/2026/12/03/home-depot-stock-edges-higher-as-362-15-resistance-comes-into-view/), [options](https://www.marketbeat.com/instant-alerts/options-home-depot-sees-unusually-high-options-volume-nyse-hd-2026-12-02/), [dividend](https://news.futunn.com/en/post/1006171118/home-depot-to-go-ex-dividend-on-december-3rd-2026), [market](https://jbiznews.com/dow-jones-industrial-average-gains-321-99-points-to-51257-32-as-chip-stocks-slide-2-59-and-nasdaq-composite-falls-0-45/))
 - **2026-12-01** — CEO Richard McPhail presented at the Morgan Stanley Global Consumer & Retail Conference; coverage headlines said he stressed a push into a roughly $700B Pro market using AI and faster delivery (MarketBeat; Investing.com; details not retrieved). The euro listing was down 1.12% at EUR 326.95 before Xetra trading (Ad-hoc News); no U.S. close was found. A JournalArta analysis said shares returned 14% in the month to Nov 27 but flagged Q3 comps of 2.2%, below the ~3% management says lets sales outgrow costs, and a 12.4% trailing operating margin, the lowest since early 2017. ([source](https://www.marketbeat.com/instant-alerts/event-home-depot-ceo-targets-700-billion-pro-market-with-ai-and-faster-delivery-2026-12-01/), [Investing.com](https://www.investing.com/news/transcripts/home-depot-at-morgan-stanley-conference-pro-push-and-ai-drive-93CH-5058940), [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/vorboerse/home-depot-stock-slips-1-12-prozent-to-eur-326-95-before-xetra/70570961), [JournalArta](https://journalarta.com/en/2026/12/02/home-depot-stocks-stock-bulls-missing-margin-pressure/))
 - **2026-11-30** — Stifel trimmed its target to $320 from $322 (rating not stated), per Ad-hoc News citing MT Newswires. Shares were down 0.88% at $358.98 in mid-morning after a $362.15 previous close, per JournalArta, which also reported that President and COO Ann Campbell sold 12,436 shares for about $4.31M in the week of Nov 23-27; no U.S. close was found as the S&P 500 rose 0.65%. Adobe counted a record $13.1B (+11%) of Black Friday online spending, while store visits fell 2.2% (PassBy). ([source](https://www.ad-hoc-news.de/boerse/news/corporate-news/home-depot-stock-stifel-cuts-price-target-to-320/70569771), [JournalArta](https://journalarta.com/en/2026/11/30/home-depot-shares-slip-to-358-98-as-recent-gains-pause/), [Adobe](https://thecompanychronicle.com/story/adobe-black-friday-online-13-1-billion-up-11-percent-november-28-2026))
 - **2026-11-27** — Simply Wall St reported that executive vice president Teresa Roseborough recently sold about $1.0M of stock at an average near $347, roughly 21% of her holding (sale date not given). Before the U.S. open, the euro listing was at EUR 330.30, about 1.3% above the Xetra close (Ad-hoc News); no U.S. close was found for the shortened session, in which the Dow rose 1.18%. Adobe put Thanksgiving Day online spending at a record $7.1B (+10.4%) and forecast $12.9B for Black Friday, with no retailer breakdown. ([source](https://simplywall.st/stocks/us/retail/nyse-hd/home-depot/news/this-insider-has-just-sold-shares-in-home-depot-3), [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/vorboerse/home-depot-stock-at-eur-330-30-up-1-33-prozent-vs-xetra/70561074), [Adobe data](https://finchannel.com/black-friday-starts-after-7-1-billion-thanksgiving-online-spend/143244/american-business-trends/2026/11/), [market](https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/))
@@ -34,11 +35,10 @@ Runs the largest U.S. home-improvement store chain, selling tools, building mate
 - **2026-11-23** — Guggenheim kept Buy but lowered its target to $400 from $425, saying higher-than-expected input costs, fuel among them, modestly dent its 2027 view (Investing.com, which referenced shares at $339.04); no U.S. close was found as the Dow rose 3.01%. ([source](https://ca.investing.com/news/stock-market-news/guggenheim-cuts-home-depot-stock-price-target-on-cost-pressures-93CH-4975596), [market](https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-301-5046476))
 - **2026-11-20** — Shares rose about 3.0% (close not given), bucking a selloff that sent the S&P 500 down 3.7% as most stocks outside tech gained; TradingKey credited lower Treasury yields and steadier mortgage rates that could revive deferred remodeling, plus resilient Pro demand, put the one-month average target near $372.86 and noted JPMorgan, Evercore ISI, Mizuho and RBC trimmed targets after earnings. ([source](https://www.tradingkey.com/news/market-movers/262315623-market-movers-hd-20261120), [market](https://vinnews.com/2026/11/20/sp-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year/))
 - **2026-11-19** — Home Depot declared a $2.33 quarterly dividend, payable Dec 17 to holders of record on Dec 3, its 159th straight quarterly cash dividend. ([source](https://www.prnewswire.com/news-releases/the-home-depot-declares-quarterly-dividend-of-2-33--302946007.html))
-- **2026-11-19** — Simply Wall St (via Yahoo Finance) cited a last close of $337.64, about 9% higher over a month but about 2.4% lower year to date, and contrasted a community fair-value estimate of $385 with its own cash-flow model near $316 after the guidance reset and CEO change; no Nov 19 move was confirmed. ([source](https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-undervalued-following-211247836.html))
 
 ## Coming up
 
-- **2026-12-03** — record date for the $2.33 quarterly dividend
+- **2026-12-03** — ex-dividend and record date for the $2.33 quarterly dividend
 - **2026-12-17** — dividend payment date
 - **2027-02-23** — Q4 FY2026 earnings (date cited by Ad-hoc News)
 

@@ -4,7 +4,7 @@ ticker: AMAT
 company: Applied Materials
 sector: Technology
 held_by: [SMH]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -22,6 +22,7 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 
 ## Recent news
 
+- **2026-12-02** — Applied Materials fell with chip-equipment stocks: Finexus logged $332.99 (-3.64%) at 9:56 a.m. ET, citing risk-off selling in equipment names and target cuts tied to lower industry multiples, and 24/7 Wall St. had it at $328.01 (about -5%) later in the morning, pointing to reports that prosecutors subpoenaed Nvidia in China chip-smuggling probes; the chip index closed down 2.59%, and an AMAT close was not found. ([source](https://api.finexus.net/api/news/earnings/131382/html), [24/7 Wall St.](https://247wallst.com/investing/2026/12/02/applied-materials-drops-5-as-chip-stocks-retreat-marvell-declines-4-despite-raised-outlook-arm-falls-3/), [index](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026))
 - **2026-12-01** — Applied Materials rose 3.37% to $342.82 at about 2:35 p.m. ET (S&P 500 +0.86%), per Finexus, as executives attended the UBS Global Technology and AI Conference and WSTS raised its 2026 chip-market forecast to about $1.8T; Finexus said conference commentary pointed to gate-all-around and back-side power transitions adding deposition and etch demand. ([source](https://api.finexus.net/api/news/earnings/131101/html), [WSTS figures](https://www.vlsi.kr/en/wsts-autumn-2026-forecast-flash-en/))
 - **2026-11-30** — Applied Materials rose with chip-equipment stocks: Finexus logged $333.22 (+3.47%) at 9:43 a.m. ET and 24/7 Wall St. had it at $338.44 (about +5%) later in the morning, as Morgan Stanley strategist Mike Wilson called an end to the market correction and named semiconductors the main vehicle for the next leg up (his new buy list added peers Lam Research and ASML, not Applied). A closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/130544/html)) ([source](https://247wallst.com/investing/2026/11/30/applied-materials-is-up-32-this-year-can-amat-stock-get-back-to-400/)) ([source](https://www.roic.ai/news/morgan-stanleys-wilson-says-correction-is-over-unveils-10-fresh-money-buys-11-30-2026))
 - **2026-11-27** — Shares were up about 5.4% before the open at roughly $328 (Finexus, which put Wednesday's close at $311.18), and SquawkNews later logged a 5.6% gain, as chip stocks led a holiday-shortened rally; Finexus pointed to Senate bill S.5809 from Sens. Cornyn and Kelly, which would extend the CHIPS Act's 25%-35% investment tax credit for chipmaking equipment by five years to 2031 (it now lapses for projects not started by end-2026). Peer Lam Research ended up 4.17% (TradingKey); an AMAT close was not found. ([source](https://api.finexus.net/api/news/earnings/129959/html)) ([source](https://squawknews.com/news/988784-arm-micron-and-applied-materials-shares-rise)) ([source](https://www.tradingkey.com/news/market-movers/262325732-market-movers-lrcx-20261127))
@@ -33,7 +34,6 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 - **2026-11-19** — Shares jumped about 4.2% before the open as chip stocks rallied on Anthropic's record IPO, and Bernstein named Applied its top U.S. pick among four Outperform-rated equipment stocks while lifting its wafer-fab equipment forecasts to $217B for 2027 and $279B for 2028; the stock went ex-dividend for its $0.53 quarterly payout. ([source](https://finwire.io/news/stock-markets-news/why-is-applied-materials-stock-rallying-today-4))
 - **2026-11-19** — The gain reversed: 24/7 Wall St. had the stock near $345.28 (about -2%) during the session as tech pulled back after Anthropic's debut, citing multiple compression and export-control risk with a consensus target near $562; the Philadelphia Semiconductor Index closed down 2.41% with 27 of its 30 members lower, per TradingKey. ([source](https://247wallst.com/investing/2026/11/19/applied-materials-is-still-up-35-this-year-will-amat-stock-hit-300-or-400-first/))
 - **2026-11-18** — Shares rose about 0.9% to roughly $352.28 in regular trading, outperforming as Nvidia gave back its post-earnings gain to close down about 2.9% and the Dow fell 1.1%; the stock dipped about 0.6% after hours, per StockMarketWatch's quote page (data may be delayed). ([source](https://stockmarketwatch.com/indices/sp500/today))
-- **2026-11-17** — Shares slipped about 0.4% to roughly $348.98 in regular trading as the Dow fell 1.6% and the Nasdaq 0.7% ahead of Nvidia's results, then gained about 1.1% after hours once Nvidia beat, per StockMarketWatch's index quote page (data may be delayed). ([source](https://stockmarketwatch.com/indices/sp500/today))
 
 ## Coming up
 

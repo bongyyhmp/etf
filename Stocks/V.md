@@ -4,7 +4,7 @@ ticker: V
 company: Visa
 sector: Financials
 held_by: [VUG]
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [stock]
 ---
 
@@ -22,6 +22,7 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 ## Recent news
 
+- **2026-12-02** — No company-specific news was found. A Motley Fool column noted Visa has gone on to new highs after each of its five drawdowns of 20% or more since its 2008 IPO; its quote panel put Tuesday's (Dec 1) close at $424.97 (-0.88%), about 2.5% below the $436 record close of Nov 4. No Wednesday close was found; the Dow rose 0.63% while the S&P 500 slipped 0.04% (JBizNews). ([source](https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/), [market](https://jbiznews.com/dow-jones-industrial-average-gains-321-99-points-to-51257-32-as-chip-stocks-slide-2-59-and-nasdaq-composite-falls-0-45/))
 - **2026-12-01** — Visa completed its $2.4B all-cash purchase of BioCatch, whose behavioral-biometrics fraud tools serve more than 400 financial institutions, folding it into Value-Added Services (PYMNTS); Guggenheim started coverage at Neutral with no target given (Ad-hoc News), and shares opened at $429.85, per MarketBeat, which puts consensus at Buy with an average target near $444.60. CFO Chris Suh was scheduled at UBS's tech and AI conference (company notice). No close was found; the S&P 500 rose 0.81%. ([source](https://www.pymnts.com/news/acquiring/2026/visa-acquires-biocatch-to-enhance-fraud-detection/), [Guggenheim](https://www.ad-hoc-news.de/boerse/news/corporate-news/visa-stock-guggenheim-starts-coverage-with-neutral-rating/70572845), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-visa-nyse-v-stock-picked-up-by-analysts-at-guggenheim-2026-12-01/), [events](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22871.html), [market](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html))
 - **2026-11-30** — A Zacks analyst-blog piece said Visa's Canadian holiday survey (54% deal-hunting, about 1 in 4 expecting to buy from foreign sellers) and fiscal Q4 cross-border volume growth of 14% position it to benefit from holiday spending shifts, but kept a Rank #3 (Hold) on a ~27.7x forward P/E vs. ~18.6x for the industry; JournalArta put Friday's close at $429.56 (+1.22%, +6.8% over five days). No Monday close was found; the S&P 500 rose 0.65%. ([source](https://www.zacks.com/stock/news/3037003/the-zacks-analyst-blog-highlights-visa-mastercard-and-american-express), [JournalArta](https://journalarta.com/en/2026/11/30/us-stocks-to-watch-today-hd-visa-ma-and-more-november-30-2026), [market](https://www.foxbusiness.com/markets/stocks-11-30-2026))
 - **2026-11-28** — Visa rolled out its first global brand refresh since 2021, designed by Base Design: a stand-alone "V" symbol, a graphic built from the original logo's bands and a new Visa Sans typeface, extending to sonic and motion branding. ([source](https://finance.yahoo.com/media-advertising/articles/visa-just-got-first-brand-110000803.html))
