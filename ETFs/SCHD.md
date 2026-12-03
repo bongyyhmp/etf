@@ -4,18 +4,18 @@ ticker: SCHD
 issuer: Schwab
 aum: $123B
 expense_ratio: 0.06%
-return_ytd: 33.2
+return_ytd: 33.0
 return_1y: 34.5
-data_as_of: 2026-11-27
+data_as_of: 2026-12-02
 tags: [etf]
 ---
 
 # SCHD — Schwab U.S. Dividend Equity ETF
 
-> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
+> [!info] Snapshot (returns as of Dec 2, 2026; assets as of Dec 1)
 > **Tracks:** Dow Jones U.S. Dividend 100 (quality dividend payers)  
 > **Issuer:** Schwab · **Assets:** $123B · **Expense ratio:** 0.06%  
-> **Return:** +33.2% this year · +34.5% over 1 year (dividends reinvested)  
+> **Return:** +33.0% this year · +34.5% over 1 year (dividends reinvested)  
 > **Holdings:** 102 holdings · top 10 ≈ 42% of the fund
 
 ## Top 10 holdings

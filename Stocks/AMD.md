@@ -4,7 +4,7 @@ ticker: AMD
 company: Advanced Micro Devices
 sector: Technology
 held_by: [SOXX, SMH, XLK, QQQ, VGT]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 
@@ -26,6 +26,7 @@ Designs CPUs and GPUs for PCs, servers and AI data centers; Nvidia's main AI chi
 
 ## Recent news
 
+- **2026-12-02** — AMD and HPE widened their partnership: HPE is now shipping AMD's Helios AI rack (Lisa Su called it one of the first OEMs to do so), the companies introduced a Helion rack for agentic AI built on 6th Gen EPYC chips, HPE added four ProLiant Gen13 servers on Zen 6-based EPYC processors and plans to support AMD's MEXT memory-expansion software on some systems, and a liquid-cooled Helios reference design with Schneider Electric is in development; no pricing or availability dates were given. ([source](https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers))
 - **2026-12-02** — AMD closed down 1.28% at $457.75, giving back a little of Tuesday's surge as the chip index fell 2.59% on Nvidia's congressional and DOJ headlines; no AMD-specific news was reported. ([source](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026), [TECHi](https://www.techi.com/midday-ai-hardware-stocks-recover-premarket-losses-nvidia-falls-marvell-wednesday/))
 - **2026-12-01** — Trefis put AMD's Dec. 1 close at $463.70 (+8.4%) and noted executives at the UBS Global Technology and AI Conference reiterated their outlook for more than 80% revenue growth in 2027, with server-CPU and AI-chip demand still ahead of supply; the stock remains well below its $649 closing high of Oct. 6. ([source](https://www.trefis.com/stock/amd/articles/630649/what-just-happened-to-amd-stock-2/2026-12-02))
 - **2026-12-01** — AMD jumped roughly 7-9% (the Motley Fool had it up about 7% at $458.29 after 1 p.m. ET, JournalArta +7.65% at $460.49, and GuruFocus's 3 p.m. tally +8.7%), its third straight gain and best day since Nov. 9, after Waymo announced a multiyear deal to use AMD embedded x86 processors in its self-driving computers; terms were not disclosed, Embedded is only about 8% of AMD sales, and Waymo also uses Nvidia and in-house chips. ([source](https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/), [JournalArta](https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/), [GuruFocus](https://www.gurufocus.com/news/9233300/why-monolithic-power-mpwr-stock-is-up-89-today-chip-rally-lifts-peers))
@@ -37,14 +38,13 @@ Designs CPUs and GPUs for PCs, servers and AI data centers; Nvidia's main AI chi
 - **2026-11-23** — AMD closed up 6.85% at $453.46, recovering part of last week's slide as chip stocks rebounded on Jensen Huang's return to Nvidia, though it lagged Nvidia's 31.5% jump and Micron's 19% gain. ([source](https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-301-5046476))
 - **2026-11-23** — TipRanks said Bernstein's Mark Newman kept his Buy rating and $650 target after the Hunterbrook short report, which AMD says misrepresents its practices. ([source](https://www.tipranks.com/news/amd-stock-rallies-nearly-8-as-a-bernstein-analyst-remains-bullish-despite-the-hunterbrook-short-report))
 - **2026-11-20** — AMD closed down 13.25% ($64.80) at $424.39, extending its slide after the Hunterbrook short report as the chip selloff deepened and the Nasdaq fell 5.28%; it had already been down about 6% before the open. ([source](https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html))
-- **2026-11-20** — Fed Watch Advisors founder Ben Emons said the post-Anthropic relief rally had given way to worries that China-compliance risk is spreading across the AI trade; AMD repeated that the report misrepresents its business and that it complies with U.S. export controls. ([source](https://finance.yahoo.com/markets/stocks/article/amd-stock-gets-drilled-again-in-the-wake-of-surprise-short-seller-report-100450073.html))
 
 ## Coming up
 
-- **December 2026** — two investor events announced alongside the earnings date (exact dates not found)
+- **2026-12-09** — AMD at the Barclays 24th Annual Global Technology Conference, 9:55 a.m. PT (per AMD's investor-relations events page)
 - **Early February 2027** — Q4 2026 earnings (estimated, not yet confirmed)
 
 ## Bull case / bear case
 
-- **Bull:** Analysts (Bernstein Buy at $650; BofA Buy at $700; Oppenheimer Outperform at $600; Goldman top pick; a Buy consensus near $643 per Benzinga) cite AI data-center demand, the MI450/Helios ramp and GPU deals with OpenAI, Meta and Anthropic, Q3 data-center revenue near $8.5B, a ~$17B Q4 guide and a reiterated 80%+ 2027 revenue-growth outlook (UBS conference, Dec. 1); the Waymo autonomous-driving win broadens the embedded business, and AMD says it complies with export rules.
+- **Bull:** Analysts (Bernstein Buy at $650; BofA Buy at $700; Oppenheimer Outperform at $600; Goldman top pick; a Buy consensus near $643 per Benzinga) cite AI data-center demand, the MI450/Helios ramp and GPU deals with OpenAI, Meta and Anthropic, Q3 data-center revenue near $8.5B, a ~$17B Q4 guide and a reiterated 80%+ 2027 revenue-growth outlook (UBS conference, Dec. 1); the Waymo autonomous-driving win broadens the embedded business, HPE began shipping Helios racks and added EPYC-based servers (Dec 2), and AMD says it complies with export rules.
 - **Bear:** Hunterbrook's short report alleges China exposure and heavy customer-financing commitments (AMD denies wrongdoing; Reuters could not verify) and has drawn law-firm probes; a resale registration for ~337M warrant shares (~20.5% of the company) highlights dilution, Waymo deal terms are undisclosed and Embedded is a small segment, and critics cite reliance on on-time Helios shipments, lower gross-margin guidance and sector export scrutiny, with the stock still roughly 29% below its October high.

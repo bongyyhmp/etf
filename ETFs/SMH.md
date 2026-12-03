@@ -4,18 +4,18 @@ ticker: SMH
 issuer: VanEck
 aum: $75B
 expense_ratio: 0.35%
-return_ytd: 22.2
-return_1y: 27.0
-data_as_of: 2026-11-27
+return_ytd: 26.5
+return_1y: 27.1
+data_as_of: 2026-12-02
 tags: [etf]
 ---
 
 # SMH — VanEck Semiconductor ETF
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (as of Dec 2, 2026)
 > **Tracks:** MVIS US Listed Semiconductor 25  
 > **Issuer:** VanEck · **Assets:** $75B · **Expense ratio:** 0.35%  
-> **Return:** +22.2% this year · +27.0% over 1 year (dividends reinvested)  
+> **Return:** +26.5% this year · +27.1% over 1 year (dividends reinvested)  
 > **Holdings:** 25 stocks · top 10 ≈ 69% of the fund
 
 ## Top 10 holdings
@@ -41,6 +41,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-12-03** — Chip stocks rebounded as the PHLX Semiconductor Index closed up about 3.9% even as Nvidia slipped 0.8% during Jensen Huang's Senate testimony; Micron (about +7% late, after a Goldman upgrade to Buy), AMD (about +6%), Intel and Texas Instruments (about +4% intraday) and NXP (about +8% late) were among the gainers. ([source](https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c), [stocks](https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/), [Nvidia](https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today))
 - **2026-12-02** — Fell with chip stocks as the PHLX Semiconductor Index dropped 2.59% to 9,626.80 on renewed Washington scrutiny of top holding Nvidia (closed -3.2% after a reported DOJ subpoena); TSMC's US shares slipped about 1-2% and equipment makers KLA and Applied Materials fell about 4-5% intraday. ([source](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026), [Nvidia](https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html))
 - **2026-12-01** — Chip stocks had their best start to a December in nearly 30 years, per Yahoo Finance: the PHLX Semiconductor Index rose about 4.7% after industry group WSTS raised its 2026 chip-sales forecast to about $1.8T and a report said the White House is weighing a government stake in Nvidia. Holdings AMD (about +8–9%), Broadcom and Micron (about +5–6%) led intraday, while Qualcomm lagged. ([source](https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html), [index](https://jbiznews.com/nasdaq-composite-climbs-1-31-as-chip-stocks-soar-4-71-oil-jumps-4-68-dow-jones-industrial-average-up-0-22-to-50935-33/))
 - **2026-11-30** — Chip stocks extended their rebound into month-end, led by memory makers: holding SK hynix's US shares rose 6.7% and Micron led chip gains, while Broadcom also rose after Morgan Stanley swapped Nvidia for Broadcom as its top chip pick. Going into the session the fund was down 15.8% for November after a 14.2% drop in October, and 247 Wall St. noted the PHLX Semiconductor Index needed a 4.7% gain to avoid back-to-back double-digit monthly losses for the first time since 2008. ([source](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html), [stocks](https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026), [month](https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/))

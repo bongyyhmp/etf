@@ -4,7 +4,7 @@ ticker: AAPL
 company: Apple
 sector: Technology
 held_by: [VGT, XLK, VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 
@@ -22,7 +22,7 @@ Makes the iPhone, Mac, iPad and wearables, and earns a growing share from servic
 | [[XLK]] | 16.9% |
 | [[VUG]] | 15.5% |
 | [[QQQ]] | 9.4% |
-| [[IVV]] | 8.5% |
+| [[IVV]] | 8.0% |
 | [[SPY]] | 8.5% |
 | [[VOO]] | 8.5% |
 | [[VTI]] | 7.5% |

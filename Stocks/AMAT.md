@@ -4,7 +4,7 @@ ticker: AMAT
 company: Applied Materials
 sector: Technology
 held_by: [SMH]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 
@@ -37,6 +37,7 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 
 ## Coming up
 
+- **2026-12-08** — Wells Fargo TMT Summit fireside chat with Tim Deane, SVP of Applied Global Services, 11:45 a.m. ET (company release)
 - **Mid-February 2027** — fiscal Q1 2027 results (estimated; date not yet announced); company guidance ~$11.10B revenue (±$0.5B), $4.35 adjusted EPS (±$0.20)
 
 ## Bull case / bear case

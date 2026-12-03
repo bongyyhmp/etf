@@ -4,7 +4,7 @@ ticker: META
 company: Meta Platforms
 sector: Communication Services
 held_by: [VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 

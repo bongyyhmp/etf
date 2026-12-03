@@ -4,7 +4,7 @@ ticker: KO
 company: Coca-Cola
 sector: Consumer Staples
 held_by: [SCHD]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 

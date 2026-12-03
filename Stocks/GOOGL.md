@@ -4,7 +4,7 @@ ticker: GOOGL
 company: Alphabet (Google)
 sector: Communication Services
 held_by: [VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 
@@ -20,13 +20,14 @@ Owns Google Search, YouTube, Android and Google Cloud; most revenue comes from a
 |---|---|
 | [[VUG]] | 8.5% |
 | [[QQQ]] | 5.7% |
-| [[IVV]] | 4.7% |
+| [[IVV]] | 4.8% |
 | [[SPY]] | 4.7% |
 | [[VOO]] | 4.7% |
 | [[VTI]] | 4.1% |
 
 ## Recent news
 
+- **2026-12-03** — Alphabet extended its pullback early, with Class A at $288.06 around 8:11 a.m. ET (about 1.2% lower) after closing Wednesday at $291.63, down roughly 2.8% (FinanceFeeds); no Thursday close was found as the Nasdaq ended up about 0.1% (Yahoo Finance). Google joined Amazon, Microsoft, Apple and other tech firms in backing a U.S. security-agency call for a faster move to post-quantum encryption, a warning that sent bitcoin to a two-year low. ([source](https://financefeeds.com/alphabet-goog-stock-285-thursday-extends-wednesday-drop-bull-298-bear-272/), [Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html))
 - **2026-12-02** — Alphabet gave back part of its rally, down 2.29% at $293.09 at 11:05 a.m. ET (Motley Fool) and 2.22% at $293.31 at 1:12 p.m. (JournalArta, which found no clear company catalyst) as investors rotated out of tech and the Nasdaq closed down 0.45%; Finexus pointed to antitrust-remedy worries and reports that Amazon is speeding up its own browser, and a Motley Fool piece flagged a second straight quarter of negative free cash flow (-$9.1B in Q3) with 2026 capex guided to $195B-$205B. A Dec. 2 close was not found. ([source](https://journalarta.com/en/2026/12/03/alphabet-shares-fall-2-22-as-the-sp-500-gains/), [Fool](https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/), [Finexus](https://api.finexus.net/api/news/earnings/131391/html), [indexes](https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/))
 - **2026-12-02** — Baird kept Outperform and nudged its target to $383 from $380, arguing the market underrates external TPU chip sales and that Google Cloud revenue could near $500B around 2030, with its 2027 estimate about 8% above consensus (financefeeds, citing Investing.com). ([source](https://financefeeds.com/alphabet-goog-stock-295-wednesday-baird-lifts-target-on-tpu-sales-bull-322-bear-272/))
 - **2026-12-01** — Alphabet extended its rebound, trading at $298.89 (+1.26%) in a $294.55-$301.68 range per the Motley Fool, with a JournalArta headline putting the close at $299.98, ahead of the S&P 500's 0.82% gain (JBizNews); the Fool noted an ~11% five-day rise but flagged record five-year CDS spreads near 95 bp (Barclays data), a cut in the 2027 EPS consensus to $14.84 and Evercore's Mark Mahaney expecting shares to tread water for three months on tougher search comparisons. ([source](https://www.fool.com/investing/2026/12/01/is-google-s-rally-getting-ahead-of-reality/)) ([close](https://journalarta.com/en/2026/12/02/alphabet-stock-closes-at-299-98-outperforming-the-sp-500/)) ([index](https://jbiznews.com/nasdaq-composite-climbs-1-31-as-chip-stocks-soar-4-71-oil-jumps-4-68-dow-jones-industrial-average-up-0-22-to-50935-33/))
@@ -38,15 +39,14 @@ Owns Google Search, YouTube, Android and Google Cloud; most revenue comes from a
 - **2026-11-26** — With Wall Street shut for Thanksgiving, Alphabet Class A traded at EUR 250.75 on Tradegate at 13:08 CET, up 0.8%, per aktiencheck.de, which said Wednesday's intraday low near $263 marked a new 12-month low that held; it counted 53 Buy and 5 Hold ratings among 58 analysts (no Sells, as of Nov 20) with average targets around $375-$397. The Class C shares closed Wednesday down about 2.0% at $270.98 (Motley Fool quote bar). ([source](https://aktiencheck.de/artikel/alphabet-aktienanalyse-zwoelfmonatstief-vor-thanksgiving-51-milliarden-dollar), [GOOG](https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-nvidia-slides-3-9-as-the-market-considers-hot-pce-inflation-data-and-new-tariff-proposals/))
 - **2026-11-25** — Alphabet Class A closed down 2.1% at $273.10 (Techi) after opening down 5.6% (TradingKey), a second straight decline, as five-year credit default swap spreads on Alphabet hit record highs alongside Oracle and CoreWeave on doubts about the payback from data-center spending; JournalArta noted DoubleLine has been buying AA-rated hyperscaler bonds, including Alphabet's, and that Q3 capex of $51.4B left free cash flow at about -$9.1B. ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/)) ([source](https://www.tradingkey.com/news/market-movers/262322208-market-movers-googl-20261125)) ([source](https://journalarta.com/en/2026/11/26/alphabet-stock-slides-to-270-as-credit-concerns-deepen/))
 - **2026-11-24** — Alphabet Class A fell about 1.1% to $279.05 per Investing.com's closing table as the Nasdaq dropped 1.48%, while Anthropic, about 13.7% owned by Alphabet per the Motley Fool, closed at $81.91 (-6.5%), below its $83 IPO price. ([source](https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086-5049102), [Fool](https://www.fool.com/investing/2026/11/24/which-magnificent-seven-stocks-win-from-anthropics-ipo/))
-- **2026-11-23** — Alphabet Class A closed up about 6.3% at $282.10 (financefeeds, citing CNBC data; Investing.com), roughly matching the Nasdaq's 6.5% rebound after Nvidia reinstated Jensen Huang, having started the day just above its $264.22 52-week low. ([source](https://financefeeds.com/stock-market-today-nasdaq-jumps-6-5-percent-as-huang-returns/), [Investing.com](https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-301-5046476))
 
 ## Coming up
 
 - **2026-12-09** — Broadcom's quarterly report, watched as a read on TPU demand (per Trefis and 24/7 Wall St.)
-- **Early February 2027** — Q4 earnings and 2027 spending plan (timing per Trefis; exact date not confirmed; Q3 was reported Oct 28)
+- **Early February 2027** — Q4 earnings and 2027 spending plan (FinanceFeeds estimates around Feb. 3; not confirmed by Alphabet; Q3 was reported Oct 28)
 - **2027** — TPU 8tx and TPU 8i Max availability (per Google's Amin Vahdat, via GuruFocus); Ming-Chi Kuo reports 8i shipment plans were trimmed
 
 ## Bull case / bear case
 
 - **Bull:** Bulls (Truist Buy at $410, Baird Outperform at $383, Morgan Stanley naming it an AI stock to add, Yorkville's Dan Ives, CFRA, TD Cowen and Guggenheim at Buy; 53 of 58 analysts at Buy per aktiencheck.de) cite Google Cloud revenue up 103% to $30.7B in Q3, a growing external TPU business that Baird says the market underrates, a ~13.5% Anthropic stake, a billion-user Gemini app and a ~19x 2027 earnings multiple (Trefis); Truist expects search to re-accelerate in 2H 2027 as Google plans an agent-style Search.
-- **Bear:** Bears cite the Q3 EPS miss, search-ad growth slowing to 12%, AI risk to search, antitrust remedies and heavy capex leaving free cash flow negative for a second straight quarter (-$9.1B in Q3) with 2026 capex of $195B-$205B, record CDS spreads and a 2027 EPS consensus cut to $14.84 (Motley Fool); Evercore's Mahaney expects a flat three months, Kuo reports 2027 TPU shipment cuts, it rents outside compute from SpaceX, a securities class action over Gemini 3.5 Pro disclosures is pending, and shares slipped about 2% on Dec. 2, still well below the 52-week high.
+- **Bear:** Bears cite the Q3 EPS miss, search-ad growth slowing to 12%, AI risk to search, antitrust remedies and heavy capex leaving free cash flow negative for a second straight quarter (-$9.1B in Q3) with 2026 capex of $195B-$205B, record CDS spreads and a 2027 EPS consensus cut to $14.84 (Motley Fool); Evercore's Mahaney expects a flat three months, Kuo reports 2027 TPU shipment cuts, it rents outside compute from SpaceX, a securities class action over Gemini 3.5 Pro disclosures is pending, and shares fell about 2.8% on Dec 2 and slipped again early Dec 3, still well below the 52-week high.

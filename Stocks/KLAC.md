@@ -4,7 +4,7 @@ ticker: KLAC
 company: KLA
 sector: Technology
 held_by: [SMH, SOXX]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 

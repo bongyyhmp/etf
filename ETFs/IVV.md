@@ -4,38 +4,38 @@ ticker: IVV
 issuer: BlackRock iShares
 aum: $861B
 expense_ratio: 0.03%
-return_ytd: 7.7
-return_1y: 8.4
-data_as_of: 2026-11-27
+return_ytd: 9.3
+return_1y: 9.9
+data_as_of: 2026-12-01
 tags: [etf]
 ---
 
 # IVV — iShares Core S&P 500 ETF
 
-> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
+> [!info] Snapshot (returns as of Dec 1, 2026; assets as of Dec 1)
 > **Tracks:** S&P 500  
 > **Issuer:** BlackRock iShares · **Assets:** $861B · **Expense ratio:** 0.03%  
-> **Return:** +7.7% this year · +8.4% over 1 year (dividends reinvested)  
+> **Return:** +9.3% this year · +9.9% over 1 year (dividends reinvested)  
 
 
-This fund tracks the same index as [[VOO]], so its holdings are the same; the weights below are VOO's.
+This fund tracks the same index as [[VOO]], so it holds the same stocks; the weights below come from IVV's own latest filing.
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AAPL]] — Apple | 8.4% |
-| 2 | [[MSFT]] — Microsoft | 5.9% |
-| 3 | [[NVDA]] — NVIDIA | 5.8% |
-| 4 | [[GOOGL]] — Alphabet (Google) | 4.6% |
+| 1 | [[AAPL]] — Apple | 8.0% |
+| 2 | [[NVDA]] — NVIDIA | 5.8% |
+| 3 | [[MSFT]] — Microsoft | 5.6% |
+| 4 | [[GOOGL]] — Alphabet (Google) | 4.8% |
 | 5 | [[AMZN]] — Amazon | 4.0% |
-| 6 | [[AVGO]] — Broadcom | 2.4% |
+| 6 | [[AVGO]] — Broadcom | 2.5% |
 | 7 | [[META]] — Meta Platforms | 2.2% |
-| 8 | [[TSLA]] — Tesla | 1.8% |
-| 9 | [[LLY]] — Eli Lilly | 1.7% |
+| 8 | [[TSLA]] — Tesla | 1.9% |
+| 9 | [[LLY]] — Eli Lilly | 1.8% |
 | 10 | [[BRK-B]] — Berkshire Hathaway | 1.7% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. Tesla (1.80%) moved ahead of Eli Lilly (1.73%) to #8.*
+*Holdings from IVV's own Sep 30, 2026 SEC filing (501 holdings; previously VOO's Jun 30 filing was used); weights estimated by ChartRow at Dec 2, 2026 prices. Same ten names; NVIDIA (5.76%) is now ahead of Microsoft (5.55%). Next in line: [[JPM]] — JPMorgan Chase (1.36%), [[MU]] — Micron (1.27%), [[AMD]] — AMD (1.17%).*
 
 ## Sector mix
 
@@ -55,6 +55,6 @@ This fund tracks the same index as [[VOO]], so its holdings are the same; the we
 
 ## Sources
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/ivv)
-- [Fund holdings](https://chartrow.com/quote/voo/holdings)
+- [Fund holdings](https://chartrow.com/quote/ivv/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets)](https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf-ivv)

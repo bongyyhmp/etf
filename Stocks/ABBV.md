@@ -4,7 +4,7 @@ ticker: ABBV
 company: AbbVie
 sector: Healthcare
 held_by: [VTV]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 

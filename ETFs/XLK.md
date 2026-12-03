@@ -4,18 +4,18 @@ ticker: XLK
 issuer: State Street SPDR
 aum: $113B
 expense_ratio: 0.08%
-return_ytd: 11.6
-return_1y: 13.4
-data_as_of: 2026-11-27
+return_ytd: 14.4
+return_1y: 14.0
+data_as_of: 2026-12-02
 tags: [etf]
 ---
 
 # XLK — Technology Select Sector SPDR Fund
 
-> [!info] Snapshot (returns as of Nov 27, 2026; assets as of Dec 1)
+> [!info] Snapshot (returns as of Dec 2, 2026; assets as of Dec 1)
 > **Tracks:** Technology Select Sector Index (S&P 500 tech stocks)  
 > **Issuer:** State Street SPDR · **Assets:** $113B · **Expense ratio:** 0.08%  
-> **Return:** +11.6% this year · +13.4% over 1 year (dividends reinvested)  
+> **Return:** +14.4% this year · +14.0% over 1 year (dividends reinvested)  
 > **Holdings:** 74 stocks · top 10 ≈ 67% of the fund
 
 ## Top 10 holdings

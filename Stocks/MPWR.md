@@ -4,7 +4,7 @@ ticker: MPWR
 company: Monolithic Power Systems
 sector: Technology
 held_by: [SOXX]
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [stock]
 ---
 

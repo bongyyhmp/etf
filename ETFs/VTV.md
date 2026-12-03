@@ -5,17 +5,17 @@ issuer: Vanguard
 aum: $191B
 expense_ratio: 0.04%
 return_ytd: 19.0
-return_1y: 20.7
-data_as_of: 2026-11-27
+return_1y: 20.8
+data_as_of: 2026-12-01
 tags: [etf]
 ---
 
 # VTV — Vanguard Value ETF
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (as of Dec 1, 2026)
 > **Tracks:** CRSP US Large Cap Value  
 > **Issuer:** Vanguard · **Assets:** $191B · **Expense ratio:** 0.04%  
-> **Return:** +19.0% this year · +20.7% over 1 year (dividends reinvested)  
+> **Return:** +19.0% this year · +20.8% over 1 year (dividends reinvested)  
 > **Holdings:** 306 stocks · top 10 ≈ 23% of the fund
 
 ## Top 10 holdings

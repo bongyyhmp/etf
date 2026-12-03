@@ -2,20 +2,20 @@
 type: etf
 ticker: VUG
 issuer: Vanguard
-aum: $202B
+aum: $207B
 expense_ratio: 0.04%
-return_ytd: -0.4
-return_1y: -0.4
-data_as_of: 2026-11-27
+return_ytd: 1.9
+return_1y: 1.3
+data_as_of: 2026-12-02
 tags: [etf]
 ---
 
 # VUG — Vanguard Growth ETF
 
-> [!info] Snapshot (as of Nov 27, 2026)
+> [!info] Snapshot (as of Dec 2, 2026)
 > **Tracks:** CRSP US Large Cap Growth  
-> **Issuer:** Vanguard · **Assets:** $202B · **Expense ratio:** 0.04%  
-> **Return:** -0.4% this year · -0.4% over 1 year (dividends reinvested)  
+> **Issuer:** Vanguard · **Assets:** $207B · **Expense ratio:** 0.04%  
+> **Return:** +1.9% this year · +1.3% over 1 year (dividends reinvested)  
 > **Holdings:** 146 stocks · top 10 ≈ 66% of the fund
 
 ## Top 10 holdings
