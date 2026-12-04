@@ -9,3 +9,4 @@ tags: [sector]
 
 - [[GOOGL]] — Alphabet (Google)
 - [[META]] — Meta Platforms
+- [[VZ]] — Verizon Communications

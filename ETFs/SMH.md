@@ -4,36 +4,36 @@ ticker: SMH
 issuer: VanEck
 aum: $75B
 expense_ratio: 0.35%
-return_ytd: 26.5
-return_1y: 27.1
-data_as_of: 2026-12-02
+return_ytd: 30.3
+return_1y: 29.2
+data_as_of: 2026-12-03
 tags: [etf]
 ---
 
 # SMH — VanEck Semiconductor ETF
 
-> [!info] Snapshot (as of Dec 2, 2026)
+> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** MVIS US Listed Semiconductor 25  
 > **Issuer:** VanEck · **Assets:** $75B · **Expense ratio:** 0.35%  
-> **Return:** +26.5% this year · +27.1% over 1 year (dividends reinvested)  
-> **Holdings:** 25 stocks · top 10 ≈ 69% of the fund
+> **Return:** +30.3% this year · +29.2% over 1 year (dividends reinvested)  
+> **Holdings:** 25 stocks · top 10 ≈ 68% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[NVDA]] — NVIDIA | 17.7% |
+| 1 | [[NVDA]] — NVIDIA | 16.6% |
 | 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.9% |
-| 3 | [[AVGO]] — Broadcom | 6.4% |
-| 4 | [[TXN]] — Texas Instruments | 6.4% |
-| 5 | [[AMD]] — Advanced Micro Devices | 5.4% |
-| 6 | [[QCOM]] — Qualcomm | 5.0% |
-| 7 | [[ADI]] — Analog Devices | 4.9% |
-| 8 | [[KLAC]] — KLA | 4.5% |
-| 9 | [[ASML]] — ASML Holding | 4.5% |
-| 10 | [[MU]] — Micron Technology | 4.1% |
+| 3 | [[AVGO]] — Broadcom | 6.6% |
+| 4 | [[TXN]] — Texas Instruments | 6.2% |
+| 5 | [[AMD]] — Advanced Micro Devices | 5.8% |
+| 6 | [[ADI]] — Analog Devices | 4.9% |
+| 7 | [[KLAC]] — KLA | 4.7% |
+| 8 | [[MU]] — Micron Technology | 4.6% |
+| 9 | [[QCOM]] — Qualcomm | 4.4% |
+| 10 | [[ASML]] — ASML Holding | 4.4% |
 
-*Holdings from the fund's Sep 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. After Micron's Nov 27 jump it (4.1%) moved into the top 10, and [[AMAT]] — Applied Materials (4.05%) slipped to #11, just ahead of SK hynix ADRs (3.95%).*
+*Holdings from the fund's Sep 30, 2026 SEC filing; weights estimated by ChartRow at Dec 3, 2026 prices (previously Nov 27). Same ten names; Qualcomm slipped from #6 to #9 and Micron rose to #8. SK hynix ADRs (4.35%) are #11, close behind ASML (4.38%), with [[AMAT]] — Applied Materials (4.05%) at #12.*
 
 ## Sector mix
 

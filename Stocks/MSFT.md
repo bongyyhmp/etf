@@ -4,7 +4,7 @@ ticker: MSFT
 company: Microsoft
 sector: Technology
 held_by: [XLK, VGT, VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,17 +18,18 @@ Sells Windows, Office/Microsoft 365 and Azure cloud services; a major AI investo
 
 | ETF | Weight |
 |---|---|
-| [[VGT]] | 12.9% |
-| [[XLK]] | 11.6% |
-| [[VUG]] | 10.8% |
-| [[QQQ]] | 6.7% |
+| [[VGT]] | 12.6% |
+| [[XLK]] | 11.3% |
+| [[VUG]] | 10.7% |
+| [[QQQ]] | 6.5% |
 | [[IVV]] | 5.6% |
 | [[SPY]] | 5.9% |
 | [[VOO]] | 5.9% |
-| [[VTI]] | 5.3% |
+| [[VTI]] | 5.2% |
 
 ## Recent news
 
+- **2026-12-04** — Microsoft fell 2.9% to $453.55 shortly after the open (GuruFocus) and a later 24/7 Wall St. quote showed $450.00 (-3.66%), after a WSJ report that OpenAI's revenue had stalled near a $50B run rate and was trailing its internal Q4 goal; GuruFocus said the report clouds the value of Microsoft's ~27% OpenAI stake (about $135B under the October 2025 terms) and OpenAI's $250B incremental Azure commitment, though the drop was milder than chipmakers' ~8% slides. ([source](https://www.gurufocus.com/news/9240307/microsoft-stocks-fall-29-as-openai-revenue-report-clouds-its-27-stake), [24/7 Wall St.](https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/))
 - **2026-12-03** — Microsoft slid about 2% and was down 2.16% at $466.24 late in the morning (Finexus), dipping below its 200-day average (about $468). TipRanks had it off nearly 2% in the afternoon; a close was not found. The Nasdaq rose about 0.3% (Kiplinger). The drop came a day after Microsoft, Amazon, Anthropic and others backed the NSA's call to speed up the move to post-quantum encryption, and IBTimes tied it to big-tech encryption worries. Finexus also cited S&P Global Market Intelligence raising its 2026-2030 hyperscaler AI-spending estimate to $5.8T, along with outage costs and EU and UK regulatory scrutiny. Separately, Aseity Research, in a Dec. 2 note reported by Ad-hoc News, cut the stock to Sell. It projects fiscal 2027 capex near $184B, a free-cash-flow drop of about 36% and a probability-weighted value of $343 a share. ([source](https://api.finexus.net/api/news/earnings/132502/html), [TipRanks](https://www.tipranks.com/news/microsoft-joins-call-for-stronger-encryption-microsoft-stock-nasdaqmsft-slips), [IBTimes](https://www.ibtimes.com.au/microsoft-shares-fall-ai-encryption-outage-costs-1879748), [StockTitan](https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026), [Aseity](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/aseity-cuts-microsoft-to-sell-as-capex-crunch-meets-a-half-billion-dollar-outlook-bill/70581797), [indexes](https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today))
 - **2026-12-02** — Microsoft eased again, down 0.53% at $472.93 at 10:02 a.m. ET from a $475.46 Dec. 1 close (JournalArta, which saw no company-specific catalyst and noted a 4.68% five-session drop and a price about 8.75% under the 50-day average); the Motley Fool's midday quote bar showed $472.51 (-0.6%) as money rotated from tech into defensive sectors and the Nasdaq closed down 0.45% (S&P 500 -0.04%). Tradingpedia later put the Dec. 2 close at $476.54, up 0.23%, then $473.40 after hours. ([source](https://journalarta.com/en/2026/12/02/microsoft-shares-fall-to-472-93-as-they-lag-the-sp-500/), [Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/), [indexes](https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/), [close](https://www.tradingpedia.com/2026/12/03/msft-tests-470-support-as-targets-signal-33-upside/))
 - **2026-12-01** — Microsoft slid a day after AWS unveiled its Quick Docs, Sheets and Slides office apps, touching about $475, its lowest since August (HuggingNews); GuruFocus had it down 1.77% at $478.60 at 10:50 a.m. ET and Parameter later showed a 2.39% ($11.64) drop, while the S&P 500 closed up 0.82% and the Nasdaq 1.31% (JBizNews). Parameter also said the European Commission is expected to designate Azure a Digital Markets Act gatekeeper before the end of December, and GuruFocus saw pricing power for Copilot seats as the bigger question than near-term revenue. A confirmed close was not found. ([source](https://www.gurufocus.com/news/9232891/microsoft-stocks-slip-177-as-amazon-takes-aim-at-office-with-ai-apps)) ([Parameter](https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/)) ([low](https://huggingnews.com/us-markets/update-microsoft-shares-plunge-to-475-lowest-level-since-august-followin-2153fa99)) ([indexes](https://jbiznews.com/nasdaq-composite-climbs-1-31-as-chip-stocks-soar-4-71-oil-jumps-4-68-dow-jones-industrial-average-up-0-22-to-50935-33/))
@@ -40,7 +41,6 @@ Sells Windows, Office/Microsoft 365 and Azure cloud services; a major AI investo
 - **2026-11-24** — Reuters, citing internal memos, reported Microsoft declared a "Code Red" for Microsoft 365 core service health after its 24-hour Nov 12-13 outage; M365 Core president Jason Henderson set a goal of resolving future incidents worldwide within an hour and conceded the company is not there yet (via The Korea Times). The Motley Fool's untimestamped quote bar had shares about 0.1% higher near $493.07 (close not found). ([source](https://www.koreatimes.co.kr/world/20261125/microsoft-declares-code-red-after-historic-outage-internal-memos-show), [quote](https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/))
 - **2026-11-23** — Microsoft closed up about 1.6% at $492.50 per financefeeds (citing CNBC data), after trading up about 3.9% near $503 in the morning (GuruFocus), trailing the Nasdaq's 6.5% gain as chip stocks led the rebound on Jensen Huang's return to Nvidia. ([source](https://financefeeds.com/stock-market-today-nasdaq-jumps-6-5-percent-as-huang-returns/), [GuruFocus](https://www.tradingview.com/news/gurufocus:a00bd7020094b:0-microsoft-stocks-rise-3-9-with-a-perfect-gf-score-as-openai-contingency-plans-surface/))
 - **2026-11-23** — GuruFocus, citing Dataconomy, reported that Microsoft has prepared teams under AI chief Mustafa Suleyman for a scenario in which OpenAI withdraws access to its licensed technology, leaning on in-house MAI models; the report said OpenAI has not moved to cut access and the license runs through 2032. ([source](https://www.tradingview.com/news/gurufocus:a00bd7020094b:0-microsoft-stocks-rise-3-9-with-a-perfect-gf-score-as-openai-contingency-plans-surface/))
-- **2026-11-20** — Microsoft fell about 2.8% to roughly $484.52 per Investing.com's quotes as the Nasdaq sank 5.28% and the S&P 500 3.69% in a chip-led rout; Yahoo Finance's heat map had the stock down about 6% for the week. ([source](https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-193-5042683), [week](https://finance.yahoo.com/markets/article/chips-are-crashing-like-its-2008-as-the-nasdaq-100-nears-a-bear-market-192805534.html))
 
 ## Coming up
 
@@ -52,5 +52,5 @@ Sells Windows, Office/Microsoft 365 and Azure cloud services; a major AI investo
 
 ## Bull case / bear case
 
-- **Bull:** Analysts cite 48% Azure growth with demand above supply, $677B of commercial RPO (+73%), Anthropic's spending commitment and clearer AI pricing from Ignite. Targets include Bernstein $722, UBS and Goldman Sachs $700, Citi $680, Piper Sandler and Morgan Stanley $650 and JPMorgan $625; TipRanks puts the average near $632 with a Strong Buy consensus (35 Buy, 4 Hold). JPMorgan sees Copilot eventually adding $24B-$41B of revenue, AI chief Mustafa Suleyman dismisses overbuild fears (Finexus), and GuruFocus sees near-term revenue risk from AWS's office apps as small.
-- **Bear:** Skeptics cite a 12% drop in commercial bookings, quarterly capex more than doubling to $39.4B and falling free cash flow. Aseity Research cut the stock to Sell, projecting ~$184B of fiscal 2027 capex and a ~36% FCF drop, and a Seeking Alpha contributor rates it Sell. S&P Global raised its hyperscaler AI-spending estimate. Other worries: the Outlook outage's up-to-$500M cost, AWS's rival office apps, an expected EU DMA gatekeeper designation plus a UK CMA review, and OpenAI-access contingency planning. Shares slipped below their 200-day average on Dec. 3 (Finexus).
+- **Bull:** Analysts cite 48% Azure growth with demand above supply, $677B of commercial RPO (+73%), Anthropic's spending commitment and clearer AI pricing from Ignite. Targets include Bernstein $722, UBS and Goldman $700, Citi $680, Piper Sandler and Morgan Stanley $650 and JPMorgan $625 (TipRanks average ~$632, Strong Buy). GuruFocus puts shares about 25% below its fair-value estimate and argues a broad Azure customer base cushions OpenAI risk; JPMorgan sees Copilot eventually adding $24B-$41B of revenue.
+- **Bear:** Skeptics cite a 12% drop in commercial bookings, quarterly capex more than doubling to $39.4B and falling free cash flow; Aseity Research rates it Sell, projecting ~$184B of fiscal 2027 capex. A WSJ report of stalled OpenAI revenue (shares about -3% on Dec. 4) raised questions about its ~27% OpenAI stake and $250B Azure commitment (GuruFocus). Other worries: the Outlook outage's cost, AWS's rival office apps, an expected EU DMA gatekeeper designation, a UK CMA review, and shares below the 200-day average.

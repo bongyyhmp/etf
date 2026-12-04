@@ -4,7 +4,7 @@ ticker: NVDA
 company: NVIDIA
 sector: Technology
 held_by: [SMH, VGT, XLK, VUG, SOXX, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,19 +18,21 @@ Designs the GPUs and networking gear that power most AI data centers, plus gamin
 
 | ETF | Weight |
 |---|---|
-| [[SMH]] | 18.2% |
-| [[VGT]] | 14.1% |
-| [[XLK]] | 12.5% |
-| [[VUG]] | 10.2% |
-| [[SOXX]] | 8.4% |
-| [[QQQ]] | 6.9% |
+| [[SMH]] | 16.6% |
+| [[VGT]] | 13.9% |
+| [[XLK]] | 11.9% |
+| [[VUG]] | 10.1% |
+| [[SOXX]] | 7.4% |
+| [[QQQ]] | 6.5% |
 | [[IVV]] | 5.8% |
-| [[SPY]] | 5.9% |
-| [[VOO]] | 5.9% |
-| [[VTI]] | 5.0% |
+| [[SPY]] | 5.8% |
+| [[VOO]] | 5.8% |
+| [[VTI]] | 4.9% |
 
 ## Recent news
 
+- **2026-12-04** — Nvidia sank about 8-9% (it hit $136.51 intraday from a $150.57 Dec. 3 close, per EveryMegawatt; a later 24/7 Wall St. quote showed $138.81, -7.81%) after Semafor reported the company would likely miss Friday's deadline for its fiscal Q3 10-Q for a second time; the drop coincided with a WSJ report that OpenAI's annualized revenue (~$50B) had stalled and trailed its internal Q4 target, which hit AI stocks broadly. ([source](https://theinference.org/article/nvidia-is-expected-to-miss-today-s-10-q-deadline-for-a-second-time-with-the-stock-down-8-to-137-97), [EveryMegawatt](https://everymegawatt.com/nvidia-10-q-delay-five-day-invoice), [24/7 Wall St.](https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html))
+- **2026-12-04** — As of about 12:50 p.m. ET, neither the 10-Q nor a late-filing notice (Form 12b-25) had appeared on EDGAR, and Nvidia had given no public reason; such a notice would generally be due Dec. 7, letting the report count as timely if filed by Dec. 9. D.A. Davidson's Gil Luria guessed the delay reflects added disclosures tied to Huang's congressional testimony, while flagging a possible restatement as his bigger worry; no filing outcome had been confirmed by the close in sources found. ([source](https://trendandticker.com/news/markets/semiconductors/2026-12-04/nvidia-nvda-10-q-deadline-filing-delay-report), [Kiosk News](https://kiosknews.app/article/76e001ba6c8737fb), [The Inference](https://theinference.org/article/nvidia-is-expected-to-miss-today-s-10-q-deadline-for-a-second-time-with-the-stock-down-8-to-137-97))
 - **2026-12-03** — Nvidia ended down 0.8% (Kiplinger) after falling about 3% early, while most chip stocks rallied (AMD up about 6%, Intel about 4%, per Yahoo Finance). After the hearing the Senate Banking Committee voted unanimously to let Chairman Tim Scott subpoena Commerce Secretary Howard Lutnick if he does not show up for his promised Dec. 17 hearing on what Commerce knew about chip smuggling (Yahoo News). Kiplinger reported that the committee called Huang's answers evasive and plans to widen its probe, including subpoenaing Nvidia's board. The Korea Times said lawmakers want to pass the bipartisan Chip Security Act and AI Overwatch Act before year-end. ([source](https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today), [Yahoo News](https://www.yahoo.com/news/politics/articles/senators-vote-subpoena-commerce-sec-182912379.html), [Yahoo Finance](https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html), [Korea Times](https://www.koreatimes.co.kr/world/20261204/jensen-huang-acknowledges-nvidia-chip-smuggling-into-china))
 - **2026-12-03** — Huang testified publicly before the Senate Banking Committee for more than three hours. He conceded that computers containing Nvidia chips were likely smuggled into China. He blamed a complex supply chain with many intermediaries and said Nvidia never knowingly diverted its technology. On Megaspeed, he said Nvidia has found no evidence that it smuggled chips but is still investigating. Nvidia's general counsel put Megaspeed on a no-ship list after staff on a 2025 Malaysia site visit got the sense some boxes were being kept from inspection. On Alice Huang, he said he never gave her sensitive information and did not believe she was a spy. He said he did not report the relationship to the board or the government, on his lawyers' advice, and added "I should have been more careful." He also confirmed a $25M donation toward the White House ballroom. Chairman Tim Scott said national security had been jeopardized, and Ranking Member Elizabeth Warren said Huang should be prosecuted if he broke the law. Senators John Kennedy, Catherine Cortez Masto and Chris Van Hollen questioned the missed red flags and his closeness to President Trump. ([source](https://www.yahoo.com/news/politics/articles/jensen-huang-says-ai-chips-201202712.html), [Korea Times](https://www.koreatimes.co.kr/world/20261204/jensen-huang-acknowledges-nvidia-chip-smuggling-into-china))
 - **2026-12-02** — Nvidia closed down 3.16% at $151.72 as the chip index (SOX) fell 2.59% and the Nasdaq slipped 0.45%; Yahoo Finance, citing a person familiar with the matter, reported the Justice Department has subpoenaed Nvidia as a witness in its China chip-smuggling investigations, and Nvidia said it cooperates with all government requests. ([source](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026), [Yahoo Finance](https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html))
@@ -41,12 +43,10 @@ Designs the GPUs and networking gear that power most AI data centers, plus gamin
 - **2026-12-01** — At GTC Washington, D.C., business-unit leaders including Ian Buck and Justin Boitano gave spotlight talks in Huang's absence; Nvidia unveiled Kyber Galaxy, a Vera Rubin NVL72 system shrunk for orbital data centers and co-designed with SpaceX (first launches planned for 2027), a Nemotron 4 roadmap (Super due early 2027), and new uses for Groq-based LPX systems in security and quantum error correction, and restated its plan to build up to $500B of AI infrastructure in the U.S. ([source](https://creativestrategies.com/research/nvidia-gtc-washington-nemotron-4-orbital-compute-groq-lpx/), [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026))
 - **2026-11-30** — Nvidia closed up about 1.4% at $152.55 on the month's last session, after dipping below $150 premarket, while the chip index (SOX) rose 2.74%; it ended November down 25.5%, its worst month since April 2022 per TECHi, which tied the move to no single event. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [BigGo](https://finance.biggo.com/news/35d0057c-d972-44c2-963b-00fc7477dcfc))
 - **2026-11-30** — A day before Huang's congressional interviews, Nvidia announced expanded export-control compliance: non-U.S. neocloud customers must use its Fleet Intelligence location-verification software, it will keep post-shipment checks, apply Commerce's remote-access rules worldwide, and create a chief compliance officer (external candidates considered), a CEO-reporting chief security officer and a national-security team. ([source](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx), [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings))
-- **2026-11-30** — GTC Washington, D.C. opened without Huang on the agenda: The National reported he is unlikely to appear, and the Motley Fool said hyperscale VP Ian Buck is taking over the Dec. 1 keynote, with Nvidia promoting its Vera Rubin platform. ([source](https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/), [Motley Fool](https://www.fool.com/investing/2026/11/30/nvidia-stock-congress-and-gtc-collide-this-week/))
-- **2026-11-27** — Nvidia closed up 0.80% at $150.49 in the holiday-shortened session after an early gain of about 3% briefly turned into a midday dip; it remains about 8.8% below Monday's close, while the Philadelphia chip index rose 4.69% with all 30 members higher. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026)) ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey))
 
 ## Coming up
 
-- **2026-12-04** — Deadline (Friday) for the delayed fiscal Q3 10-Q; CFO Colette Kress said on Dec. 1 that it would come "soon," after extra diligence on risk disclosures (Yahoo Finance)
+- **2026-12-07** — Form 12b-25 late-filing notice for the fiscal Q3 10-Q generally due if the report is still not filed; the five-day grace period runs to **2026-12-09** (per Kiosk News and EveryMegawatt; Nvidia has not confirmed)
 - **2026-12-17** — Commerce Secretary Howard Lutnick due before Senate Banking on Nvidia chip smuggling; the committee has authorized a subpoena if he does not appear (Yahoo News)
 - **By year-end 2026** — Lawmakers aim to pass the Chip Security Act and AI Overwatch Act, which would tighten chip-export controls (per the Korea Times)
 - **Early 2027** — Further House hearing for Huang expected after the new Congress is sworn in (per lawmakers; no date set)
@@ -56,5 +56,5 @@ Designs the GPUs and networking gear that power most AI data centers, plus gamin
 
 ## Bull case / bear case
 
-- **Bull:** Supporters point to Huang's reinstatement and buy ratings such as Bernstein's Outperform ($200). They also cite the Q3 beat ($115.8B revenue) and a ~$130B Q4 guide that excludes China data-center sales. Other positives they name: Vera Rubin shipments, new GTC DC products, a valuation near 17x earnings (Motley Fool) and the expanded export-compliance program. In his Senate testimony, Huang said Nvidia never knowingly diverted chips and had found no evidence against Megaspeed. A muted -0.8% move on hearing day and reported White House interest in a government stake are also cited.
-- **Bear:** Critics point to mounting legal, political and governance overhangs. Huang conceded in public Senate testimony that Nvidia chips were likely smuggled into China, and senators of both parties questioned his account. Kiplinger reports a planned subpoena of Nvidia's board, Lutnick faces a Dec. 17 hearing, and export-control bills are pending. Other risks cited: DOJ subpoenas, a 10-Q due Dec. 4, a reported SEC review, a securities class action, and a reported halt of shipments to four Southeast Asian countries (Jefferies sees $44-62B of next year's data-center sales at risk). S&P has the rating on CreditWatch negative, and the stock is still about 35% below its October record.
+- **Bull:** Supporters point to Huang's reinstatement, the Q3 beat ($115.8B revenue) and a ~$130B Q4 guide that excludes China data-center sales, Vera Rubin shipments, a valuation near 17x earnings (Motley Fool) and buy ratings such as Bernstein's Outperform ($200). Huang told the Senate Nvidia never knowingly diverted chips and has expanded export compliance (including a new chief compliance officer role); D.A. Davidson's Gil Luria sees the 10-Q delay as most likely about non-material testimony-related disclosures, and reported White House interest in a stake is also cited.
+- **Bear:** Critics cite mounting legal, political and governance overhangs: a second missed 10-Q deadline with no stated reason (Luria flags restatement risk), a reported SEC review, DOJ subpoenas, a securities class action, Huang's concession that chips were likely smuggled to China, a planned subpoena of the board, Lutnick's Dec. 17 hearing and pending export-control bills. Jefferies sees $44-62B of next year's data-center sales at risk from a reported Southeast Asia shipment halt, S&P has the rating on CreditWatch negative, and OpenAI's stalled revenue (WSJ) helped drive a ~8% drop on Dec. 4.

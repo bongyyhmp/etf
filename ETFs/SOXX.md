@@ -2,38 +2,38 @@
 type: etf
 ticker: SOXX
 issuer: BlackRock iShares
-aum: $37B
+aum: $40B
 expense_ratio: 0.33%
-return_ytd: 40.9
-return_1y: 40.3
-data_as_of: 2026-12-02
+return_ytd: 47.0
+return_1y: 43.3
+data_as_of: 2026-12-03
 tags: [etf]
 ---
 
 # SOXX — iShares Semiconductor ETF
 
-> [!info] Snapshot (as of Dec 2, 2026)
+> [!info] Snapshot (as of Dec 3, 2026)
 > **Tracks:** NYSE Semiconductor Index (30 US-listed chip companies)  
-> **Issuer:** BlackRock iShares · **Assets:** $37B · **Expense ratio:** 0.33%  
-> **Return:** +40.9% this year · +40.3% over 1 year (dividends reinvested)  
-> **Holdings:** 30 stocks · top 10 ≈ 60% of the fund
+> **Issuer:** BlackRock iShares · **Assets:** $40B · **Expense ratio:** 0.33%  
+> **Return:** +47.0% this year · +43.3% over 1 year (dividends reinvested)  
+> **Holdings:** 30 stocks · top 10 ≈ 61% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AMD]] — Advanced Micro Devices | 9.2% |
-| 2 | [[NVDA]] — NVIDIA | 8.1% |
-| 3 | [[AVGO]] — Broadcom | 7.9% |
-| 4 | [[MU]] — Micron Technology | 7.5% |
-| 5 | [[TXN]] — Texas Instruments | 5.2% |
-| 6 | [[TSM]] — Taiwan Semiconductor (TSMC) | 5.0% |
-| 7 | [[ADI]] — Analog Devices | 4.7% |
-| 8 | [[NXPI]] — NXP Semiconductors | 4.4% |
-| 9 | [[MPWR]] — Monolithic Power Systems | 4.2% |
+| 1 | [[AMD]] — Advanced Micro Devices | 9.8% |
+| 2 | [[MU]] — Micron Technology | 8.1% |
+| 3 | [[AVGO]] — Broadcom | 8.0% |
+| 4 | [[NVDA]] — NVIDIA | 7.4% |
+| 5 | [[TXN]] — Texas Instruments | 5.0% |
+| 6 | [[TSM]] — Taiwan Semiconductor (TSMC) | 4.9% |
+| 7 | [[NXPI]] — NXP Semiconductors | 4.6% |
+| 8 | [[ADI]] — Analog Devices | 4.5% |
+| 9 | [[MPWR]] — Monolithic Power Systems | 4.5% |
 | 10 | [[KLAC]] — KLA | 4.1% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated at Nov 27, 2026 prices. KLA (4.12%) holds the #10 spot ahead of [[INTC]] — Intel (4.04%) and [[QCOM]] — Qualcomm (3.98%); [[AMAT]] — Applied Materials is no longer among the top 12.*
+*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated by ChartRow at Dec 3, 2026 prices (previously Nov 27). Same ten names; Micron moved up to #2 and NVIDIA slipped to #4, and NXP moved ahead of Analog Devices. KLA (4.13%) holds #10 just ahead of [[MRVL]] — Marvell (4.11%) and [[INTC]] — Intel (4.06%).*
 
 ## Sector mix
 
@@ -63,3 +63,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/soxx/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets)](https://www.ishares.com/us/products/239705/ishares-semiconductor-etf-soxx)
+- [BlackRock fund page (assets, holdings count)](https://www.blackrock.com/us/individual/products/239705/ishares-semiconductor-etf)

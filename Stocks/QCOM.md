@@ -4,7 +4,7 @@ ticker: QCOM
 company: Qualcomm
 sector: Technology
 held_by: [SMH, SCHD]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,11 +18,12 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 
 | ETF | Weight |
 |---|---|
-| [[SMH]] | 4.9% |
-| [[SCHD]] | 4.0% |
+| [[SMH]] | 4.4% |
+| [[SCHD]] | 3.9% |
 
 ## Recent news
 
+- **2026-12-04** — Qualcomm held up better than most chipmakers in a sector rout: it was down about 1.8% around midday (Al Jazeera, during Trump's TSMC speech) while the Philadelphia Semiconductor Index closed down 6.4% after a report that OpenAI's revenue run rate trails internal targets and a report that Nvidia would miss its 10-Q deadline (The Company Chronicle); a Kalkine headline said the selloff reached beyond AI-accelerator names. A Qualcomm close was not found. ([source](https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus), [market](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026), [Kalkine](https://kalkine.com/news/technology/qualcomm-nasdaqqcom-edges-lower-as-the-broad-chip-selloff-reaches-beyond-ai-accelerators))
 - **2026-12-03** — Qualcomm went ex-dividend for its $0.92 quarterly payout (payable Dec 17) and opened at $166.60 (MarketBeat), after a $165.68 close on Dec. 2 per Trefis. A Dec. 3 close was not found, even as most chip stocks rallied. Trefis said its AI data-center chips began shipping in October and that two cloud customers make up most of the $5B fiscal 2027 data-center goal. It noted the stock is roughly a third below its May high and flagged a gap between the >$650M December-quarter data-center guidance in prepared remarks and a >$150M figure mentioned on the call. ([source](https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03), [MarketBeat](https://www.marketbeat.com/instant-alerts/congress-rep-william-r-keating-sells-off-shares-of-qualcomm-incorporated-nasdaq-qcom-2026-12-03/), [Kalkine](https://kalkine.com/news/dividend/december-3-ex-dividend-what-qualcomm-nasdaqqcom-shareholders-should-know-about-the-usd-092-payout))
 - **2026-12-01** — Trefis's sector recap said Qualcomm ended Tuesday roughly flat while 31 of 34 large chip stocks rose (median gain about 5%), extending its lag behind the chip rebound. ([source](https://www.trefis.com/stock/amd/articles/630649/what-just-happened-to-amd-stock-2/2026-12-02))
 - **2026-12-01** — Qualcomm slipped 1.17% to $168.74 at 1:24 p.m. ET while the S&P 500 rose, a second straight drop with no company-specific catalyst, per JournalArta; Kotakneo put Monday's close at $170.73, down 4.76%, despite the broad chip rebound. ([source](https://journalarta.com/en/2026/12/02/qualcomm-shares-slip-to-168-74-as-broader-market-rises/), [Kotakneo](https://www.kotakneo.com/news/global-markets/qualcomm-stock-falls-despite-nasdaq-rally-as-chipmaker-expands-automotive-ai-business/))
@@ -34,7 +35,6 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 - **2026-11-24** — Qualcomm closed down just 0.25% ($0.42) at $164.96 on below-average volume of 13.6M shares, per JournalArta, holding up far better than peers as AMD, Micron and Texas Instruments slid. ([source](https://journalarta.com/en/2026/11/25/qualcomm-shares-slip-to-164-96-as-chip-stocks-fall))
 - **2026-11-24** — A confirmed Qualcomm close was not found; an FX Leaders headline grouped it with AMD, Micron and Intel as chipmakers slid while Trump weighs wider trade tariffs, and the VanEck Semiconductor ETF ([[SMH]]) closed down about 7% (Sell the News), with Reuters putting the Philadelphia Semiconductor Index down about 9.2% intraday as Monday's Nvidia-driven rally unwound. ([source](https://www.fxleaders.com/news/2026/11/24/md-micron-intel-qualcomm-slide-as-trump-weighs-wider-trade-tariffs/), [market](https://sellthenews.org/catalyx/market/2026-11-24), [Reuters](https://www.marketscreener.com/news/wall-street-set-for-lower-open-as-nvidia-fueled-ai-rally-fades-ce7851dbdb8fff26))
 - **2026-11-23** — Qualcomm rose about 10.3%, up $15.44 to $165.38, per a Seeking Alpha AI-generated closing recap, with no company-specific news as chip stocks rallied on Jensen Huang's return to Nvidia; GuruFocus said the move was about six times the stock's typical daily swing. ([source](https://seekingalpha.com/news/4675856-qualcomm-climbs-10-pulled-higher-by-broad-tech-rally), [GuruFocus](https://finance.yahoo.com/markets/stocks/articles/qualcomm-jumps-9-8-chip-170407596.html))
-- **2026-11-20** — Qualcomm traded near $159 per Tradingpedia, below its 7-, 20- and 50-day moving averages after a 24-hour range of about $159-171, as chip stocks sold off; the site described it as a low-volume pullback (closing figure not found). ([source](https://www.tradingpedia.com/2026/11/20/qualcomm-slides-toward-159-as-bearish-signals-build/))
 
 ## Coming up
 
@@ -45,4 +45,4 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 ## Bull case / bear case
 
 - **Bull:** Supporters (StoneX, TD Cowen, Rosenblatt Buy at $205, Daiwa at $200) cite fast non-handset growth: auto revenue up ~89% to a record $2B quarter (BMW lead-supplier win, new Sonatus in-vehicle AI work), a $40B fiscal 2029 non-handset target, data-center chips shipping since October toward a $5B fiscal 2027 goal (Trefis), job-cut savings, a dividend raised every year since 2014 and executive awards tied to share-price hurdles up to $500.
-- **Bear:** Cautious analysts (Barclays and BofA Sell, Bernstein Hold at $155; UBS, JPMorgan, Goldman and Piper Sandler Neutral) point to a 26% handset revenue drop, the Apple modem wind-down, flat-to-lower 2027 phone shipments, memory-cost inflation and lower QCT margin guidance; Trefis says the low P/E overstates cheapness, data-center revenue rests on two customers and the call left a $150M-vs-$650M ambiguity on December-quarter data-center sales, and the stock lagged the chip rebound (-4.8% Nov. 30, roughly flat Dec. 1 while most chip stocks rose).
+- **Bear:** Cautious analysts (Barclays and BofA Sell, Bernstein Hold at $155; UBS, JPMorgan, Goldman and Piper Sandler Neutral) point to a 26% handset revenue drop, the Apple modem wind-down, flat-to-lower 2027 phone shipments, memory-cost inflation and lower QCT margin guidance; Trefis says the low P/E overstates cheapness, data-center revenue rests on two customers and the call left a $150M-vs-$650M ambiguity on December-quarter data-center sales, and chip stocks remain volatile (SOX -6.4% on Dec. 4).

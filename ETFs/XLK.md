@@ -2,38 +2,38 @@
 type: etf
 ticker: XLK
 issuer: State Street SPDR
-aum: $113B
+aum: $114B
 expense_ratio: 0.08%
-return_ytd: 14.4
-return_1y: 14.0
-data_as_of: 2026-12-02
+return_ytd: 16.5
+return_1y: 15.8
+data_as_of: 2026-12-03
 tags: [etf]
 ---
 
 # XLK — Technology Select Sector SPDR Fund
 
-> [!info] Snapshot (returns as of Dec 2, 2026; assets as of Dec 1)
+> [!info] Snapshot (as of Dec 3, 2026)
 > **Tracks:** Technology Select Sector Index (S&P 500 tech stocks)  
-> **Issuer:** State Street SPDR · **Assets:** $113B · **Expense ratio:** 0.08%  
-> **Return:** +14.4% this year · +14.0% over 1 year (dividends reinvested)  
-> **Holdings:** 74 stocks · top 10 ≈ 67% of the fund
+> **Issuer:** State Street SPDR · **Assets:** $114B · **Expense ratio:** 0.08%  
+> **Return:** +16.5% this year · +15.8% over 1 year (dividends reinvested)  
+> **Holdings:** 76 stocks · top 10 ≈ 64% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AAPL]] — Apple | 16.9% |
-| 2 | [[NVDA]] — NVIDIA | 12.5% |
-| 3 | [[MSFT]] — Microsoft | 11.6% |
-| 4 | [[AVGO]] — Broadcom | 5.4% |
-| 5 | [[AMD]] — Advanced Micro Devices | 4.5% |
-| 6 | [[MU]] — Micron Technology | 3.6% |
-| 7 | [[PLTR]] — Palantir Technologies | 2.8% |
-| 8 | [[CSCO]] — Cisco Systems | 2.7% |
-| 9 | [[PANW]] — Palo Alto Networks | 2.2% |
+| 1 | [[AAPL]] — Apple | 16.5% |
+| 2 | [[NVDA]] — NVIDIA | 11.9% |
+| 3 | [[MSFT]] — Microsoft | 11.3% |
+| 4 | [[AVGO]] — Broadcom | 5.3% |
+| 5 | [[AMD]] — Advanced Micro Devices | 4.7% |
+| 6 | [[MU]] — Micron Technology | 3.7% |
+| 7 | [[CSCO]] — Cisco Systems | 2.8% |
+| 8 | [[PLTR]] — Palantir Technologies | 2.8% |
+| 9 | [[PANW]] — Palo Alto Networks | 2.5% |
 | 10 | [[INTC]] — Intel | 2.1% |
 
-*Holdings and weights from State Street's daily fund holdings as of Dec 1, 2026, replacing estimates rolled forward from the Jun 30 SEC filing. Same ten names as before; NVIDIA (12.47%) is now ahead of Microsoft (11.63%).*
+*Holdings and weights from State Street's daily fund holdings as of Dec 3, 2026 (previously Dec 1). Same ten names; Cisco (2.84%) moved just ahead of Palantir (2.76%).*
 
 ## Sector mix
 

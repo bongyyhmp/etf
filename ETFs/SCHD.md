@@ -2,21 +2,21 @@
 type: etf
 ticker: SCHD
 issuer: Schwab
-aum: $123B
+aum: $125B
 expense_ratio: 0.06%
-return_ytd: 33.0
-return_1y: 34.5
-data_as_of: 2026-12-02
+return_ytd: 32.9
+return_1y: 32.5
+data_as_of: 2026-12-03
 tags: [etf]
 ---
 
 # SCHD — Schwab U.S. Dividend Equity ETF
 
-> [!info] Snapshot (returns as of Dec 2, 2026; assets as of Dec 1)
+> [!info] Snapshot (as of Dec 3, 2026)
 > **Tracks:** Dow Jones U.S. Dividend 100 (quality dividend payers)  
-> **Issuer:** Schwab · **Assets:** $123B · **Expense ratio:** 0.06%  
-> **Return:** +33.0% this year · +34.5% over 1 year (dividends reinvested)  
-> **Holdings:** 102 holdings · top 10 ≈ 42% of the fund
+> **Issuer:** Schwab · **Assets:** $125B · **Expense ratio:** 0.06%  
+> **Return:** +32.9% this year · +32.5% over 1 year (dividends reinvested)  
+> **Holdings:** 102 holdings · top 10 ≈ 41% of the fund
 
 ## Top 10 holdings
 
@@ -25,15 +25,15 @@ tags: [etf]
 | 1 | [[PG]] — Procter & Gamble | 4.6% |
 | 2 | [[TXN]] — Texas Instruments | 4.6% |
 | 3 | [[HD]] — Home Depot | 4.4% |
-| 4 | [[KO]] — Coca-Cola | 4.2% |
-| 5 | [[AMGN]] — Amgen | 4.2% |
-| 6 | [[COP]] — ConocoPhillips | 4.0% |
-| 7 | [[CVX]] — Chevron | 4.0% |
-| 8 | [[PEP]] — PepsiCo | 4.0% |
-| 9 | [[QCOM]] — Qualcomm | 4.0% |
-| 10 | [[ABT]] — Abbott Laboratories | 3.8% |
+| 4 | [[AMGN]] — Amgen | 4.2% |
+| 5 | [[KO]] — Coca-Cola | 4.2% |
+| 6 | [[CVX]] — Chevron | 3.9% |
+| 7 | [[COP]] — ConocoPhillips | 3.9% |
+| 8 | [[QCOM]] — Qualcomm | 3.9% |
+| 9 | [[PEP]] — PepsiCo | 3.9% |
+| 10 | [[VZ]] — Verizon Communications | 3.7% |
 
-*Holdings and weights from Schwab's daily fund holdings as of Dec 1, 2026 (previously Nov 19). Same ten names; Home Depot moved up to #3 and ConocoPhillips to #6.*
+*Holdings and weights from Schwab's daily fund holdings as of Dec 3, 2026 (previously Dec 1). Verizon (3.71%) entered the top 10 and [[ABT]] — Abbott Laboratories dropped out; Amgen moved up to #4.*
 
 ## Sector mix
 

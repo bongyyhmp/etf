@@ -4,7 +4,7 @@ ticker: META
 company: Meta Platforms
 sector: Communication Services
 held_by: [VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -19,14 +19,15 @@ Owns Facebook, Instagram, WhatsApp and Threads; earns almost all revenue from ad
 | ETF | Weight |
 |---|---|
 | [[VUG]] | 4.0% |
-| [[QQQ]] | 3.2% |
+| [[QQQ]] | 3.3% |
 | [[IVV]] | 2.2% |
 | [[SPY]] | 2.2% |
 | [[VOO]] | 2.2% |
-| [[VTI]] | 1.9% |
+| [[VTI]] | 2.0% |
 
 ## Recent news
 
+- **2026-12-04** — Meta bucked the tech selloff early, up about 2.6% in morning trading (Investing.com), helped by Barclays reiterating Overweight with an $880 target and by reports that Meta is close to two big AI-compute deals that would add Google TPU capacity — a roughly five-year lease of about 375 MW from Crux AI (a Blackstone/Alphabet-backed venture) and a similar direct deal with Google Cloud (unconfirmed); the gain later faded, with the page's quote at $625.70 (-0.29%). ([source](https://investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5067585))
 - **2026-12-02** — Meta pulled back after an 8.5% five-session run, down 1.23% at $640.02 at 11:24 a.m. ET (JournalArta, which cited no company-specific catalyst but noted rising competition in AI assistants such as OpenAI's Dots agent) and about 0.5% lower at $644.92 on the Motley Fool's midday quote bar, as investors rotated out of tech and the Nasdaq closed down 0.45%; a Dec. 2 close was not found. ([source](https://journalarta.com/en/2026/12/02/meta-shares-fall-to-640-02-as-five-day-rally-meets-a-test/), [Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/), [indexes](https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/))
 - **2026-12-01** — Scotiabank's Nat Schindler upgraded Meta to Sector Outperform from Sector Perform and lifted his target to $750 from $650 (about 22x 2027 earnings), saying AI-cost worries persist but investors are now being paid for the monetization uncertainty, while Citizens JMP reiterated Market Outperform ($885), seeing a path to positive free cash flow by 2029 without more financing (Parameter); shares rose about 2.8% to near $651 intraday and a JournalArta headline put the close at $647.97. ([source](https://parameter.io/meta-platforms-meta-stock-climbs-as-two-analysts-back-its-ai-spending-plan/)) ([close](https://journalarta.com/en/2026/12/02/meta-stock-closes-at-647-97-after-scotiabank-upgrade/))
 - **2026-11-30** — The European Commission made legally binding Meta's commitments to simplify how EU users of Facebook and Instagram report illegal content and appeal moderation decisions, giving it four months to implement them; accepting the commitments under the Digital Services Act removes the threat of the maximum fine of up to 6% of global turnover (GuruFocus). Shares were up about 0.7% at $633.50 at 3:16 p.m. ET (Tickeron; close not found) after a 12.1% gain in the week to Nov 27, and CoreWeave rose about 7.9% on a $4.3B loan backed by GPUs serving its Meta take-or-pay contract (Tickeron). ([source](https://www.tradingview.com/news/gurufocus:ddab28982094b:0-meta-platforms-stocks-edge-higher-as-eu-makes-content-reporting-pledges-binding/)) ([price](https://tickeron.com/blogs/meta-platforms-meta-holds-near-633-after-a-2-9-monthly-move-51316/))
@@ -38,7 +39,6 @@ Owns Facebook, Instagram, WhatsApp and Threads; earns almost all revenue from ad
 - **2026-11-24** — Meta slipped about 1.3% to $589.82 per Investing.com's closing table as the Nasdaq fell 1.48%, giving back part of Monday's 6.6% rebound. ([source](https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086-5049102))
 - **2026-11-23** — Morgan Stanley's Brian Nowak kept Overweight but cut his target to $720 from $820, raising his 2027 third-party cloud spending estimate to about $39.6B and cutting 2027 GAAP EPS 13% to $29.66 to reflect higher costs and dilution from the financing plan, per a KuCoin repost of a TechFlow summary. ([source](https://www.kucoin.com/news/flash/morgan-stanley-upgrades-meta-s-2027-cloud-spending-to-40-billion-cuts-price-target-to-720))
 - **2026-11-23** — Meta closed up about 6.6% at $597.60 (financefeeds, citing CNBC data; Investing.com), snapping a five-session losing streak that included a 12.6% weekly drop (GuruFocus), as tech rebounded on Jensen Huang's return to Nvidia; TradingKey still put the average analyst target near $848. ([source](https://financefeeds.com/stock-market-today-nasdaq-jumps-6-5-percent-as-huang-returns/), [GuruFocus](https://www.tradingview.com/news/gurufocus:ba61dd808094b:0-meta-platforms-stocks-rebound-6-13-after-12-6-weekly-slide-on-class-c-lawsuit/), [TradingKey](https://www.tradingkey.com/news/market-movers/262318417-market-movers-meta-20261123))
-- **2026-11-20** — Meta fell about 5.9% to roughly $560.84 per Investing.com's quotes, a fifth straight loss, as the Nasdaq sank 5.28%; TradingKey (which had it down about 3.1% earlier) linked the drop to higher yields, a rotation out of growth and doubts about the payback on AI spending, calling it de-risking rather than a break in fundamentals, with an average target near $848. ([source](https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-193-5042683), [TradingKey](https://www.tradingkey.com/news/market-movers/262315741-market-movers-meta-20261120))
 
 ## Coming up
 
@@ -53,5 +53,5 @@ Owns Facebook, Instagram, WhatsApp and Threads; earns almost all revenue from ad
 
 ## Bull case / bear case
 
-- **Bull:** Analysts (Wells Fargo $995, Truist $1,000, Citizens JMP $885, UBS $815, JPMorgan $775, Scotiabank upgraded to Sector Outperform at $750, Morgan Stanley Overweight at $720) cite core ad strength (Q3 revenue +26%), above-consensus Q4 guidance of $73B-$76B, holiday ad demand and Advantage+ tools, and early Muse traction; Scotiabank says investors are now compensated for AI-monetization risk, Citizens JMP sees positive free cash flow by 2029 without new financing, and the binding EU content-reporting deal removes a fine risk (GuruFocus).
-- **Bear:** Analysts (Needham) cite dilution from a ~$97.5B equity plan, unproven Muse profitability, more than $60B raised since late October, negative Q3 free cash flow and 2026 capex of $135B-$145B (Wells Fargo sees ~$250B in 2027), with S&P on negative outlook and JPMorgan and Morgan Stanley cutting estimates; even Scotiabank says AI-cost concerns remain, legal and regulatory pressure persists (a $25B New Mexico judgment, an Italian privacy fine, a Dutch bid to halt smart-glasses sales), a Delaware suit has frozen the Zuckerberg share plan, and shares sit well below the $777.59 September high.
+- **Bull:** Analysts (Wells Fargo $995, Truist $1,000, Citizens JMP $885, Barclays Overweight at $880, UBS $815, JPMorgan $775, Scotiabank Sector Outperform at $750) cite core ad strength (Q3 revenue +26%), above-consensus Q4 guidance of $73B-$76B, holiday ad demand, Advantage+ tools and early Muse traction; reported Google TPU deals (Crux AI, Google Cloud) would diversify compute away from Nvidia, Citizens JMP sees positive free cash flow by 2029 without new financing, and the binding EU content-reporting deal removed a fine risk.
+- **Bear:** Analysts (Needham) cite dilution from a ~$97.5B equity plan, unproven Muse profitability, more than $60B raised since late October, negative Q3 free cash flow and 2026 capex of $135B-$145B (Wells Fargo sees ~$250B in 2027), with S&P on negative outlook. Legal and regulatory pressure persists (a $25B New Mexico judgment, an EU preliminary finding on fraudulent ads with fines of up to 6% of revenue possible, an Italian privacy fine), a Delaware suit has frozen the Zuckerberg share plan, insiders including the COO sold stock, and shares sit well below the 52-week high.

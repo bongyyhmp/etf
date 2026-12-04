@@ -4,7 +4,7 @@ ticker: TXN
 company: Texas Instruments
 sector: Technology
 held_by: [SMH, SOXX, SCHD, VGT]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,13 +18,14 @@ Makes analog and embedded chips used in cars, factories and electronics; known f
 
 | ETF | Weight |
 |---|---|
-| [[SMH]] | 6.3% |
-| [[SOXX]] | 5.2% |
+| [[SMH]] | 6.2% |
+| [[SOXX]] | 5.0% |
 | [[SCHD]] | 4.6% |
 | [[VGT]] | 1.2% |
 
 ## Recent news
 
+- **2026-12-04** — Texas Instruments was indicated 2.83% lower at €264.60 in early Lang & Schwarz trading (Ad-hoc News), ahead of a U.S. session in which the Philadelphia Semiconductor Index fell 6.4% on a report that OpenAI's revenue trails internal targets and a report of a delayed Nvidia 10-Q, while November payrolls unexpectedly fell by 6,000 (The Company Chronicle). No company-specific news or U.S. close was found. ([source](https://www.ad-hoc-news.de/boerse/news/vorboerse/texas-instruments-stock-slips-to-eur-264-60-down-2-83-prozent/70628411), [market](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026))
 - **2026-12-03** — Goldman Sachs analyst James Schneider lifted TI to Neutral from Sell and raised the target to $325 from $250, saying analog is in the early-to-middle stage of an industrial-led cyclical recovery but upside is limited, while trimming his automotive view; it was part of a 2027 chip reshuffle that also upgraded Micron and MKS and cut NXP, Onsemi, Seagate and Camtek. Shares rose 4.2% to $296.81 by 11:05 a.m. ET from a $284.85 prior close, their biggest one-day gain since Nov. 27 (Unusual Whales); a Dec. 3 close was not found. ([source](https://unusualwhales.com/news/texas-instruments-upgraded-goldman-sachs-2026-12-03), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-texas-instruments-nasdaq-txn-stock-lifted-to-neutral-by-the-goldman-sachs-group-2026-12-03/), [Crypto Briefing](https://cryptobriefing.com/goldman-upgrades-micron-texas-instruments-mks/))
 - **2026-12-02** — Texas Instruments fell 2.83% to $286.65 early in the session (Finexus), trailing a flat S&P 500 as chip stocks slid (the PHLX Semiconductor Index closed down 2.59%); Finexus cited profit-taking after a multi-week rally, valuation, worries that the CEO's UBS comments on heavy 300mm fab spending point to near-term free-cash-flow pressure, and resistance near $295. A confirmed close was not found. ([source](https://api.finexus.net/api/news/earnings/131415/html), [SOX](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026))
 - **2026-12-01** — In a stress test assuming a 20% revenue cut, Bernstein estimated TI would still trade at 30x earnings or more; TI was left off its list of five chip stocks it sees as bargains after the rout, which included [[NXPI]] (BigGo Finance). ([source](https://finance.biggo.com/news/d87e6b7e-5645-4a56-a7b9-4da21b338d42))
@@ -36,7 +37,6 @@ Makes analog and embedded chips used in cars, factories and electronics; known f
 - **2026-11-24** — Texas Instruments closed down 7.58% at $269.11 per JKN (TradingKey put the drop at 9.04%), with JKN tying it partly to Analog Devices' disappointing outlook weighing on analog peers; Investing.com saw a pullback after Monday's ~12% jump and said no new company-specific negative news had emerged. ([source](https://news.jkn.co.kr/editions/english/post/1120085)) ([source](https://www.investing.com/news/stock-market-news/why-is-texas-instruments-stock-sliding-today-93CH-5048583))
 - **2026-11-23** — Texas Instruments closed up 11.80% ($31.12) at $294.87 per JKN, helped by an analyst upgrade and the broad chip rebound after Nvidia reinstated Jensen Huang. ([source](https://news.jkn.co.kr/editions/english/post/1117391))
 - **2026-11-23** — Cantor Fitzgerald's Matthew Prisco upgraded TI to Overweight from Neutral and lifted his target to $385 from $340, describing the analog cycle as an extended mid-cycle in which TI's supply capacity and broad catalog gain value; he sees 2028 EPS potentially above $15 vs. a $13.88 consensus but warned faster capacity expansion could weigh on free cash flow and gross margin. ([source](https://www.ad-hoc-news.de/boerse/news/corporate-news/texas-instruments-stock-cantor-fitzgerald-turns-overweight/70547134))
-- **2026-11-20** — Shares fell 7.57%, per TradingKey, as the Philadelphia Semiconductor Index plunged 10.73% with all 30 members lower and the Nasdaq lost 5.28% after Reuters reported an SEC review of Nvidia's accounting; Investing.com, which put the midday low at $267.79, pointed mainly to the Commerce Department's new export-licensing rule for advanced AI chips, a break below the 50-day average and Aberdeen's stake cut. ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey), [Investing.com](https://www.investing.com/news/stock-market-news/why-is-texas-instruments-stock-sliding-today-93CH-5042376))
 
 ## Coming up
 
@@ -46,4 +46,4 @@ Makes analog and embedded chips used in cars, factories and electronics; known f
 ## Bull case / bear case
 
 - **Bull:** Cantor Fitzgerald (Overweight, $385) sees an extended analog mid-cycle, JPMorgan (Overweight) targets $365 and UBS prefers TI over ADI; Goldman dropped its Sell on Dec. 3, citing an industrial-led recovery, and 13 of 21 firms rate it a buy (median target $340, per Unusual Whales), while at UBS on Dec. 1 the CEO described broadening demand, lean customer inventories, selective price increases into 2027 and fast-growing data-center sales (~13% of revenue).
-- **Bear:** Critics point to a valuation near 35x-40x trailing earnings (Trefis) and a GuruFocus GF Value of about $256, with Bernstein estimating TI would still trade at 30x+ earnings under a 20% revenue-cut stress case; Goldman's new Neutral still sees limited upside and a softer auto outlook, heavy 300mm fab capex weighs on free cash flow, and coverage cites Silicon Labs acquisition debt, a flattish Q4 guide, Asian price competition, Section 301 tariff risk and sharp swings (-3.4% on Dec. 2, +4% intraday Dec. 3).
+- **Bear:** Critics point to a valuation near 35x-40x trailing earnings (Trefis) and a GuruFocus GF Value of about $256, with Bernstein estimating TI would still trade at 30x+ earnings under a 20% revenue-cut stress case; Goldman's new Neutral still sees limited upside and a softer auto outlook, heavy 300mm fab capex weighs on free cash flow, and coverage cites Silicon Labs acquisition debt, a flattish Q4 guide, Asian price competition, Section 301 tariff risk and sharp swings with the chip group (SOX -6.4% on Dec. 4).

@@ -2,20 +2,20 @@
 type: etf
 ticker: VTI
 issuer: Vanguard
-aum: $653B
+aum: $654B
 expense_ratio: 0.03%
-return_ytd: 9.7
-return_1y: 10.1
-data_as_of: 2026-12-02
+return_ytd: 9.8
+return_1y: 9.6
+data_as_of: 2026-12-03
 tags: [etf]
 ---
 
 # VTI — Vanguard Total Stock Market ETF
 
-> [!info] Snapshot (as of Dec 2, 2026)
+> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** CRSP US Total Market (nearly every US-listed stock)  
-> **Issuer:** Vanguard · **Assets:** $653B · **Expense ratio:** 0.03%  
-> **Return:** +9.7% this year · +10.1% over 1 year (dividends reinvested)  
+> **Issuer:** Vanguard · **Assets:** $654B · **Expense ratio:** 0.03%  
+> **Return:** +9.8% this year · +9.6% over 1 year (dividends reinvested)  
 > **Holdings:** 3,477 stocks · top 10 ≈ 34% of the fund
 
 ## Top 10 holdings

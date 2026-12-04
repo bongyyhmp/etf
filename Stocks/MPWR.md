@@ -4,7 +4,7 @@ ticker: MPWR
 company: Monolithic Power Systems
 sector: Technology
 held_by: [SOXX]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,10 +18,12 @@ Designs power-management chips and modules that regulate electricity in AI serve
 
 | ETF | Weight |
 |---|---|
-| [[SOXX]] | 4.2% |
+| [[SOXX]] | 4.5% |
 
 ## Recent news
 
+- **2026-12-04** — Monolithic Power was among the day's biggest decliners, down about 9% (GuruFocus had $1,324.01, -9.2%, at 10:45 a.m. ET; Seeking Alpha showed $1,331.37, off $126.72; a later 24/7 Wall St. losers list had -8.12%) as chip stocks sold off on a WSJ report that OpenAI's revenue had stalled; GuruFocus found no company-specific news, while Finexus also pointed to Nvidia's regulatory troubles and a ~76x trailing P/E. ([source](https://www.gurufocus.com/news/9240308/why-monolithic-power-mpwr-stock-is-falling-today-ai-chip-selloff), [Seeking Alpha](https://seekingalpha.com/news/4679577-monolithic-power-systems-retreats-9-amid-wider-tech-weakness), [24/7 Wall St.](https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/), [Finexus](https://api.finexus.net/api/news/earnings/132897/html))
+- **2026-12-04** — Finexus reported that Zacks Research had cut the stock to Hold from Strong Buy on Dec. 3, citing few near-term catalysts and a valuation priced for perfection, and that CFO Frank Balow sold shares on Dec. 1 under a pre-arranged 10b5-1 plan. ([source](https://api.finexus.net/api/news/earnings/132897/html))
 - **2026-12-02** — Shares fell 3.05% to $1,382.27 by 10:30 a.m. ET with the S&P 500 roughly flat, per Finexus, which cited sympathy selling and profit-taking in high-beta AI power and chip stocks after Tuesday's jump, with no company news; the chip index closed down 2.59%. A closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/131412/html), [index](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026))
 - **2026-12-01** — Shares jumped 8.9% to $1,433.57 by 3 p.m. ET, about four times their typical daily move, with no company news as the chip sector rose about 4.2% (AMD +8.7%, Broadcom +6.3%, Nvidia +3.0% in the same tally), per GuruFocus. ([source](https://www.gurufocus.com/news/9233300/why-monolithic-power-mpwr-stock-is-up-89-today-chip-rally-lifts-peers))
 - **2026-11-30** — Shares rose 3.67% to $1,311.49 in early trading (9:55 a.m. ET, S&P 500 +0.66%), per Finexus, which pointed to reports that MPS has held its share in high-performance power stages for 2027 GPU platforms and to an analyst upgrade it did not identify; a closing figure was not found. ([source](https://api.finexus.net/api/news/earnings/130568/html))
@@ -32,8 +34,6 @@ Designs power-management chips and modules that regulate electricity in AI serve
 - **2026-11-20** — Shares fell about 11.7%, down $152.21 to end near $1,144.65 per an AI-generated Seeking Alpha recap, with no company-specific news, as the Philadelphia Semiconductor Index plunged 10.73% (TradingKey) and peers including [[AMAT]], [[KLAC]] and [[MRVL]] dropped more than 10%; StockStory tied the AI-chip retreat to Anthropic's post-IPO slide, rate-hike talk, Trump's threatened penalties on overseas U.S. data-center builds and new Commerce export-licensing rules, while Nvidia sank on a reported SEC accounting review. ([source](https://seekingalpha.com/news/4675343-monolithic-power-systems-retreats-12-weighed-down-by-tech-selloff), [StockStory](https://stockstory.org/us/stocks/nasdaq/alab/news/why-up-down/astera-labs-aehr-test-systems-kla-corporation-lam-research-and-monolithic-power-systems-shares-plummet-what-you-need-to-know))
 - **2026-11-19** — JKN reported shares up 3.63% at $1,358.54 with no company catalyst, calling it a technical rebound, in an article published around 10:30 a.m. ET that likely predates the afternoon reversal; the Philadelphia Semiconductor Index closed down 2.41% with 27 of its 30 members lower, per TradingKey, and a confirmed MPWR close was not found. ([source](https://news.jkn.co.kr/editions/english/post/1108480))
 - **2026-11-18** — Shares eased about 0.6% to roughly $1,309.91 in regular trading and rose about 0.2% after hours, per StockMarketWatch (data may be delayed), as Nvidia, whose AI servers drive much of the data-center power demand, closed down about 2.9% after its results. ([source](https://stockmarketwatch.com/indices/sp500/today))
-- **2026-11-16** — Shares fell 5.5% to $1,314.00 as chip stocks sold off; in ChartRow's Nov 16 estimates its weight in [[SOXX]] (4.2%) moved it into that fund's top 10, ahead of [[KLAC]]. ([source](https://chartrow.com/quote/soxx/holdings))
-- **2026-11-03** — Shares rose 6.8% as the 10-Q filing followed its Oct 29 report: Q3 revenue of $1.2B, up 63% from a year earlier and its first quarter above $1B, plus over $450M of buybacks in the quarter, per Trefis. ([source](https://www.trefis.com/stock/mpwr/articles/622669/why-is-monolithic-power-stock-going-up/2026-11-04))
 
 ## Coming up
 
@@ -42,4 +42,4 @@ Designs power-management chips and modules that regulate electricity in AI serve
 ## Bull case / bear case
 
 - **Bull:** Trefis cites 63% revenue growth to a first $1B-plus quarter, a gross margin guided higher for Q4, enterprise data-center demand expected to carry into 2027, first 48-volt automotive orders, $450M+ of quarterly buybacks and capacity rising toward $8B of annual revenue by late 2027; Finexus reported a Truist target of $1,906 and reports that MPS held share in power stages for 2027 GPU platforms.
-- **Bear:** Trefis notes a valuation near 20x trailing sales, and the stock's tie to AI data-center sentiment shows in sharp swings without company news (about -12% Nov. 20, +17% Nov. 23, -11% Nov. 24, +8.9% Dec. 1, about -3% early Dec. 2); coverage also flags competition in 800-volt AI power, insider sales and China exposure, and the stock remains below its June closing high of $1,689.89.
+- **Bear:** Trefis notes a valuation near 20x trailing sales (Finexus: ~76x trailing earnings), and Zacks cut it to Hold on Dec. 3. The stock swings hard with AI data-center sentiment, often without company news (about -12% Nov. 20, +17% Nov. 23, +8.9% Dec. 1, about -9% Dec. 4 on OpenAI revenue worries); Finexus also flags exposure to Nvidia's regulatory troubles, and coverage cites 800-volt competition, insider sales and China exposure, with shares below the June high of $1,689.89.

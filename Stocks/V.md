@@ -4,7 +4,7 @@ ticker: V
 company: Visa
 sector: Financials
 held_by: [VUG]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,10 +18,11 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 
 | ETF | Weight |
 |---|---|
-| [[VUG]] | 2.1% |
+| [[VUG]] | 2.0% |
 
 ## Recent news
 
+- **2026-12-04** — No new company-specific news was found; Dec. 3 target raises from KBW ($500) and Seaport Research ($462) were recirculated (Defense World). Broad markets fell as the S&P 500 lost 1.47% and the Dow 0.77% on an AI-led selloff and a surprise 6,000-job drop in November payrolls, though most S&P 500 stocks rose (The Company Chronicle, Unusual Whales). A Visa close was not found. ([source](https://www.defenseworld.net/2026/12/04/visa-nysev-stock-price-target-raised-at-keefe-bruyette-woods.html), [market](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026), [breadth](https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04))
 - **2026-12-03** — Keefe, Bruyette & Woods kept Outperform and raised its target to $500 from $470, and Seaport Research Partners kept Buy while lifting its target to $462 from $411 (MarketBeat). The stock still slipped 0.8% to $429.74 in Thursday trading on light volume; a closing price was not found. ([source](https://www.marketbeat.com/instant-alerts/analyst-keefe-bruyette-woods-forecasts-strong-price-appreciation-for-visa-nyse-v-stock-2026-12-03/), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-visa-nyse-v-stock-gets-price-target-bump-from-seaport-research-partners-2026-12-03/))
 - **2026-12-02** — No company-specific news was found. A Motley Fool column noted Visa has gone on to new highs after each of its five drawdowns of 20% or more since its 2008 IPO; its quote panel put Tuesday's (Dec 1) close at $424.97 (-0.88%), about 2.5% below the $436 record close of Nov 4. No Wednesday close was found; the Dow rose 0.63% while the S&P 500 slipped 0.04% (JBizNews). ([source](https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/), [market](https://jbiznews.com/dow-jones-industrial-average-gains-321-99-points-to-51257-32-as-chip-stocks-slide-2-59-and-nasdaq-composite-falls-0-45/))
 - **2026-12-01** — Visa completed its $2.4B all-cash purchase of BioCatch, whose behavioral-biometrics fraud tools serve more than 400 financial institutions, folding it into Value-Added Services (PYMNTS); Guggenheim started coverage at Neutral with no target given (Ad-hoc News), and shares opened at $429.85, per MarketBeat, which puts consensus at Buy with an average target near $444.60. CFO Chris Suh was scheduled at UBS's tech and AI conference (company notice). No close was found; the S&P 500 rose 0.81%. ([source](https://www.pymnts.com/news/acquiring/2026/visa-acquires-biocatch-to-enhance-fraud-detection/), [Guggenheim](https://www.ad-hoc-news.de/boerse/news/corporate-news/visa-stock-guggenheim-starts-coverage-with-neutral-rating/70572845), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-visa-nyse-v-stock-picked-up-by-analysts-at-guggenheim-2026-12-01/), [events](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22871.html), [market](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html))
@@ -43,4 +44,4 @@ Runs the world's largest card-payments network, earning fees on transactions tha
 ## Bull case / bear case
 
 - **Bull:** Supporters cite the fiscal Q4 beat with revenue up 13% and cross-border volume up 14%, a Buy/Strong Buy consensus with average targets of roughly $445-454 (MarketBeat, StockAnalysis), Dec. 3 target raises from KBW (Outperform, $500) and Seaport (Buy, $462), Wedbush's Outperform ($487), the completed $2.4B BioCatch deal expanding fraud-prevention services (PYMNTS), record holiday online spending (Adobe) and fading momentum for the Credit Card Competition Act (Constantine LLP).
-- **Bear:** Risks cited include a premium valuation near 27.7x forward earnings vs. ~18.6x for the industry that keeps Zacks at Hold, Guggenheim's new Neutral, the pending DOJ debit-monopoly lawsuit (Visa denies it; no trial date yet), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat) and technical resistance near $437 (JournalArta).
+- **Bear:** Risks cited include a premium valuation near 27.7x forward earnings vs. ~18.6x for the industry that keeps Zacks at Hold, Guggenheim's new Neutral, the pending DOJ debit-monopoly lawsuit (Visa denies it; no trial date yet), continuing fee litigation such as the ATM operators' appeal, executive share sales under 10b5-1 plans (~$11M in 90 days, MarketBeat), technical resistance near $437 (JournalArta) and a softening labor market (November payrolls -6,000) that could weigh on spending.

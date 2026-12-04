@@ -4,7 +4,7 @@ ticker: LLY
 company: Eli Lilly
 sector: Healthcare
 held_by: [VUG, IVV, SPY, VOO, VTI]
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [stock]
 ---
 
@@ -18,14 +18,15 @@ Drugmaker best known for diabetes and obesity drugs (Mounjaro, Zepbound) plus Al
 
 | ETF | Weight |
 |---|---|
-| [[VUG]] | 3.5% |
+| [[VUG]] | 3.4% |
 | [[IVV]] | 1.8% |
-| [[SPY]] | 1.8% |
-| [[VOO]] | 1.8% |
+| [[SPY]] | 1.7% |
+| [[VOO]] | 1.7% |
 | [[VTI]] | 1.7% |
 
 ## Recent news
 
+- **2026-12-04** — Lilly rose as investors rotated into defensive health care during the tech selloff: up 2.59% to $1,427.00 early (Finexus) from a $1,391 Dec. 3 close (down 1.4% that day, per Yahoo Finance/TIKR); Guggenheim's Seamus Fernandez kept a Buy rating and raised his target to $1,553 from $1,284 (GuruFocus, which quoted $1,411.44). Yahoo/TIKR framed Monday's Innovation Day as a test of how Lilly explains Q3's $4.2B of acquired-R&D charges. ([source](https://www.gurufocus.com/news/9240286/lly-price-target-raised-to-1553-by-guggenheim), [Finexus](https://api.finexus.net/api/news/earnings/132893/html), [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/eli-lilly-29-2026-december-162058433.html))
 - **2026-12-02** — Shares rose about 2.7% to $1,414.16 shortly after the open (Finexus, which credited UBS's target raise to $1,720 and the Biolojic AI deal) and were up about 3.1% late in the morning (Motley Fool), outpacing a flat S&P 500 as health care led sectors (XLV +1.7%); MarketBeat put midday trading at $1,407.09 (+$30.15). No close was found. ([source](https://api.finexus.net/api/news/earnings/131383/html), [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/), [MarketBeat](https://www.marketbeat.com/instant-alerts/list-promising-pharmaceutical-stocks-to-watch-today-december-2nd-2026-12-02/), [market](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026))
 - **2026-12-02** — Lilly previewed its program for the ASH hematology meeting (Dec 12-15, New Orleans): two posters (Dec 13 and 14) from the Phase 3 BRUIN CLL-322 trial of Jaypirca added to venetoclax plus rituximab in relapsed CLL/SLL, which previously showed a 45% lower risk of progression or death, and a Dec 12 oral presentation of updated Phase 1 results for LY5830966, an investigational type II JAK2 inhibitor for myelofibrosis patients who failed a type I JAK inhibitor (no new figures disclosed). ([source](https://www.stocktitan.net/news/LLY/lilly-showcases-growing-hematology-portfolio-with-new-results-for-6wj1vrrvjxbl.html))
 - **2026-12-01** — Lilly signed a multi-target discovery and development pact with Israel's Biolojic Design, which uses AI to design multi-specific antibodies ("multibodies"); Biolojic gets an undisclosed upfront payment and equity investment, milestones that could top $1B across design, development and sales, and tiered royalties, with targets not disclosed. Lilly shares were about 1.7% above Monday's Xetra close in German afternoon trading (€1,294.50); no U.S. close was found on a day the S&P 500 rose 0.81%. ([source](https://www.biospace.com/business/lilly-strikes-up-to-1b-ai-partnership-with-biolojic-to-find-new-multi-specifics), [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/corporate-news/eli-lilly-stock-lilly-enters-biolojic-antibody-collaboration/70572791), [market](https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026))
@@ -37,7 +38,6 @@ Drugmaker best known for diabetes and obesity drugs (Mounjaro, Zepbound) plus Al
 - **2026-11-24** — Moody's upgraded Lilly's issuer and senior unsecured ratings to Aa2 from Aa3 (outlook now stable from positive), crediting Mounjaro, Zepbound and oral Foundayo; it said debt-to-EBITDA held below 1.5x could support more upgrades, while large debt-funded deals pushing it above 2.0x could trigger a downgrade, and flagged that diabetes/metabolic drugs should be about 80% of sales. ([source](https://theinference.org/article/moody-s-upgrades-eli-lilly-to-aa2-and-flags-2-0x-debt-to-ebitda-as-a-downgrade-trigger), [BigGo](https://finance.biggo.com/news/685c9f61-b9d8-4ef7-9746-5eec8fe868f4))
 - **2026-11-24** — Shares rose 3.30% ($45.09) to close at $1,409.69, per JKN, as health care led a rotation out of chip stocks (TradingKey put the pharma group up 2.80%); JKN tied the gain to retatrutide's sleep-apnea results, which the Motley Fool said have now been published in the New England Journal of Medicine, showing up to 34.3 fewer breathing events per hour from a baseline in the mid-50s and up to 22% weight loss over 80 weeks (the drug is not yet approved). ([source](https://news.jkn.co.kr/editions/english/post/1120138), [Motley Fool](https://www.fool.com/investing/2026/11/24/forget-zepbound-lillys-retatrutide-just-cut-sleep-apnea-severity-by-up-to-60/), [sector](https://www.tradingkey.com/news/market-movers/262320386-market-movers-abbv-20261124))
 - **2026-11-23** — Shares rose 1.30% to close at $1,364.60, per Investing.com, a modest gain on a day the S&P 500 jumped 4.74% as money rotated back into chip and AI stocks; no company-specific catalyst was cited, and the stock had also traded about 2.4% above Friday's Xetra close in German trading that afternoon (Ad-hoc News). ([source](https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-301-5046476), [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/corporate-news/eli-lilly-stock-trades-2-41-prozent-above-friday-s-xetra-close/70547171))
-- **2026-11-23** — Lilly agreed to buy LoQus23 Therapeutics, a Cambridge, England-based biotech, for up to $725M in cash (undisclosed upfront plus development and regulatory milestones), adding preclinical oral drug LQT-23, which blocks the DNA-repair protein MSH3 that is tied to the expanding genetic repeats behind Huntington's disease; LoQus23 expects to file to start human trials soon. ([source](https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/), [Fierce Biotech](https://www.fiercebiotech.com/biotech/eli-lilly-inks-725m-loqus23-deal-zero-huntingtons-target))
 
 ## Coming up
 
@@ -52,5 +52,5 @@ Drugmaker best known for diabetes and obesity drugs (Mounjaro, Zepbound) plus Al
 
 ## Bull case / bear case
 
-- **Bull:** Bulls cite the Q3 beat (Mounjaro +65%), a raised $91-92B 2026 sales outlook and rising 2027 EPS estimates (~$50.87 per 24/7 Wall St.), higher targets from UBS ($1,720, Buy, on the pipeline beyond obesity), Jefferies ($1,700), JPMorgan ($1,650), RBC ($1,600) and Barclays ($1,550), consensus targets of about $1,479-1,522, retatrutide's NEJM sleep-apnea data, a Moody's upgrade to Aa2, a run of deals (LoQus23, the up-to-$1B-plus Biolojic AI antibody pact), and a busy December of catalysts (Dec 7 Innovation Day, EMBER-3 survival data at SABCS, Jaypirca and JAK2 data at ASH), with shares up about 3% on Dec 2.
-- **Bear:** Bears note realized prices fell 15% (29% outside the U.S.) with price pressure expected into 2027 (management, Trefis), a class-wide GLP-1 eye-risk warning, competition from Novo's Wegovy pill, a premium valuation (about 46x trailing earnings) with shares (~$1,407-1,414 on Dec 2) near MarketBeat's ~$1,404 target, heavy reliance on diabetes/metabolic drugs (~80% of sales, per Moody's), a reported China Merchants cut to Hold, early-stage deal assets, retatrutide still unapproved, and a possible bidding contest with AstraZeneca for Rhythm.
+- **Bull:** Bulls cite the Q3 beat (Mounjaro +65%), a raised $91-92B 2026 sales outlook, higher targets from UBS ($1,720), Jefferies ($1,700), JPMorgan ($1,650), RBC ($1,600), Guggenheim ($1,553, raised Dec. 4) and Barclays ($1,550), retatrutide data, a Moody's upgrade to Aa2, a run of deals (LoQus23, Biolojic) and a busy December (Dec. 7 Innovation Day, EMBER-3 survival data at SABCS, Jaypirca and JAK2 data at ASH); the stock rose about 2-3% on Dec. 4 as investors sought defensives.
+- **Bear:** Bears note realized prices fell 15% with pressure expected into 2027, a class-wide GLP-1 eye-risk warning, competition from Novo's Wegovy pill, and a premium valuation (about 46x trailing earnings). Q3's $4.2B of acquired-R&D charges cut EPS guidance to $35-36, and Yahoo/TIKR says Innovation Day must show returns on the deal spending; critics also cite heavy reliance on diabetes/metabolic drugs (~80% of sales, per Moody's), early-stage deal assets, retatrutide still unapproved and a possible bidding contest with AstraZeneca for Rhythm.
