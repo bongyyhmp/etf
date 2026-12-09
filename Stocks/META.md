@@ -4,7 +4,7 @@ ticker: META
 company: Meta Platforms
 sector: Communication Services
 held_by: [VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-04
+updated: 2026-12-09
 tags: [stock]
 ---
 
@@ -27,6 +27,7 @@ Owns Facebook, Instagram, WhatsApp and Threads; earns almost all revenue from ad
 
 ## Recent news
 
+- **2026-12-08** — Meta rose 1.54%, helping make communication services the best-performing S&P 500 sector as the index gained 0.48%; no company-specific news was cited. ([source](https://swingfolio.com/daily/us/2026-12-08/afternoon))
 - **2026-12-04** — Meta bucked the tech selloff early, up about 2.6% in morning trading (Investing.com), helped by Barclays reiterating Overweight with an $880 target and by reports that Meta is close to two big AI-compute deals that would add Google TPU capacity — a roughly five-year lease of about 375 MW from Crux AI (a Blackstone/Alphabet-backed venture) and a similar direct deal with Google Cloud (unconfirmed); the gain later faded, with the page's quote at $625.70 (-0.29%). ([source](https://investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5067585))
 - **2026-12-02** — Meta pulled back after an 8.5% five-session run, down 1.23% at $640.02 at 11:24 a.m. ET (JournalArta, which cited no company-specific catalyst but noted rising competition in AI assistants such as OpenAI's Dots agent) and about 0.5% lower at $644.92 on the Motley Fool's midday quote bar, as investors rotated out of tech and the Nasdaq closed down 0.45%; a Dec. 2 close was not found. ([source](https://journalarta.com/en/2026/12/02/meta-shares-fall-to-640-02-as-five-day-rally-meets-a-test/), [Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/), [indexes](https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/))
 - **2026-12-01** — Scotiabank's Nat Schindler upgraded Meta to Sector Outperform from Sector Perform and lifted his target to $750 from $650 (about 22x 2027 earnings), saying AI-cost worries persist but investors are now being paid for the monetization uncertainty, while Citizens JMP reiterated Market Outperform ($885), seeing a path to positive free cash flow by 2029 without more financing (Parameter); shares rose about 2.8% to near $651 intraday and a JournalArta headline put the close at $647.97. ([source](https://parameter.io/meta-platforms-meta-stock-climbs-as-two-analysts-back-its-ai-spending-plan/)) ([close](https://journalarta.com/en/2026/12/02/meta-stock-closes-at-647-97-after-scotiabank-upgrade/))
@@ -38,7 +39,6 @@ Owns Facebook, Instagram, WhatsApp and Threads; earns almost all revenue from ad
 - **2026-11-25** — Morgan Stanley and MUFG are reportedly arranging a $4.5B loan to CoreWeave backed by GPUs for a Meta data center in Georgia, with Meta's contract expected to earn it investment-grade ratings; Meta is also reportedly negotiating with Amazon to restore access for its Muse AI shopping agent, which Amazon blocked two months ago (JournalArta). TradingKey reported JPMorgan cut its target to $775 from $940 and trimmed earnings estimates 8%-9% on AI capex concerns (note date not given). ([source](https://journalarta.com/en/2026/11/26/meta-platforms-shares-rise-2-5-as-ai-loan-and-amazon-talks-draw-focus/)) ([source](https://www.tradingkey.com/news/market-movers/262322602-market-movers-meta-20261125))
 - **2026-11-24** — Meta slipped about 1.3% to $589.82 per Investing.com's closing table as the Nasdaq fell 1.48%, giving back part of Monday's 6.6% rebound. ([source](https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086-5049102))
 - **2026-11-23** — Morgan Stanley's Brian Nowak kept Overweight but cut his target to $720 from $820, raising his 2027 third-party cloud spending estimate to about $39.6B and cutting 2027 GAAP EPS 13% to $29.66 to reflect higher costs and dilution from the financing plan, per a KuCoin repost of a TechFlow summary. ([source](https://www.kucoin.com/news/flash/morgan-stanley-upgrades-meta-s-2027-cloud-spending-to-40-billion-cuts-price-target-to-720))
-- **2026-11-23** — Meta closed up about 6.6% at $597.60 (financefeeds, citing CNBC data; Investing.com), snapping a five-session losing streak that included a 12.6% weekly drop (GuruFocus), as tech rebounded on Jensen Huang's return to Nvidia; TradingKey still put the average analyst target near $848. ([source](https://financefeeds.com/stock-market-today-nasdaq-jumps-6-5-percent-as-huang-returns/), [GuruFocus](https://www.tradingview.com/news/gurufocus:ba61dd808094b:0-meta-platforms-stocks-rebound-6-13-after-12-6-weekly-slide-on-class-c-lawsuit/), [TradingKey](https://www.tradingkey.com/news/market-movers/262318417-market-movers-meta-20261123))
 
 ## Coming up
 

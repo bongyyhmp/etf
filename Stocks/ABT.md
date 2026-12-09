@@ -4,7 +4,7 @@ ticker: ABT
 company: Abbott Laboratories
 sector: Healthcare
 held_by: [SCHD]
-updated: 2026-12-04
+updated: 2026-12-09
 tags: [stock]
 ---
 

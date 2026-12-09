@@ -19,7 +19,7 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 | [[SPY]] | S&P 500 | $791B | 0.0945% | +9.2% | +9.3% |
 | [[VUG]] | CRSP US Large Cap Growth | $207B | 0.03% | +2.0% | +1.2% |
 
-*Returns as of the Dec 3, 2026 close, from ChartRow; Dec 4's selloff is not yet reflected (S&P 500 about -1.5%, Nasdaq about -2.4%, chip index about -6.4%). Assets for SOXX, SCHD, XLK and SPY are issuer figures as of Dec 3; IVV is the issuer's Dec 1 figure; the rest come from fund filings that can lag by months. VUG and VTV fees corrected to 0.03% (Vanguard cut them in February 2026). Returns include reinvested dividends. Past returns don't predict future ones.*
+*Returns as of the Dec 3, 2026 close, from ChartRow; the Dec 9 update couldn't reach ChartRow, so the selloffs of Dec 4 (S&P 500 about -1.5%, chip index about -6.4%) and Dec 7 (S&P 500 -1.0%, chip index about -4%) are not yet reflected. Assets for SOXX, SCHD, XLK and SPY are issuer figures as of Dec 3; IVV is the issuer's Dec 1 figure; the rest come from fund filings that can lag by months. VUG and VTV fees corrected to 0.03% (Vanguard cut them in February 2026). Returns include reinvested dividends. Past returns don't predict future ones.*
 
 ## Stocks held by the most of your ETFs
 
@@ -36,6 +36,7 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 
 ## Market scans
 
+- [[2026-12-09 Market Scan]]
 - [[2026-12-04 Market Scan]]
 - [[2026-12-03 Market Scan]]
 - [[2026-12-02 Market Scan]]

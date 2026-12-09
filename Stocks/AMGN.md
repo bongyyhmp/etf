@@ -4,7 +4,7 @@ ticker: AMGN
 company: Amgen
 sector: Healthcare
 held_by: [SCHD]
-updated: 2026-12-04
+updated: 2026-12-09
 tags: [stock]
 ---
 
@@ -22,6 +22,7 @@ Biotech company making drugs for bone health, cancer, inflammation and heart dis
 
 ## Recent news
 
+- **2026-12-08** — Amgen declared a $2.64 quarterly dividend for Q1 2027, about 4.8% above the current $2.52, payable March 5, 2027 to holders of record Feb. 12. ([source](https://investors.amgen.com/news-releases/news-release-details/amgen-announces-2027-first-quarter-dividend))
 - **2026-12-04** — Amgen touched an all-time high of $486.69 (+1.9%) in morning trading as investors favored defensive names while the S&P 500 fell, per Finexus; the euro listing had been indicated 0.73% higher before the Xetra open. ([source](https://api.finexus.net/api/news/earnings/133073/html), [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/vorboerse/amgen-stock-gains-0-73-prozent-to-eur-444-50-before-xetra/70628778))
 - **2026-12-03** — Shares eased 1.01% to $477.52 on below-average volume after Wednesday's record $482.40 close, per JournalArta. ([source](https://journalarta.com/en/2026/12/04/amgen-slips-to-477-52-with-its-52-week-high-still-in-reach/))
 - **2026-12-02** — Wells Fargo's Mohit Bansal upgraded Amgen to Overweight from Equal Weight and raised his target to $550 from $460, projecting roughly 8% annual revenue growth through 2031 versus a Street view near 4.5% and describing the base business as one that keeps delivering; the firm trimmed Gilead to Equal Weight the same day. Shares closed up 3.38% at $482.40 after touching an all-time high (Stocktwits), among the Dow's leaders as health care topped sectors (XLV +1.7%). ([source](https://stocktwits.com/news-articles/markets/equity/amgn-stock-jumps-to-all-time-high-wells-fargo-says-amgen-s-base-business-is-the-gift-that-continues-to-give/cN5TouFR9pH), [GuruFocus](https://www.gurufocus.com/news/9235345/amgen-stocks-rise-364-after-wells-fargo-upgrade-and-550-target), [close](https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026), [StockTitan](https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026))
@@ -33,7 +34,6 @@ Biotech company making drugs for bone health, cancer, inflammation and heart dis
 - **2026-11-24** — Shares jumped 5.54% ($24.90) to close at $473.94, the Dow's second-best performer behind Nike as the index rose 0.86% (Investing.com via Finwire) and the stock's biggest move since June 11 per Unusual Whales, leaving it about 2% below its $483.99 52-week high; TradingKey cited a defensive rotation into biopharma (sector +2.80%) and optimism over dazodalibep and MariTide. Amgen also said Monday that CFO Thomas Dittrich and Murdo Gordon will present at Citi's Global Healthcare Conference on Dec 1 at 3 p.m. ET. ([source](https://finwire.io/news/stock-markets-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086), [Unusual Whales](https://unusualwhales.com/news/amgen-stock-rises-near-52-week-high-2026-11-24), [TradingKey](https://www.tradingkey.com/news/market-movers/262320387-market-movers-amgn-20261124), [Citi conference](https://www.stocktitan.net/news/AMGN/amgen-to-present-at-citi-s-2026-global-healthcare-izhmykvt1h4j.html))
 - **2026-11-23** — Shares rose 3.02% ($13.16) to close at $448.80, per JKN, which tied the move to no single announcement; it also cited a Mizuho target increase to $388 from $352 with a Neutral rating (a MarketBeat headline also reported a Mizuho target raise). ([source](https://news.jkn.co.kr/editions/english/post/1117507), [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-amgen-nasdaq-amgn-stock-price-target-raised-at-mizuho-2026-11-23/))
 - **2026-11-23** — Amgen said CFO Thomas Dittrich and Murdo Gordon, head of Global Markets and Policy, will present at the Evercore ISI HealthCONx Conference on Dec 1 at 10:50 a.m. ET. ([source](https://investors.amgen.com/news-releases/news-release-details/amgen-present-9th-annual-evercore-isi-healthconx-conference))
-- **2026-11-19** — Investing.com reported that Piper Sandler kept Overweight and raised its target to $542 from $457 (the note was described as issued Tuesday), adding dazodalibep in Sjögren's and Imdelltra maintenance use in small cell lung cancer to its model and citing label-expansion potential for Tezspire (COPD) and daxdilimab, while arguing Repatha, Tezspire and Evenity can offset future exclusivity losses; the article cited a share price of about $438. Shares were 0.75% lower in early German trading (€404.50), with no company news found, as the Nasdaq fell 2.25%. ([source](https://www.investing.com/news/analyst-ratings/piper-sandler-raises-amgen-stock-price-target-on-pipeline-potential-93CH-5039318), [German trading](https://www.ad-hoc-news.de/boerse/news/vorboerse/amgen-stock-slips-0-75-prozent-to-eur-404-50-before-xetra/70534549), [market](https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-219-5040081))
 
 ## Coming up
 
@@ -41,9 +41,11 @@ Biotech company making drugs for bone health, cancer, inflammation and heart dis
 - **By end of 2026** — expected FDA decision on ABP 206, the Opdivo biosimilar (per Ad-hoc News)
 - **Q4 2026** — OASIZ-303 dazodalibep study expected to complete
 - **Early February 2027** — Q4 2026 earnings (estimated, not yet confirmed)
+- **2027-02-12** — Record date for the raised $2.64 Q1 2027 dividend
+- **2027-03-05** — $2.64 dividend payable
 - **2028-10-01** — Planned U.S. launch of ABP 206 (Opdivo biosimilar) under the BMS/Ono settlement, subject to FDA approval
 
 ## Bull case / bear case
 
-- **Bull:** Bulls cite the Q3 beat and raised 2026 guidance, fast growth at Repatha (+37%), Evenity and Imdelltra, MariTide Phase 3 progress, positive Phase 3 dazodalibep data, a settlement clearing an Oct 2028 Opdivo-biosimilar launch, and management's view that margins can hold at 45-46%; Wells Fargo's Dec 2 upgrade (Overweight, $550, ~8% annual revenue growth through 2031) preceded a record intraday high near $487 on Dec 4, and Piper Sandler ($542), Goldman ($536), TD Cowen ($531) and UBS ($530) are also positive.
-- **Bear:** Bears note management dropped its stale >$30-by-2030 EPS framework without a replacement and gave no MariTide launch date, dazodalibep's dryness benefit was significant at only one dose, and biosimilars nearly halved Prolia and XGEVA sales; commentators flag IRA price pressure, about 67% of revenue facing patent expiry through 2030 (InvestingPro), about $57B of debt, and a record-high price well above average targets (~$415-436), with neutral views from Barclays ($430), Morgan Stanley ($410), Bernstein ($400) and Mizuho ($388).
+- **Bull:** Bulls cite the Q3 beat and raised 2026 guidance, fast growth at Repatha (+37%), Evenity and Imdelltra, MariTide Phase 3 progress, positive dazodalibep data, a settlement clearing an Oct 2028 Opdivo-biosimilar launch, a ~4.8% dividend increase declared Dec 8 and management's view that margins can hold at 45-46%; Wells Fargo (Overweight, $550), Piper Sandler ($542), Goldman ($536), TD Cowen ($531) and UBS ($530) are positive after a record high near $487 on Dec 4.
+- **Bear:** Bears note management dropped its >$30-by-2030 EPS framework without a replacement and gave no MariTide launch date, dazodalibep's dryness benefit was significant at only one dose, and biosimilars nearly halved Prolia and XGEVA sales; commentators flag IRA price pressure, heavy patent exposure through 2030 (InvestingPro), about $57B of debt, and a record-high price above several neutral targets from Barclays ($430), Morgan Stanley ($410), Bernstein ($400) and Mizuho ($388).

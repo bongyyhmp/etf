@@ -4,7 +4,7 @@ ticker: MRK
 company: Merck & Co.
 sector: Healthcare
 held_by: []
-updated: 2026-12-04
+updated: 2026-12-09
 tags: [stock]
 ---
 
@@ -35,6 +35,7 @@ Drugmaker known for the cancer drug Keytruda and vaccines.
 
 ## Coming up
 
+- **2026-12-12 to 2026-12-15** — ASH Annual Meeting; oral presentations for embibatinib (CML) and MK-1045 (DLBCL), plus posters (per Merck's Dec 2 release)
 - **2026-12-15** — Record date for the $0.88 first-quarter 2027 dividend
 - **January 2027** — European Commission decisions on Enflonsia's second-season RSV expansion and Welireg plus lenvatinib in kidney cancer (about two months after the Nov 13 CHMP opinions)
 - **2027-01-01** — Government-set price for Janumet takes effect (per Trefis)
@@ -50,5 +51,5 @@ Drugmaker known for the cancer drug Keytruda and vaccines.
 
 ## Bull case / bear case
 
-- **Bull:** Bulls cite the Q3 beat and raised 2026 EPS outlook, a 3.5% dividend increase, plans to shift 30-40% of U.S. Keytruda patients to Keytruda Qlex by end-2027, Winrevair (+93%), a planned 2027 intismeran filing with Moderna, new FDA filings for Keytruda/Qlex monotherapy in endometrial cancer (decision July 2027), positive CHMP opinions, another sac-TMT survival win and an Isomorphic Labs AI pact; JPMorgan ($175), Jefferies ($175) and BMO ($170) point to pipeline assets, and the stock gained ~3% early Dec. 4 in a defensive rotation.
-- **Bear:** Bears flag IV Keytruda's 5% decline ahead of its 2028 U.S. patent expiry, with the Keytruda family still nearly half of sales and the stock near 5.2x trailing sales (Trefis); Summit's ivonescimab beat a Keytruda-chemo regimen on progression-free survival in squamous lung cancer, over $2B of 2027 generic headwinds and possible Keytruda price-setting loom, the nemtabrutinib program was halted, TroFuse-015 missed its progression-free survival goal, and DZ Bank, RBC ($140), Cantor and Freedom Broker question valuation, with shares below the 50-day average on Dec. 3.
+- **Bull:** Bulls cite the Q3 beat and raised 2026 EPS outlook, a 3.5% dividend increase, the planned shift of 30-40% of U.S. Keytruda patients to Keytruda Qlex by end-2027, Winrevair (+93%), new FDA filings for Keytruda/Qlex in endometrial cancer (decision July 2027), sac-TMT survival data, an Isomorphic Labs AI pact and new hematology data at ASH; JPMorgan ($175), Jefferies ($175) and BMO ($170) point to pipeline depth, and 24/7 Wall St. highlights a roughly 2.35% yield.
+- **Bear:** Bears flag IV Keytruda's decline ahead of its 2028 U.S. patent expiry with the Keytruda family still nearly half of sales, Summit's ivonescimab beating a Keytruda regimen in squamous lung cancer, over $2B of 2027 generic headwinds and possible Keytruda price-setting, the halted nemtabrutinib program and TroFuse-015's progression-free survival miss; RBC ($140) and others question valuation, and JournalArta noted shares down about 5% over the month and below the 50-day average in early December.
