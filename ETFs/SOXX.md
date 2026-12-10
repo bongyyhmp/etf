@@ -2,20 +2,20 @@
 type: etf
 ticker: SOXX
 issuer: BlackRock iShares
-aum: $40B
+aum: $38B
 expense_ratio: 0.33%
-return_ytd: 47.0
+return_ytd: 35.5
 return_1y: 43.3
-data_as_of: 2026-12-03
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # SOXX — iShares Semiconductor ETF
 
-> [!info] Snapshot (as of Dec 3, 2026)
+> [!info] Snapshot (YTD return and assets from iShares as of Dec 9, 2026; 1-year return from ChartRow as of Dec 3)
 > **Tracks:** NYSE Semiconductor Index (30 US-listed chip companies)  
-> **Issuer:** BlackRock iShares · **Assets:** $40B · **Expense ratio:** 0.33%  
-> **Return:** +47.0% this year · +43.3% over 1 year (dividends reinvested)  
+> **Issuer:** BlackRock iShares · **Assets:** $38B · **Expense ratio:** 0.33%  
+> **Return:** +35.5% this year · +43.3% over 1 year (dividends reinvested)  
 > **Holdings:** 30 stocks · top 10 ≈ 61% of the fund
 
 ## Top 10 holdings

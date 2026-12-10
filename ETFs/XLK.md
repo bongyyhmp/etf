@@ -2,7 +2,7 @@
 type: etf
 ticker: XLK
 issuer: State Street SPDR
-aum: $114B
+aum: $111B
 expense_ratio: 0.08%
 return_ytd: 16.5
 return_1y: 15.8
@@ -12,9 +12,9 @@ tags: [etf]
 
 # XLK — Technology Select Sector SPDR Fund
 
-> [!info] Snapshot (as of Dec 3, 2026)
+> [!info] Snapshot (returns as of Dec 3, 2026; assets and holdings as of Dec 9)
 > **Tracks:** Technology Select Sector Index (S&P 500 tech stocks)  
-> **Issuer:** State Street SPDR · **Assets:** $114B · **Expense ratio:** 0.08%  
+> **Issuer:** State Street SPDR · **Assets:** $111B · **Expense ratio:** 0.08%  
 > **Return:** +16.5% this year · +15.8% over 1 year (dividends reinvested)  
 > **Holdings:** 76 stocks · top 10 ≈ 64% of the fund
 
@@ -22,18 +22,18 @@ tags: [etf]
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AAPL]] — Apple | 16.5% |
-| 2 | [[NVDA]] — NVIDIA | 11.9% |
-| 3 | [[MSFT]] — Microsoft | 11.3% |
-| 4 | [[AVGO]] — Broadcom | 5.3% |
-| 5 | [[AMD]] — Advanced Micro Devices | 4.7% |
-| 6 | [[MU]] — Micron Technology | 3.7% |
-| 7 | [[CSCO]] — Cisco Systems | 2.8% |
-| 8 | [[PLTR]] — Palantir Technologies | 2.8% |
-| 9 | [[PANW]] — Palo Alto Networks | 2.5% |
-| 10 | [[INTC]] — Intel | 2.1% |
+| 1 | [[AAPL]] — Apple | 17.4% |
+| 2 | [[MSFT]] — Microsoft | 11.5% |
+| 3 | [[NVDA]] — NVIDIA | 10.9% |
+| 4 | [[AVGO]] — Broadcom | 5.1% |
+| 5 | [[AMD]] — Advanced Micro Devices | 4.4% |
+| 6 | [[MU]] — Micron Technology | 3.8% |
+| 7 | [[CSCO]] — Cisco Systems | 3.3% |
+| 8 | [[PLTR]] — Palantir Technologies | 3.0% |
+| 9 | [[PANW]] — Palo Alto Networks | 2.6% |
+| 10 | [[INTC]] — Intel | 2.0% |
 
-*Holdings and weights from State Street's daily fund holdings as of Dec 3, 2026 (previously Dec 1). Same ten names; Cisco (2.84%) moved just ahead of Palantir (2.76%).*
+*Holdings and weights from State Street's daily fund holdings as of Dec 9, 2026 (previously Dec 3). Same ten names; Microsoft (11.53%) moved back ahead of NVIDIA (10.90%) to #2.*
 
 ## Sector mix
 
@@ -50,3 +50,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/xlk/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets, daily holdings)](https://www.ssga.com/us/en/individual/etfs/technology-select-sector-spdr-fund-xlk)
+- [Issuer fund page (assets, daily holdings, month-end returns)](https://www.ssga.com/us/en/intermediary/etfs/technology-select-sector-spdr-fund-xlk)

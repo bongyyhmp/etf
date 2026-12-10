@@ -4,18 +4,18 @@ ticker: VOO
 issuer: Vanguard
 aum: $969B
 expense_ratio: 0.03%
-return_ytd: 9.3
-return_1y: 9.3
-data_as_of: 2026-12-03
+return_ytd: 7.1
+return_1y: 7.3
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # VOO — Vanguard S&P 500 ETF
 
-> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (returns as of Dec 9, 2026; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** S&P 500 (about 500 of the largest US companies)  
 > **Issuer:** Vanguard · **Assets:** $969B · **Expense ratio:** 0.03%  
-> **Return:** +9.3% this year · +9.3% over 1 year (dividends reinvested)  
+> **Return:** +7.1% this year · +7.3% over 1 year (dividends reinvested)  
 > **Holdings:** 504 stocks · top 10 ≈ 38% of the fund
 
 ## Top 10 holdings
@@ -58,3 +58,4 @@ tags: [etf]
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/voo)
 - [Fund holdings](https://chartrow.com/quote/voo/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)

@@ -4,7 +4,7 @@ ticker: AMGN
 company: Amgen
 sector: Healthcare
 held_by: [SCHD]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,7 +18,7 @@ Biotech company making drugs for bone health, cancer, inflammation and heart dis
 
 | ETF | Weight |
 |---|---|
-| [[SCHD]] | 4.2% |
+| [[SCHD]] | 4.3% |
 
 ## Recent news
 

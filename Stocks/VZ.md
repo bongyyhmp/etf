@@ -4,7 +4,7 @@ ticker: VZ
 company: Verizon Communications
 sector: Communication Services
 held_by: [SCHD]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,7 +18,7 @@ One of the three big US wireless carriers, also selling home and business broadb
 
 | ETF | Weight |
 |---|---|
-| [[SCHD]] | 3.7% |
+| [[SCHD]] | 3.8% |
 
 ## Recent news
 
@@ -28,6 +28,7 @@ One of the three big US wireless carriers, also selling home and business broadb
 
 ## Coming up
 
+- **2026-12-23** — Redemption of all $1.75B of 4.125% notes due March 2027 (Verizon)
 - **2027-01-08** — Record date for the 70.75-cent quarterly dividend (payable 2027-02-01)
 - Q4 2026 earnings: date not yet announced
 - **Not before 2027-04-01** — Earliest closing for the Array C-band purchase without Verizon's consent; needs FCC and antitrust approval (StockAnalysis)

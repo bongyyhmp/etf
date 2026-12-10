@@ -4,7 +4,7 @@ ticker: INTC
 company: Intel
 sector: Technology
 held_by: [XLK]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,10 +18,11 @@ Makes PC and server processors and is building a contract chip-manufacturing (fo
 
 | ETF | Weight |
 |---|---|
-| [[XLK]] | 2.1% |
+| [[XLK]] | 2.0% |
 
 ## Recent news
 
+- **2026-12-10** — Intel slid with the chip group in a broad selloff after the Fed's hike: Yahoo Finance had it down about 3% in the morning, and Around Prague, citing a related report, put it down 6.51% at $53.80 around 1:50 p.m. ET from a $57.55 prior close, adding that CFO remarks did not lift the stock. The Dec. 10 Delaware hearing on Intel's motion to dismiss the government-stake suit was scheduled; no outcome was found. ([source](https://aroundprague.cz/en/news/us/why-is-amd-stock-down-today-shares-drop-6-9-as-fed-hike-and-ai-financing), [Yahoo Finance](https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html))
 - **2026-12-08** — Intel erased early gains and slipped into the red as chip stocks faded while software led the market higher (Yahoo Finance); no close was found. ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html))
 - **2026-12-07** — Intel fell 4.90% to $55.64 (range $54.36-$56.20) in the chip-wide selloff that followed Nvidia's late-filing notice, with no Intel-specific news, per GuruFocus, which put the two-session drop at 11.8% and estimated the Q4 report for Jan. 28; 24/7 Wall St. noted the slide came despite reported Tesla talks about using Intel's foundry as a Terafab backup. ([source](https://www.gurufocus.com/news/9245236/intel-stocks-fall-490-in-chip-rout-with-no-company-news-behind-it), [24/7 Wall St.](https://247wallst.com/investing/2026/12/07/intel-is-falling-despite-reported-tesla-chip-talks-is-the-selloff-a-buying-opportunity/))
 - **2026-12-04** — Intel closed down 6.87% ($4.34) at $58.73 (JKN), erasing Thursday's gain, as a WSJ report that OpenAI's revenue is running about 20% below its internal target hit AI chip stocks and Nvidia slid about 7.8% (Around Prague); reports that Tesla has talked with Intel about making its AI chips as a fallback if Terafab slips did not offset the selloff (Yahoo Finance). Finexus also flagged a newly announced securities class action (Hagens Berman, N.D. Cal.) alleging Intel failed to disclose an OEM inventory glut and substrate constraints before its October report. ([source](https://news.jkn.co.kr/editions/english/post/1145538), [market](https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500), [Yahoo](https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html), [Finexus](https://api.finexus.net/api/news/earnings/132883/html))
@@ -33,11 +34,9 @@ Makes PC and server processors and is building a contract chip-manufacturing (fo
 - **2026-11-30** — Intel, which closed Friday at $57.40 (+5.38%), rose about 1.9% to $58.50 in premarket trading Monday along with the chip group, with no Intel-specific news, per FinanceFeeds; it was on track for a roughly 11% November loss, and a Monday closing figure was not found. ([source](https://financefeeds.com/intel-intc-stock-58-monday-down-11-percent-in-november-final-session-bull-62-bear-54/))
 - **2026-11-27** — Intel rose with the chip rebound, up about 3% per TradingKey (GuruFocus had it at $56.03, +2.86%, mid-morning); a confirmed closing price was not found. ([source](https://www.tradingkey.com/news/market-movers/262325649-market-movers-intc-20261127)) ([source](https://www.tradingview.com/news/gurufocus:172d9a3da094b:0-intel-stocks-climb-2-86-as-court-filings-detail-washington-s-10-stake-push/))
 - **2026-11-27** — GuruFocus, citing WIRED's reporting on filings in a Delaware shareholder suit, said the Commerce Department pressed Intel to hand over about 10% of its equity in return for releasing $8.9B of CHIPS grants it had already won; Intel's motion to dismiss argues the board did negotiate and secured the grants, with a hearing set for Dec. 10. ([source](https://www.tradingview.com/news/gurufocus:172d9a3da094b:0-intel-stocks-climb-2-86-as-court-filings-detail-washington-s-10-stake-push/))
-- **2026-11-25** — Intel slid early with the chip group, down 7.47% at $50.70 shortly before 10 a.m. ET per GuruFocus (which cited Reuters on AI-return doubts and a new U.S. tariff proposal), though chip stocks later recovered most of their losses; a closing figure was not found and no Intel-specific news was reported. FinanceFeeds confirmed Tuesday's close at $54.80 (-8.15%). ([source](https://www.tradingview.com/news/gurufocus:5a5d7ca19094b:0-intel-stocks-drop-7-47-as-gurufocus-flags-48-7-premium-to-gf-value/)) ([source](https://financefeeds.com/intel-intc-stock-52-wednesday-premarket-chip-selloff-day-two-after-dell-hp-results-bull-57-bear-50/))
 
 ## Coming up
 
-- **2026-12-10** — Hearing on Intel's motion to dismiss the Delaware shareholder suit over the U.S. government's ~10% stake (per GuruFocus)
 - **2027-01-12** — Lead-plaintiff deadline in the securities class action filed after the October earnings drop (per law-firm notices cited by FinanceFeeds)
 - **~2027-01-28** — Q4 2026 earnings (GuruFocus estimate; date not yet announced; Q3 was reported Oct 29)
 - **H1 2027** — Expected close of the Classiq acquisition (pending approvals)
@@ -45,4 +44,4 @@ Makes PC and server processors and is building a contract chip-manufacturing (fo
 ## Bull case / bear case
 
 - **Bull:** KeyBanc (Overweight, $140) and KGI (Outperform, $95) point to tight server-CPU supply and cloud deals with Oracle and Microsoft; management told UBS custom-chip revenue topped a $5B run rate and Granite Rapids capacity will more than double in 2027, Intel signed its first outside 18A customer, Q3 data-center and AI revenue rose 78% to $7.32B, and 24/7 Wall St. reads reported Tesla foundry talks as a sign outside designers see Intel Foundry as credible.
-- **Bear:** Jefferies called the Q4 outlook ($0.25 adjusted EPS) a reset as memory prices slow PC orders, BofA rates it Hold ($80) and the consensus is Hold; Intel Foundry lost $1.9B last quarter, custom chips carry lower margins, the 18A customer and any Tesla deal are undisclosed, GuruFocus rates the stock well above its GF Value, shares fell about 12% over Dec. 4-7 on AI-demand doubts, and it faces securities class actions and a Delaware suit over the government stake.
+- **Bear:** Jefferies called the Q4 outlook ($0.25 adjusted EPS) a reset as memory prices slow PC orders, BofA rates it Hold ($80) and the consensus is Hold; Intel Foundry lost $1.9B last quarter, custom chips carry lower margins, the 18A customer and any Tesla deal are undisclosed, GuruFocus rates the stock well above its GF Value, shares fell sharply on Dec. 4, Dec. 7 and Dec. 10 amid AI-demand and rate worries, and it faces securities class actions and a Delaware suit over the government stake.

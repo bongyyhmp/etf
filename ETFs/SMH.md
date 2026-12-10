@@ -2,38 +2,38 @@
 type: etf
 ticker: SMH
 issuer: VanEck
-aum: $75B
+aum: $55B
 expense_ratio: 0.35%
-return_ytd: 30.3
+return_ytd: 21.1
 return_1y: 29.2
-data_as_of: 2026-12-03
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # SMH — VanEck Semiconductor ETF
 
-> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (YTD return and assets from VanEck as of Dec 9, 2026; 1-year return from ChartRow as of Dec 3)
 > **Tracks:** MVIS US Listed Semiconductor 25  
-> **Issuer:** VanEck · **Assets:** $75B · **Expense ratio:** 0.35%  
-> **Return:** +30.3% this year · +29.2% over 1 year (dividends reinvested)  
-> **Holdings:** 25 stocks · top 10 ≈ 68% of the fund
+> **Issuer:** VanEck · **Assets:** $55B · **Expense ratio:** 0.35%  
+> **Return:** +21.1% this year · +29.2% over 1 year (dividends reinvested)  
+> **Holdings:** 25 stocks · top 10 ≈ 67% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[NVDA]] — NVIDIA | 16.6% |
-| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.9% |
-| 3 | [[AVGO]] — Broadcom | 6.6% |
-| 4 | [[TXN]] — Texas Instruments | 6.2% |
-| 5 | [[AMD]] — Advanced Micro Devices | 5.8% |
+| 1 | [[NVDA]] — NVIDIA | 15.7% |
+| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.6% |
+| 3 | [[AVGO]] — Broadcom | 6.5% |
+| 4 | [[TXN]] — Texas Instruments | 6.5% |
+| 5 | [[AMD]] — Advanced Micro Devices | 5.6% |
 | 6 | [[ADI]] — Analog Devices | 4.9% |
-| 7 | [[KLAC]] — KLA | 4.7% |
-| 8 | [[MU]] — Micron Technology | 4.6% |
-| 9 | [[QCOM]] — Qualcomm | 4.4% |
-| 10 | [[ASML]] — ASML Holding | 4.4% |
+| 7 | [[MU]] — Micron Technology | 4.8% |
+| 8 | [[KLAC]] — KLA | 4.7% |
+| 9 | [[QCOM]] — Qualcomm | 4.6% |
+| 10 | [[ASML]] — ASML Holding | 4.5% |
 
-*Holdings from the fund's Sep 30, 2026 SEC filing; weights estimated by ChartRow at Dec 3, 2026 prices (previously Nov 27). Same ten names; Qualcomm slipped from #6 to #9 and Micron rose to #8. SK hynix ADRs (4.35%) are #11, close behind ASML (4.38%), with [[AMAT]] — Applied Materials (4.05%) at #12.*
+*Holdings and weights from VanEck's daily fund holdings as of Dec 9, 2026 (previously ChartRow estimates from the Sep 30 filing at Dec 3 prices). Same ten names; Micron (4.76%) moved ahead of KLA (4.67%) to #7. SK hynix (4.46%) is #11, just behind ASML (4.51%), with [[AMAT]] — Applied Materials (4.14%) at #12. VanEck reports net assets of $55.5B, well below the $75B filing-based figure used before.*
 
 ## Sector mix
 
@@ -64,3 +64,5 @@ tags: [etf]
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/smh)
 - [Fund holdings](https://chartrow.com/quote/smh/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Issuer fund page (assets, daily YTD return, daily holdings)](https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/overview/?ahp=bypass)
+- [Issuer daily holdings](https://www.vaneck.com/etf/equity/smh/holdings)

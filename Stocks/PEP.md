@@ -4,7 +4,7 @@ ticker: PEP
 company: PepsiCo
 sector: Consumer Staples
 held_by: [SCHD]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,7 +18,7 @@ Sells snacks and drinks worldwide, from Frito-Lay chips such as Lay's and Dorito
 
 | ETF | Weight |
 |---|---|
-| [[SCHD]] | 3.9% |
+| [[SCHD]] | 3.8% |
 
 ## Recent news
 

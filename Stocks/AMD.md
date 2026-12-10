@@ -4,7 +4,7 @@ ticker: AMD
 company: Advanced Micro Devices
 sector: Technology
 held_by: [SOXX, SMH, XLK, QQQ, VGT]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -19,13 +19,15 @@ Designs CPUs and GPUs for PCs, servers and AI data centers; Nvidia's main AI chi
 | ETF | Weight |
 |---|---|
 | [[SOXX]] | 9.8% |
-| [[SMH]] | 5.8% |
-| [[XLK]] | 4.7% |
+| [[SMH]] | 5.6% |
+| [[XLK]] | 4.4% |
 | [[QQQ]] | 3.4% |
 | [[VGT]] | 3.1% |
 
 ## Recent news
 
+- **2026-12-10** — AMD fell 6.94% to $407.45 (range $404.10-$446.50), per Around Prague, which pointed to the hawkish Fed hike weighing on a richly valued stock, AI-financing worries after Nscale paused an Anthropic-linked data center and Nvidia flagged partner financing strains, and rotation into Broadcom after its beat; remarks from AMD's CFO did not help. ([source](https://aroundprague.cz/en/news/us/why-is-amd-stock-down-today-shares-drop-6-9-as-fed-hike-and-ai-financing), [Yahoo Finance](https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html))
+- **2026-12-09** — AMD gained 4.51% as chip stocks rebounded (the Philadelphia chip index rose 3.29% to 9,228.14) on the day the Fed raised rates. ([source](https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent))
 - **2026-12-08** — AMD flipped between small gains and losses as software stocks led a market rebound while chip names faded through the session; no AMD-specific news or close was found. ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html))
 - **2026-12-07** — AMD was down about 5.2% by early afternoon as the chip index fell roughly 4% after Nvidia's late-filing notice and material-weakness disclosure deepened Friday's AI selloff; no AMD-specific catalyst was reported and a confirmed close was not found. ([source](https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/))
 - **2026-12-04** — AMD dropped 8.0% to $451.14, among the hardest-hit chip names, after the WSJ reported OpenAI's annualized revenue was stuck near $50B, roughly 20% short of its internal target; the Motley Fool noted AMD has made its multiyear supply deal with OpenAI central to its AI story, and the chip index fell 6.4%. ([source](https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026), [Motley Fool](https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/))
@@ -36,8 +38,6 @@ Designs CPUs and GPUs for PCs, servers and AI data centers; Nvidia's main AI chi
 - **2026-11-30** — AMD closed up 0.8% at $427.78, one of the smallest gains among AI hardware names as the chip index rose 2.74%, after trading up about 2-3% premarket; it ended November down 15.3%, and no company-specific news was reported. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [KuCoin/Benzinga](https://www.kucoin.com/news/flash/amd-stock-rises-despite-u-s-ai-export-restrictions-and-security-scrutiny))
 - **2026-11-27** — AMD rose 4.7% per Anadolu (TokenPost had it up 3.1% at $418.68 around midday) as chip stocks rebounded in the shortened session, with no company-specific catalyst reported; TokenPost noted the stock is still about 30% below its Nov. 12 high of $594. ([source](https://www.aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642)) ([source](https://www.tokenpost.com/news/investing/63814))
 - **2026-11-25** — AMD closed down 1.8% at $406.03, recovering most of an intraday drop of about 10.4% as chip stocks pared a steep early selloff tied to hot PCE inflation and reported U.S. tariff plans; no AMD-specific news was reported (JKN's mid-session tally had it down 6.4% near $387). ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/)) ([source](https://news.jkn.co.kr/editions/english/post/1123081))
-- **2026-11-24** — AMD closed down 8.86% (about $411.42 per StockStory), among the steepest decliners as chip stocks unwound Monday's rally. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026)) ([source](https://stockstory.org/us/stocks/nasdaq/amat/news/why-up-down/applied-materials-amd-intel-kla-corporation-and-lam-research-shares-plummet-what-you-need-to-know))
-- **2026-11-24** — After Monday's close AMD registered about 337M shares for resale (roughly 20.5% of the company), including up to 160M each under warrants held by OpenAI and Meta that vest with GPU purchases and share-price hurdles up to $600; AMD sells nothing and gets no proceeds, and the piece called it dilution known since the October 2025 OpenAI deal. TradingKey also flagged shareholder law-firm investigations following the Hunterbrook report and a past-month average target near $632. ([source](https://finance.yahoo.com/markets/stocks/articles/amd-sinks-10-nvidia-down-151957217.html)) ([source](https://www.tradingkey.com/news/market-movers/262320314-market-movers-amd-20261124))
 
 ## Coming up
 
@@ -46,4 +46,4 @@ Designs CPUs and GPUs for PCs, servers and AI data centers; Nvidia's main AI chi
 ## Bull case / bear case
 
 - **Bull:** Analysts (Bernstein Buy at $650; BofA Buy at $700; Oppenheimer Outperform at $600; Goldman top pick; consensus targets near $627-643) cite AI data-center demand, the MI450/Helios ramp and GPU deals with OpenAI, Meta and Anthropic, a ~$17B Q4 guide and a reiterated 80%+ 2027 revenue-growth outlook (UBS conference, Dec. 1), plus HPE shipping Helios racks and the Waymo autonomous-driving win; AMD says it complies with export rules.
-- **Bear:** An ~8% drop on Dec. 4 on a report that OpenAI is missing its own revenue target, followed by a further ~5% slide on Dec. 7 as Nvidia's filing troubles hit the group, highlights AMD's sensitivity to AI-spending doubts and its dependence on OpenAI (Motley Fool); Hunterbrook's short report alleges China exposure and heavy customer-financing commitments (AMD denies wrongdoing), a resale registration for ~337M warrant shares (~20.5% of the company) highlights dilution, and critics cite reliance on on-time Helios shipments, lower gross-margin guidance and export scrutiny.
+- **Bear:** Sharp drops on Dec. 4 (~8%, OpenAI revenue report) and Dec. 10 (~7%, Fed hike and AI-financing worries) highlight AMD's sensitivity to AI-spending doubts, its dependence on OpenAI (Motley Fool) and a valuation near 167x trailing earnings (Around Prague); Hunterbrook's short report alleges China exposure and heavy customer-financing commitments (AMD denies wrongdoing), warrant shares registered for resale (~20.5% of the company) highlight dilution, and critics cite reliance on on-time Helios shipments, lower gross-margin guidance and export scrutiny.

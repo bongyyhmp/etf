@@ -2,20 +2,20 @@
 type: etf
 ticker: IVV
 issuer: BlackRock iShares
-aum: $861B
+aum: $831B
 expense_ratio: 0.03%
-return_ytd: 9.3
-return_1y: 9.3
-data_as_of: 2026-12-03
+return_ytd: 7.1
+return_1y: 7.3
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # IVV — iShares Core S&P 500 ETF
 
-> [!info] Snapshot (returns as of Dec 3, 2026; assets as of Dec 1)
+> [!info] Snapshot (returns as of Dec 9, 2026; assets as of Dec 9)
 > **Tracks:** S&P 500  
-> **Issuer:** BlackRock iShares · **Assets:** $861B · **Expense ratio:** 0.03%  
-> **Return:** +9.3% this year · +9.3% over 1 year (dividends reinvested)  
+> **Issuer:** BlackRock iShares · **Assets:** $831B · **Expense ratio:** 0.03%  
+> **Return:** +7.1% this year · +7.3% over 1 year (dividends reinvested)  
 
 
 This fund tracks the same index as [[VOO]], so it holds the same stocks; the weights below come from IVV's own latest filing.
@@ -57,4 +57,5 @@ This fund tracks the same index as [[VOO]], so it holds the same stocks; the wei
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/ivv)
 - [Fund holdings](https://chartrow.com/quote/ivv/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
-- [Issuer fund page (assets)](https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf-ivv)
+- [Issuer fund page (assets, daily YTD return)](https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf-ivv)
+- [Daily total returns, dividends reinvested (IVV, QQQ, SCHD, VGT)](https://totalrealreturns.com/n/IVV,QQQ,SCHD,VXUS,VNQ,VGT,BND)

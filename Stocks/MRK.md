@@ -4,7 +4,7 @@ ticker: MRK
 company: Merck & Co.
 sector: Healthcare
 held_by: []
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 

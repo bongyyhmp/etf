@@ -2,38 +2,38 @@
 type: etf
 ticker: SCHD
 issuer: Schwab
-aum: $125B
+aum: $124B
 expense_ratio: 0.06%
-return_ytd: 32.9
-return_1y: 32.5
-data_as_of: 2026-12-03
+return_ytd: 32.5
+return_1y: 33.7
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # SCHD — Schwab U.S. Dividend Equity ETF
 
-> [!info] Snapshot (as of Dec 3, 2026)
+> [!info] Snapshot (as of Dec 9, 2026)
 > **Tracks:** Dow Jones U.S. Dividend 100 (quality dividend payers)  
-> **Issuer:** Schwab · **Assets:** $125B · **Expense ratio:** 0.06%  
-> **Return:** +32.9% this year · +32.5% over 1 year (dividends reinvested)  
+> **Issuer:** Schwab · **Assets:** $124B · **Expense ratio:** 0.06%  
+> **Return:** +32.5% this year · +33.7% over 1 year (dividends reinvested)  
 > **Holdings:** 102 holdings · top 10 ≈ 41% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[PG]] — Procter & Gamble | 4.6% |
-| 2 | [[TXN]] — Texas Instruments | 4.6% |
-| 3 | [[HD]] — Home Depot | 4.4% |
-| 4 | [[AMGN]] — Amgen | 4.2% |
-| 5 | [[KO]] — Coca-Cola | 4.2% |
-| 6 | [[CVX]] — Chevron | 3.9% |
+| 1 | [[PG]] — Procter & Gamble | 4.7% |
+| 2 | [[TXN]] — Texas Instruments | 4.4% |
+| 3 | [[HD]] — Home Depot | 4.3% |
+| 4 | [[KO]] — Coca-Cola | 4.3% |
+| 5 | [[AMGN]] — Amgen | 4.3% |
+| 6 | [[CVX]] — Chevron | 4.0% |
 | 7 | [[COP]] — ConocoPhillips | 3.9% |
-| 8 | [[QCOM]] — Qualcomm | 3.9% |
-| 9 | [[PEP]] — PepsiCo | 3.9% |
-| 10 | [[VZ]] — Verizon Communications | 3.7% |
+| 8 | [[PEP]] — PepsiCo | 3.8% |
+| 9 | [[VZ]] — Verizon Communications | 3.8% |
+| 10 | [[ABT]] — Abbott Laboratories | 3.8% |
 
-*Holdings and weights from Schwab's daily fund holdings as of Dec 3, 2026 (previously Dec 1). Verizon (3.71%) entered the top 10 and [[ABT]] — Abbott Laboratories dropped out; Amgen moved up to #4.*
+*Holdings and weights from Schwab's daily fund holdings as of Dec 9, 2026 (previously Dec 3). Abbott Laboratories (3.75%) returned to the top 10 and [[QCOM]] — Qualcomm dropped out; Coca-Cola (4.29%) moved up to #4 and Verizon (3.80%) to #9.*
 
 ## Sector mix
 
@@ -58,3 +58,4 @@ tags: [etf]
 - [Issuer page: daily holdings and net assets](https://www.schwabassetmanagement.com/products/schd)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets, daily holdings)](https://www.schwabassetmanagement.com/products/schd)
+- [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)

@@ -4,7 +4,7 @@ ticker: AVGO
 company: Broadcom
 sector: Technology
 held_by: [SOXX, SMH, XLK, VGT, VUG, IVV, SPY, VOO, VTI]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -19,8 +19,8 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 | ETF | Weight |
 |---|---|
 | [[SOXX]] | 8.0% |
-| [[SMH]] | 6.6% |
-| [[XLK]] | 5.3% |
+| [[SMH]] | 6.5% |
+| [[XLK]] | 5.1% |
 | [[VGT]] | 3.9% |
 | [[VUG]] | 3.8% |
 | [[IVV]] | 2.5% |
@@ -30,6 +30,7 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 
 ## Recent news
 
+- **2026-12-10** — Broadcom closed up 1.99% (about $322.66, per StockTitan and 24/7 Wall St.) the day after its beat, one of the few large gainers as the S&P 500 fell about 2.9% after the Fed's hike; it had been up roughly 4% near $328 at midday, and Reuters-based coverage said the company lifted its fiscal 2027 AI chip revenue forecast to $125B from $115B. ([source](https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026), [24/7 Wall St.](https://247wallst.com/investing/2026/12/10/stock-market-today-the-fed-inflation-nvidia-and-jensen-huang-set-to-make-for-a-volatile-morning/), [Free Malaysia Today/Reuters](https://www.freemalaysiatoday.com/category/business/2026/12/10/wall-street-futures-fall-as-nvidia-warning-hawkish-fed-weigh-on-sentiment), [Around Prague](https://aroundprague.cz/en/news/us/why-is-amd-stock-down-today-shares-drop-6-9-as-fed-hike-and-ai-financing))
 - **2026-12-09** — Broadcom beat on fiscal Q4 after the close: revenue of $35.44B (+97%) topped the ~$34.88B LSEG consensus, adjusted EPS was $3.91 vs. ~$3.81, and AI semiconductor revenue reached $22.3B (+245%), above its own $21.7B guide. It guided fiscal Q1 revenue to about $38.7B (consensus ~$37.2B) with $26.0B of AI chip sales and a ~66% adjusted operating margin, raised the quarterly dividend 11% to $0.72, and reported fiscal 2026 revenue of $106.5B (+67%); Hock Tan said AI fundamentals remain strong. Shares had closed up 1.4% in the regular session and were up about 0.4% shortly after the release. ([source](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026), [StockAnalysis](https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/))
 - **2026-12-08** — Broadcom gave up early gains to finish slightly lower as chip stocks lost steam while software led the market higher (Yahoo Finance); no close was found. ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html))
 - **2026-12-07** — Broadcom fell 2.2%, holding up better than most chip names as the chip index dropped 4.0% on Nvidia's late-filing notice and lingering AI-spending worries. ([source](https://fourweekmba.com/ai-stocks-at-the-close-monday-7-dec-median-fall/), [SOX](https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/))
@@ -41,7 +42,6 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 - **2026-11-30** — An Investing.com analysis said a major brokerage's semiconductor ranking named Broadcom its top pick with a $505 target, replacing Nvidia (which kept an overweight rating), and framed the gain as rotation within AI toward custom silicon and networking; it cited a consensus target near $525 with 49 buy-rated analysts, 2 holds and no sells. ([source](https://www.investing.com/analysis/broadcom-stock-gains-as-ai-investment-rotates-away-from-nvidia-200692574))
 - **2026-11-27** — Broadcom rose about 3% in the shortened session (Anadolu put the gain at 3.1%; it was at $309.44, up 2.85%, mid-morning) as chip stocks rebounded and the Philadelphia chip index gained 4.69%; no company-specific news was reported. ([source](https://www.aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642)) ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey))
 - **2026-11-25** — Broadcom closed nearly flat (-0.1%) at $300.86 after sliding as much as 7.7% intraday, as chip stocks recovered most of an early selloff on hot PCE inflation and reported tariff plans; JKN's mid-session tally had it down 4.6% near $287 and found no company-specific catalyst. ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/)) ([source](https://news.jkn.co.kr/editions/english/post/1123112))
-- **2026-11-24** — Broadcom finished down 3.98% in Stock Titan's closing tally as AI chip stocks retreated; GuruFocus, which quoted it at $301.08 midmorning, said Ming-Chi Kuo's unconfirmed report of a possible ~20% cut in Google's 2027 TPU 8i orders still clouds the outlook, while putting its GF Value near $458. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026)) ([source](https://www.tradingview.com/news/gurufocus:c5ba9cb4f094b:0-broadcom-stocks-fall-3-98-as-google-tpu-order-report-clouds-ai-outlook/))
 
 ## Coming up
 
@@ -50,5 +50,5 @@ Makes networking and custom AI chips for data centers, plus enterprise software 
 
 ## Bull case / bear case
 
-- **Bull:** Supporters point to the fiscal Q4 beat (revenue $35.44B, AI revenue $22.3B, +245%) and a fiscal Q1 guide of ~$38.7B with $26.0B of AI sales, both above estimates, an 11% dividend increase, Hock Tan's view that demand exceeds the ~$115B fiscal 2027 AI outlook (24/7 Wall St.), a $179B backlog, Anthropic and OpenAI ramping as custom-chip customers, and bullish brokerages (Goldman Buy at $460, a $505 top-pick call, consensus target near $525).
-- **Bear:** Customer concentration remains the main worry: OpenAI's reported revenue shortfall drove an ~8% drop on Dec. 4, Kuo's unconfirmed report says Google may cut 2027 TPU 8i orders ~20%, and Tan expects Anthropic to be about half of 2027 XPU volume; Rothschild & Co Redburn (Neutral) and William Blair flag valuation, and coverage cites Anthropic loan backstops, capacity limits, lower margins from custom chips and VMware friction, with a muted ~0.4% initial after-hours reaction to the beat.
+- **Bull:** Supporters point to the fiscal Q4 beat (revenue $35.44B, AI revenue $22.3B, +245%) and a fiscal Q1 guide of ~$38.7B with $26.0B of AI sales, both above estimates, a fiscal 2027 AI revenue forecast raised to $125B from $115B (Reuters via FMT), an 11% dividend increase, a $179B backlog, Anthropic and OpenAI ramping as custom-chip customers, bullish brokerages (Goldman Buy at $460, a $505 top-pick call, consensus target near $525) and a gain on Dec. 10 even as the market slid.
+- **Bear:** Customer concentration remains the main worry: OpenAI's reported revenue shortfall drove an ~8% drop on Dec. 4, Kuo's unconfirmed report says Google may cut 2027 TPU 8i orders ~20%, and Tan expects Anthropic to be about half of 2027 XPU volume, while the Dec. 10 Nscale pause of an Anthropic-linked data center highlights customer financing risk; Rothschild & Co Redburn (Neutral) and William Blair flag valuation, and coverage cites capacity limits, lower margins from custom chips and VMware friction, with only a ~2% post-earnings gain.

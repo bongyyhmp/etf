@@ -3,8 +3,8 @@ type: stock
 ticker: MSFT
 company: Microsoft
 sector: Technology
-held_by: [XLK, VGT, VUG, QQQ, IVV, SPY, VOO, VTI]
-updated: 2026-12-09
+held_by: [VGT, XLK, VUG, QQQ, SPY, VOO, IVV, VTI]
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -19,17 +19,19 @@ Sells Windows, Office/Microsoft 365 and Azure cloud services; a major AI investo
 | ETF | Weight |
 |---|---|
 | [[VGT]] | 12.6% |
-| [[XLK]] | 11.3% |
+| [[XLK]] | 11.5% |
 | [[VUG]] | 10.7% |
 | [[QQQ]] | 6.5% |
-| [[IVV]] | 5.6% |
 | [[SPY]] | 5.9% |
 | [[VOO]] | 5.9% |
+| [[IVV]] | 5.6% |
 | [[VTI]] | 5.2% |
 
 ## Recent news
 
+- **2026-12-10** — Microsoft fell 3.56% to $441.60 (from $457.89) after trading as high as $463.36 early, leaving it about 20.5% below its Nov. 4 record close of $555.80; aktiencheck found no company news and tied the drop to a tech selloff after data-center developer Nscale halted an AI campus in West Virginia for lack of funding, plus 3.7% November inflation and expectations of more Fed hikes. The S&P 500 fell about 2.7%. ([source](https://aktiencheck.de/artikel/microsoft-aktie-dow-jones-verlierer-des-tages-schlusskurs-10-dezember-2026), [market](https://aktiencheck.de/artikel/warum-fallen-die-kurse-heute-so-stark-fuenf-gruende-dax-dow-jones-nasdaq-2026-12))
 - **2026-12-09** — Microsoft fell more than 3% in afternoon trading on Fed day, per Yahoo Finance's live coverage (no reason given), after the Fed raised rates a quarter point and signaled more hikes in 2027; the Nasdaq still ended up 0.2%. ([source](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html), [AP via Yahoo](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html))
+- **2026-12-08** — The European Commission named Microsoft Azure and Amazon Web Services the first cloud gatekeepers under the Digital Markets Act, giving both six months to comply over concerns that customers find it hard to switch providers; Microsoft said leaving out Google Cloud risks distorting competition. ([source](https://stockanalysis.com/news/eu-designates-aws-azure-cloud-gatekeepers/))
 - **2026-12-08** — Microsoft jumped 3.99% as software and cybersecurity stocks rebounded (the IGV software ETF rose 3.94%); Tigress Financial raised its target to $710 from $690, and Microsoft urged Congress to let regulators block the release of dangerous AI models and to require bank-style identity checks on buyers of frontier-scale computing power. ([source](https://swingfolio.com/daily/us/2026-12-08/afternoon), [Strategitz](https://strategitz.substack.com/p/global-markets-close-december-8-2026), [VistaP Global](https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/))
 - **2026-12-07** — Microsoft closed up 1.90% at $458.57 while the Nasdaq fell 1.5%, as investors rotated out of AI chip and hardware names (Nvidia, Micron, AMD) toward companies selling AI through software and cloud, per aktiencheck.de. ([source](https://aktiencheck.de/artikel/microsoft-aktie-nasdaq100-gewinner-am-abend-2026-12-07))
 - **2026-12-06** — After an 8.7% slide the prior week, its worst since March 2020, CEO Satya Nadella argued in a blog post that the next phase of AI competition is about usefulness and cost rather than ever-bigger models, urging companies to size AI to what each task is worth. ([source](https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm), [aktiencheck.de](https://aktiencheck.de/artikel/nasdaq-100-analyse-der-woche-kw-49-2026-fortinet-palo-alto-nvidia-microsoft-top))
@@ -39,18 +41,15 @@ Sells Windows, Office/Microsoft 365 and Azure cloud services; a major AI investo
 - **2026-12-01** — Microsoft slid a day after AWS unveiled its Quick Docs, Sheets and Slides office apps, touching about $475, its lowest since August (HuggingNews); GuruFocus had it down 1.77% at $478.60 at 10:50 a.m. ET and Parameter later showed a 2.39% ($11.64) drop, while the S&P 500 closed up 0.82% and the Nasdaq 1.31% (JBizNews). Parameter also said the European Commission is expected to designate Azure a Digital Markets Act gatekeeper before the end of December, and GuruFocus saw pricing power for Copilot seats as the bigger question than near-term revenue. A confirmed close was not found. ([source](https://www.gurufocus.com/news/9232891/microsoft-stocks-slip-177-as-amazon-takes-aim-at-office-with-ai-apps)) ([Parameter](https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/)) ([low](https://huggingnews.com/us-markets/update-microsoft-shares-plunge-to-475-lowest-level-since-august-followin-2153fa99)) ([indexes](https://jbiznews.com/nasdaq-composite-climbs-1-31-as-chip-stocks-soar-4-71-oil-jumps-4-68-dow-jones-industrial-average-up-0-22-to-50935-33/))
 - **2026-11-30** — Microsoft slipped about 0.15% to $492.13 early Monday (GuruFocus, 9:52 a.m. ET; close not found) after Amazon Web Services unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native workplace apps that open Word, Excel and PowerPoint files and let staff and AI agents edit the same file, bundled into existing Quick plans at $20 or $40 per user a month (Docs preview in December, Sheets and Slides in January 2027); GuruFocus sees the main threat as price pressure at Office renewals rather than lost customers, and Gartner cautioned that large firms rarely leave entrenched suites quickly. ([source](https://www.tradingview.com/news/gurufocus:fe83c50e7094b:0-microsoft-stocks-edge-lower-as-amazon-takes-aim-at-office/)) ([Gartner](https://www.tradingview.com/news/gurufocus:a303e18ab094b:0-amazon-stocks-rise-1-31-as-aws-launches-ai-docs-sheets-and-slides/))
 - **2026-11-27** — Microsoft gained about 1.9% in Friday's shortened session per Anadolu Agency, part of a broad AI and tech rebound after Thanksgiving (the AP put the gain at 0.6% and JournalArta showed $492.85, +0.6%, at 3:26 p.m. ET; final close not found); a Motley Fool article noted Pershing Square's Q3 13F showed it sold about 2M Microsoft shares, but Bill Ackman said on X the fund bought long-dated calls on roughly 2M shares (not required in a 13F) and still views the stock as undervalued. ([source](https://www.aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642)) ([AP](https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/)) ([JournalArta](https://journalarta.com/en/2026/11/28/microsoft-stock-edges-up-as-reliability-push-follows-outage/)) ([Fool](https://www.fool.com/investing/2026/11/27/did-billionaire-bill-ackman-lose-confidence-in-microsoft-the-answer-might-surprise-you/))
-- **2026-11-26** — A Seeking Alpha contributor (Elina Selianska, an independent analyst, not a brokerage) cut Microsoft from Hold to Sell, citing free cash flow of about $18.6B, cash capex doubling to $39.4B, quarterly capex heading above $50B and a roughly 1.6% FCF yield, arguing depreciation could outweigh 48% Azure growth (ad-hoc-news). ([source](https://www.ad-hoc-news.de/boerse/news/corporate-news/microsoft-stock-downgraded-to-sell-as-ai-infrastructure-costs-rise/70562222))
-- **2026-11-25** — Tradingpedia's roundup listed fresh Buy reiterations from Goldman Sachs ($700 target, Nov 23), Bernstein ($722, Nov 23) and Citi ($680, Nov 24), following Morgan Stanley ($650, Nov 20), with 58 covering analysts averaging a $637.36 target; it said bullish targets hinge on Copilot and Agent 365 being embedded in enterprise workflows, and noted shares sit below their 7-, 20- and 50-day averages but above the 200-day. ([source](https://www.tradingpedia.com/2026/11/25/microsoft-pauses-as-momentum-cools-despite-ai-strength/))
 
 ## Coming up
 
-- **2026-12-10** — Quarterly dividend of $0.98 a share paid (up from $0.91; ex-dividend date was Nov 19, per Finbold)
-- **By late December 2026** — Expected European Commission designation of Azure as a Digital Markets Act gatekeeper (per Parameter; not yet announced)
 - **December 2026 / January 2027** — Previews of AWS's rival Quick Docs (December) and Quick Sheets and Slides (January)
 - **Coming weeks** — General availability of Copilot's Code feature (per Microsoft at Ignite, which ran Nov 17-20)
 - **2027-01-27** — Fiscal Q2 earnings (projected by TheStreet, not confirmed by Microsoft; fiscal Q1 was reported Oct 28)
+- **June 2027** — Deadline to comply with Digital Markets Act gatekeeper rules for Azure (six months after the Dec. 8 designation)
 
 ## Bull case / bear case
 
 - **Bull:** Analysts cite 48% Azure growth with demand above supply, $677B of commercial RPO (+73%), Anthropic's spending commitment and clearer AI pricing from Ignite. Targets include Bernstein $722, Tigress $710 (raised Dec. 8), UBS and Goldman $700, Citi $680, Piper Sandler and Morgan Stanley $650 and JPMorgan $625; GuruFocus sees shares about 25% below fair value and argues a broad Azure customer base cushions OpenAI risk, and the stock rebounded about 6% over Dec. 7-8 as investors rotated from AI chipmakers into software and cloud.
-- **Bear:** Skeptics cite a 12% drop in commercial bookings, quarterly capex more than doubling to $39.4B and falling free cash flow; Aseity Research rates it Sell, projecting ~$184B of fiscal 2027 capex. The WSJ report of stalled OpenAI revenue drove an 8.7% weekly drop (worst since March 2020) and questions about its ~27% OpenAI stake and $250B Azure commitment, and shares fell again on Fed day (Dec. 9). Other worries: the Outlook outage's cost, AWS's rival office apps, an expected EU DMA gatekeeper designation, a UK CMA review and shares below the 200-day average.
+- **Bear:** Skeptics cite a 12% drop in commercial bookings, quarterly capex more than doubling to $39.4B and falling free cash flow; Aseity Research rates it Sell, projecting ~$184B of fiscal 2027 capex. The WSJ report of stalled OpenAI revenue drove an 8.7% weekly drop (worst since March 2020) and questions about its ~27% OpenAI stake and $250B Azure commitment, and shares fell again on Fed day (Dec. 9) and by 3.6% to $441.60 on Dec. 10 (about 20% below the November record) as an AI data-center funding halt and rate-hike fears hit tech. Other worries: the Outlook outage's cost, AWS's rival office apps, Azure's Dec. 8 designation as an EU DMA gatekeeper, a UK CMA review and shares below the 200-day average.

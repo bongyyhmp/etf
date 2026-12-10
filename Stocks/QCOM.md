@@ -4,7 +4,7 @@ ticker: QCOM
 company: Qualcomm
 sector: Technology
 held_by: [SMH, SCHD]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,8 +18,8 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 
 | ETF | Weight |
 |---|---|
-| [[SMH]] | 4.4% |
-| [[SCHD]] | 3.9% |
+| [[SMH]] | 4.6% |
+| [[SCHD]] | below top 10 (dropped out in Schwab's Dec 9 holdings; was 3.9%) |
 
 ## Recent news
 

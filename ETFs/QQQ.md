@@ -4,18 +4,18 @@ ticker: QQQ
 issuer: Invesco
 aum: $490B
 expense_ratio: 0.18%
-return_ytd: 9.8
-return_1y: 8.3
-data_as_of: 2026-12-03
+return_ytd: 6.8
+return_1y: 5.1
+data_as_of: 2026-12-09
 tags: [etf]
 ---
 
 # QQQ — Invesco QQQ Trust
 
-> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (returns as of Dec 9, 2026; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** Nasdaq-100 (100 largest non-financial Nasdaq companies)  
 > **Issuer:** Invesco · **Assets:** $490B · **Expense ratio:** 0.18%  
-> **Return:** +9.8% this year · +8.3% over 1 year (dividends reinvested)  
+> **Return:** +6.8% this year · +5.1% over 1 year (dividends reinvested)  
 > **Holdings:** 101 stocks · top 10 ≈ 50% of the fund
 
 ## Top 10 holdings
@@ -59,3 +59,4 @@ tags: [etf]
 - [Fund quote: price, assets and returns](https://chartrow.com/quote/qqq)
 - [Fund holdings](https://chartrow.com/quote/qqq/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
+- [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)

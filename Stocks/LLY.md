@@ -4,7 +4,7 @@ ticker: LLY
 company: Eli Lilly
 sector: Healthcare
 held_by: [VUG, IVV, SPY, VOO, VTI]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -44,7 +44,6 @@ Drugmaker best known for diabetes and obesity drugs (Mounjaro, Zepbound) plus Al
 - **Q4 2026** — Merida Biosciences acquisition (up to about $2.9B) expected to close
 - **By end of 2026** — planned FDA submission of Foundayo for obstructive sleep apnea
 - **2026-12-08 to 2026-12-11** — San Antonio Breast Cancer Symposium; EMBER-3 final overall survival (Inluriyo) and monarchE biomarker (Verzenio) oral presentations on Dec 11
-- **2026-12-10** — dividend payable
 - **2026-12-12 to 2026-12-15** — ASH Annual Meeting; LY5830966 (JAK2) oral on Dec 12, BRUIN CLL-322 (Jaypirca) posters on Dec 13 and 14
 - **January or February 2027** — Q4 2026 earnings and first 2027 revenue guidance (date not yet announced)
 - **2027-02-12** — Record date for the first raised $1.99 quarterly dividend

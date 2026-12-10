@@ -3,8 +3,8 @@ type: stock
 ticker: MU
 company: Micron Technology
 sector: Technology
-held_by: [SOXX, SMH, QQQ, XLK, VGT, VTV]
-updated: 2026-12-09
+held_by: [SOXX, SMH, XLK, QQQ, VGT, VTV]
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -19,14 +19,15 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 | ETF | Weight |
 |---|---|
 | [[SOXX]] | 8.1% |
-| [[SMH]] | 4.6% |
+| [[SMH]] | 4.8% |
+| [[XLK]] | 3.8% |
 | [[QQQ]] | 3.6% |
-| [[XLK]] | 3.7% |
 | [[VGT]] | 3.2% |
 | [[VTV]] | 2.5% |
 
 ## Recent news
 
+- **2026-12-10** — Micron held up better than most chip stocks in a broad selloff: after slipping about 1.7% premarket as the Fed's hike and Nvidia's warning on partner financing weighed (Reuters via FMT), it was edging higher by late morning, extending Wednesday's rally (Yahoo Finance); Seoul Economic Daily confirmed Wednesday's close as +11.11%, tied to the end of its CHIPS Act buyback restriction. A Dec. 10 close was not found. ([source](https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html), [Free Malaysia Today/Reuters](https://www.freemalaysiatoday.com/category/business/2026/12/10/wall-street-futures-fall-as-nvidia-warning-hawkish-fed-weigh-on-sentiment), [Seoul Economic Daily](https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent))
 - **2026-12-09** — Micron was listed among the day's biggest gainers, with a 24/7 Wall St. quote showing $739.08 (+11.1%), on the first day its CHIPS Act limits on share repurchases lapsed under a $35.16B authorization (Mitrade); no source found tied the move to a specific announcement. ([source](https://247wallst.com/investing/2026/12/09/live-forget-beating-estimates-will-broadcoms-q4-earnings-tonight-show-it-can-overcome-ais-headwinds/), [Mitrade](https://www.mitrade.com/insights/news/live-news/article-8-2299916-20261207))
 - **2026-12-08** — Micron slipped more than 1% after Monday's slide; Stifel lowered its target to $1,000 from $1,500 but kept a Buy rating. ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html))
 - **2026-12-07** — Bernstein's Mark Li downgraded Micron to Market Perform from Outperform and cut his target to $760 from $1,300, expecting NAND prices to peak in about six months and DRAM in about 12, citing softer spot prices and Chinese cloud demand cuts, and arguing Micron's larger conventional-DRAM exposure and cash-return plans are already priced in (he kept Samsung and SK hynix at Outperform). The stock closed down 6.8% at $677.49 (it was down as much as about 10% per TikR) and Sandisk also fell sharply. ([source](https://www.tikr.com/blog/micron-sinks-10-as-bernstein-downgrades-it-saying-its-edge-has-been-priced-in), [close](https://fourweekmba.com/ai-stocks-at-the-close-monday-7-dec-median-fall/), [Motley Fool](https://fool.com/investing/2026/12/07/why-micron-stock-just-dropped))
@@ -38,7 +39,6 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 - **2026-11-30** — Micron closed up 6.7% at $690.46 (it was up about 8.3% near $701 in the early afternoon), among the day's strongest chip gainers as the SOX rose 2.74%; it still ended November down 22.0%. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [Motley Fool](https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/))
 - **2026-11-30** — The Motley Fool tied the gain to a 6.2% jump in South Korea's KOSPI after regulators and financial firms agreed to fund a ~10.76T won (about $8.1B) market-stabilization fund, and to SK hynix saying it will double its daily share buyback; it noted Micron expects demand to exceed supply in 2027 and 2028. ([source](https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/))
 - **2026-11-27** — Micron closed up 7.60% (about $647) as memory names led the chip rebound and the Philadelphia chip index rose 4.69%; the Motley Fool called it an oversold bounce and noted the stock is still roughly 45% below its June peak. ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey)) ([source](https://www.fool.com/investing/2026/11/27/why-micron-investors-are-giving-thanks-after-thanksgiving/))
-- **2026-11-27** — TrendForce said contract-price increases for conventional DRAM could shrink through 2027, with a base case of prices flattening in the second half of 2027 and falling in 2028 (declines from Q4 2027 in a downside case), citing softer server demand from Chinese cloud firms, possible data-center limits and added capacity. ([source](https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/))
 
 ## Coming up
 

@@ -4,7 +4,7 @@ ticker: ABT
 company: Abbott Laboratories
 sector: Healthcare
 held_by: [SCHD]
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [stock]
 ---
 
@@ -18,7 +18,7 @@ Makes medical devices (heart rhythm, structural heart and glucose monitors), lab
 
 | ETF | Weight |
 |---|---|
-| [[SCHD]] | below top 10 (dropped out in Schwab's Dec 3 holdings; was 3.8%) |
+| [[SCHD]] | 3.8% |
 
 ## Recent news
 
