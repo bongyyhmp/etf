@@ -6,20 +6,20 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 
 | ETF | What it holds | Assets | Fee | This year | 1 year |
 |---|---|---|---|---|---|
-| [[SOXX]] | NYSE Semiconductor Index | $38B | 0.33% | +35.5% | +43.3% |
-| [[SCHD]] | Dow Jones U.S. Dividend 100 | $124B | 0.06% | +32.5% | +33.7% |
-| [[SMH]] | MVIS US Listed Semiconductor 25 | $55B | 0.35% | +21.1% | +29.2% |
-| [[VTV]] | CRSP US Large Cap Value | $192B | 0.03% | +19.8% | +20.7% |
-| [[XLK]] | Technology Select Sector Index | $111B | 0.08% | +16.5% | +15.8% |
-| [[VGT]] | MSCI US IMI Information Technology 25/50 | $171B | 0.09% | +11.9% | +8.8% |
-| [[VTI]] | CRSP US Total Market | $654B | 0.03% | +7.7% | +7.7% |
-| [[IVV]] | S&P 500 | $831B | 0.03% | +7.1% | +7.3% |
-| [[VOO]] | S&P 500 | $969B | 0.03% | +7.1% | +7.3% |
-| [[SPY]] | S&P 500 | $791B | 0.0945% | +7.1% | +7.3% |
-| [[QQQ]] | Nasdaq-100 | $490B | 0.18% | +6.8% | +5.1% |
-| [[VUG]] | CRSP US Large Cap Growth | $207B | 0.03% | +2.0% | +1.2% |
+| [[SCHD]] | Dow Jones U.S. Dividend 100 | $121B | 0.06% | +29.3% | +28.7% |
+| [[SOXX]] | NYSE Semiconductor Index | $36B | 0.33% | +28.5% | +22.5% |
+| [[VTV]] | CRSP US Large Cap Value | $192B | 0.03% | +16.2% | +16.4% |
+| [[SMH]] | MVIS US Listed Semiconductor 25 | $53B | 0.35% | +14.8% | +10.9% |
+| [[XLK]] | Technology Select Sector Index | $106B | 0.08% | +7.5% | +4.2% |
+| [[VGT]] | MSCI US IMI Information Technology 25/50 | $171B | 0.09% | +7.4% | +4.0% |
+| [[VTI]] | CRSP US Total Market | $654B | 0.03% | +4.5% | +3.8% |
+| [[IVV]] | S&P 500 | $803B | 0.03% | +4.0% | +3.5% |
+| [[VOO]] | S&P 500 | $969B | 0.03% | +4.0% | +3.5% |
+| [[SPY]] | S&P 500 | $742B | 0.0945% | +4.0% | +3.4% |
+| [[QQQ]] | Nasdaq-100 | $490B | 0.18% | +3.3% | +1.3% |
+| [[VUG]] | CRSP US Large Cap Growth | $207B | 0.03% | -4.4% | -5.3% |
 
-*ChartRow was unreachable again for this update, so returns come from other sources and are not all from the same day. As of the Dec 9, 2026 close: IVV, VOO, SPY, VTI, QQQ, VGT and SCHD from TotalRealReturns (both columns); SOXX and SMH this-year returns from iShares and VanEck (their 1-year figures are still ChartRow's Dec 3 numbers). VTV, VUG and XLK returns are still ChartRow's Dec 3 figures, so they don't yet reflect the Dec 4 and Dec 7 selloffs. Assets for SOXX, SCHD, XLK, SMH and IVV are issuer figures as of Dec 9; SPY is the issuer's Dec 3 figure; the rest come from fund filings that can lag by months. Returns include reinvested dividends. Past returns don't predict future ones.*
+*ChartRow was unreachable again, so all returns now come from one source and one day: TotalRealReturns at the Dec 10, 2026 close (both columns). Issuer year-to-date figures for SOXX (iShares), SMH (VanEck) and IVV (iShares) agree within a few hundredths of a point. Friday's Dec 11 session isn't included yet (the Nasdaq rose 1.1% and chip stocks about 4% that day). Assets for SOXX, IVV, SMH, SCHD, XLK and SPY are issuer figures as of Dec 10; VOO, VTI, QQQ, VGT, VTV and VUG assets come from fund filings that can lag by months. Vanguard has renamed its former CRSP-index funds after Morningstar bought CRSP (VUG now tracks the Morningstar US Large Cap Growth Index); the objectives are unchanged. Returns include reinvested dividends. Past returns don't predict future ones.*
 
 ## Stocks held by the most of your ETFs
 
@@ -36,6 +36,7 @@ Your ETF and stock research vault. Open **Graph view** (left sidebar, or Ctrl/Cm
 
 ## Market scans
 
+- [[2026-12-11 Market Scan]]
 - [[2026-12-10 Market Scan]]
 - [[2026-12-09 Market Scan]]
 - [[2026-12-04 Market Scan]]

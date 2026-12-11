@@ -3,8 +3,8 @@ type: stock
 ticker: KLAC
 company: KLA
 sector: Technology
-held_by: [SMH, SOXX]
-updated: 2026-12-10
+held_by: [SMH]
+updated: 2026-12-11
 tags: [stock]
 ---
 
@@ -19,10 +19,10 @@ Sells inspection and measurement equipment that chipmakers use to find defects a
 | ETF | Weight |
 |---|---|
 | [[SMH]] | 4.7% |
-| [[SOXX]] | 4.1% |
 
 ## Recent news
 
+- **2026-12-11** — KLA rose 3.29% (TradingKey) as chip-equipment stocks rebounded; 24/7 Wall St. had it at $142.23 in the afternoon, down about 7% over a month. Defense World reported Needham trimmed its target to $190 from $200 in a midweek note while keeping Buy, and put the consensus at Moderate Buy with a $212.25 average target. China tool curbs in the defense bill stalled after the House rejected its procedural rule on Dec. 10. ([source](https://www.tradingkey.com/news/market-movers/262346091-market-movers-klac-20261211), [24/7 Wall St.](https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/), [Defense World](https://www.defenseworld.net/2026/12/11/needham-company-llc-issues-pessimistic-forecast-for-kla-nasdaqklac-stock-price.html), [Chip Dispatch](https://chipdispatch.com/articles/house-vote-197-224-leaves-china-chip-curbs-stranded-in-ndaa))
 - **2026-12-10** — Citi's Atif Malik cut his KLA price target to $210 from $275 while keeping a Buy rating, the largest in a string of recent target trims, per GuruFocus, which put the shares at $136.62; chip stocks fell broadly after the Fed's Dec. 9 rate hike and the Philadelphia Semiconductor Index closed down 4.69% at 8,794.95. ([source](https://www.gurufocus.com/news/9251000/klac-price-target-lowered-to-210-by-citigroup), [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey))
 - **2026-12-08** — KLA was up about 2% at $143.15 in early trading per 24/7 Wall St., as New Street Research's Pierre Ferragu, who sees memory and logic wafer-fab equipment spending more than doubling to $349B by 2029, trimmed his KLA target to $171 from $175 (JKN also reported the cut). ([source](https://247wallst.com/investing/2026/12/08/new-streets-pierre-ferragu-upgraded-applied-materials-seeing-chip-equipment-spending-more-than-double-by-2029-can-the-stock-hit-td-cowens-500-target-by-then/), [JKN](https://news.jkn.co.kr/editions/english/post/1150191))
 - **2026-12-07** — KLA closed down 5.18% ($7.55) at $138.11 per JKN (GuruFocus had $140.18, -3.8%), with no company news, as chip stocks slid on Nvidia's delayed quarterly filing and lingering AI-spending doubts; GuruFocus also reported China hawks pushing chip-tool export-control bills into the fiscal 2027 defense bill, a risk for equipment makers. ([source](https://news.jkn.co.kr/editions/english/post/1150191), [GuruFocus](https://www.gurufocus.com/news/9243103/kla-corp-klac-shares-fall-38-gf-value-says-still-overvalued), [export bills](https://www.gurufocus.com/news/9245201/applied-materials-stocks-fall-297-as-export-bills-target-china-equipment-sales))
@@ -34,7 +34,6 @@ Sells inspection and measurement equipment that chipmakers use to find defects a
 - **2026-11-25** — KLA held up better than other equipment names in the afternoon, down about 0.6% at $132.88 per 24/7 Wall St. (versus Applied -6% and Lam -7%), after a steeper early drop (a GuruFocus headline cited -6.72%); a confirmed close was not found, and 24/7 Wall St. tied the group's weakness to the proposed MATCH Act's China tool curbs, noting KLA had said its China revenue would come down in Q4. ([source](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/)) ([source](https://www.gurufocus.com/news/9220419/kla-stocks-fall-672-as-equipment-selloff-spreads-to-process-control))
 - **2026-11-24** — KLA closed down 6.83% at $135.89 per JKN (StockStory put the drop at 8.3%), as chip-equipment stocks gave back Monday's gains without a company-specific negative disclosure. ([source](https://news.jkn.co.kr/editions/english/post/1120091)) ([source](https://stockstory.org/us/stocks/nasdaq/amat/news/why-up-down/applied-materials-amd-intel-kla-corporation-and-lam-research-shares-plummet-what-you-need-to-know))
 - **2026-11-23** — KLA was up just over 14% at about $144.19 in the afternoon per Seeking Alpha (a confirmed close was not found), with peers Applied Materials, Lam Research, TSMC and Micron also surging as chip stocks rebounded after Nvidia reinstated Jensen Huang. ([source](https://seekingalpha.com/news/4675767-kla-corporation-soars-14-as-chip-shares-advance?feed_item_type=news))
-- **2026-11-20** — Shares fell about 8.8% per StockStory (Seeking Alpha said KLA dropped more than 10%; a confirmed close was not found) as the Philadelphia Semiconductor Index plunged 10.73% with all 30 members lower; StockStory cited Anthropic's continued post-IPO slide, Fed Governor Cook's rate-hike warning, Trump's threatened penalties on overseas U.S. data-center builds and new Commerce export-licensing rules, while Nvidia sank about 13%-14% on a Reuters report of an SEC accounting review. ([source](https://stockstory.org/us/stocks/nasdaq/alab/news/why-up-down/astera-labs-aehr-test-systems-kla-corporation-lam-research-and-monolithic-power-systems-shares-plummet-what-you-need-to-know), [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey))
 
 ## Coming up
 
@@ -42,5 +41,5 @@ Sells inspection and measurement equipment that chipmakers use to find defects a
 
 ## Bull case / bear case
 
-- **Bull:** Trefis cites sales accelerating on leading-edge AI chips and advanced packaging (September-quarter revenue +29% to $4.14B, December quarter guided near $4.7B) and a 45% operating margin; management sees 2027 WFE above $200B with backlog into 2028, New Street projects WFE more than doubling to $349B by 2029, and Evercore ISI (Outperform), Morgan Stanley (Overweight, $190) and New Street ($171) keep targets above the price.
-- **Bear:** The stock swings with AI-spending sentiment (-5.75% Dec 4, about -5% Dec 7) and has slid about a quarter over three months; Trefis flags memory costs and ~38x trailing earnings, GuruFocus puts the price about 10% above its fair-value estimate, management flagged fab-timing risk and gross margin capped near 62.5%-63% through 2027, targets are being trimmed (Citi to $210 on Dec 10, Morgan Stanley, New Street), and proposed export curbs (MATCH Act, defense-bill provisions) threaten China sales (~36% of revenue, per Finexus).
+- **Bull:** Trefis cites sales accelerating on leading-edge AI chips and advanced packaging (September-quarter revenue +29% to $4.14B, December quarter guided near $4.7B) and a 45% operating margin; management sees 2027 WFE above $200B with backlog into 2028, New Street projects WFE reaching $349B by 2029, buy-side ratings dominate (Moderate Buy, ~$212 average target per Defense World) and Citi ($210), Needham ($190) and Morgan Stanley ($190) keep targets well above the price.
+- **Bear:** The stock swings with AI-spending sentiment and has slid sharply over three months; Trefis flags memory costs and ~38x trailing earnings, GuruFocus puts the price above its fair-value estimate, management flagged fab-timing risk and gross margin capped near 62.5%-63% through 2027, targets keep being trimmed (Citi, Needham, Morgan Stanley, New Street), and export curbs still pending in the defense bill threaten China sales (~36% of revenue, per Finexus).

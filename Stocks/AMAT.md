@@ -3,8 +3,8 @@ type: stock
 ticker: AMAT
 company: Applied Materials
 sector: Technology
-held_by: [SMH]
-updated: 2026-12-10
+held_by: []
+updated: 2026-12-11
 tags: [stock]
 ---
 
@@ -16,12 +16,11 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 
 ## Held by your ETFs
 
-| ETF | Weight |
-|---|---|
-| [[SMH]] | 4.05% (#11, just outside the top 10 as of Nov 27) |
+*Not currently in the top 10 of any of your ETFs.*
 
 ## Recent news
 
+- **2026-12-11** — Applied Materials rose about 4% to $309.79 in afternoon trading after being the worst large-cap decliner in Thursday's selloff, leaving it down 17% over a month, per 24/7 Wall St., which cited memory-price weakness (TrendForce sees NAND contract prices falling from Q1 2027) and China exposure (28% of Q4 revenue) as lingering issues. The China tool curbs in the defense bill stalled after the House rejected the bill's procedural rule 197-224 on Dec. 10, though lawmakers plan another try before the recess. ([source](https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/), [Chip Dispatch](https://chipdispatch.com/articles/house-vote-197-224-leaves-china-chip-curbs-stranded-in-ndaa))
 - **2026-12-10** — Applied Materials slid about 8% to roughly $300.62 in afternoon trading, leaving it down about 19% over a month, per 24/7 Wall St., which tied the drop to a broad tech selloff after the Fed's unanimous Dec. 9 rate hike, the November CPI report, tighter AI-project financing (Nscale reportedly paused a data center) and Applied's recent export-control costs, including a $253M BIS settlement; the Philadelphia Semiconductor Index closed down 4.69% at 8,794.95. ([source](https://247wallst.com/investing/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month/), [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey))
 - **2026-12-08** — New Street Research's Pierre Ferragu upgraded Applied to Buy from Neutral and raised his target to $463 from $425, forecasting memory and logic wafer-fab equipment spending to more than double to $349B by 2029; TD Cowen kept Buy and $500 and named it a top idea for 2027, calling the compressed multiple an opportunity. Shares were up about 2% at $317.94 early (24/7 Wall St.). ([source](https://247wallst.com/investing/2026/12/08/new-streets-pierre-ferragu-upgraded-applied-materials-seeing-chip-equipment-spending-more-than-double-by-2029-can-the-stock-hit-td-cowens-500-target-by-then/))
 - **2026-12-07** — Applied Materials fell with chip-equipment stocks: GuruFocus put the close at $312.06 (-2.97% from $321.60, range $304.03-$314.86) while JKN reported $305.92 (-4.88%); GuruFocus pointed to China hawks pushing several chip export-control bills covering tool categories Applied sells into the must-pass fiscal 2027 defense bill. ([source](https://www.gurufocus.com/news/9245201/applied-materials-stocks-fall-297-as-export-bills-target-china-equipment-sales), [JKN](https://news.jkn.co.kr/editions/english/post/1150196))
@@ -33,7 +32,6 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 - **2026-11-27** — Shares were up about 5.4% before the open at roughly $328 (Finexus, which put Wednesday's close at $311.18), and SquawkNews later logged a 5.6% gain, as chip stocks led a holiday-shortened rally; Finexus pointed to Senate bill S.5809 from Sens. Cornyn and Kelly, which would extend the CHIPS Act's 25%-35% investment tax credit for chipmaking equipment by five years to 2031 (it now lapses for projects not started by end-2026). Peer Lam Research ended up 4.17% (TradingKey); an AMAT close was not found. ([source](https://api.finexus.net/api/news/earnings/129959/html)) ([source](https://squawknews.com/news/988784-arm-micron-and-applied-materials-shares-rise)) ([source](https://www.tradingkey.com/news/market-movers/262325732-market-movers-lrcx-20261127))
 - **2026-11-25** — Applied Materials closed down 4.4% at $309.49, among the day's weaker chip names as equipment stocks took the heaviest hits (Lam Research -6.5%). ([source](https://247wallst.com/cards/an-18-point-spread-separated-joby-s-11-6-close-from-lam-res-amat-session-movers-01m8a8t78m1e3vfcn0zvdttdbd))
 - **2026-11-25** — UBS's Timothy Arcuri kept a Buy rating but cut his target to $575 from $640; 24/7 Wall St. tied the equipment selloff to worries over the proposed MATCH Act, which could further restrict tool sales to China (28% of Applied's revenue in the first nine months of fiscal 2026), though the bill's path in Congress is unresolved. ([source](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/))
-- **2026-11-24** — Applied Materials closed down 5.32% at $328.41 per JKN (StockStory put the drop at 6.4%), giving back part of Monday's 13% gain as chip-equipment stocks cooled; JKN found no company-specific catalyst. ([source](https://news.jkn.co.kr/editions/english/post/1120099)) ([source](https://stockstory.org/us/stocks/nasdaq/amat/news/why-up-down/applied-materials-amd-intel-kla-corporation-and-lam-research-shares-plummet-what-you-need-to-know))
 
 ## Coming up
 
@@ -41,5 +39,5 @@ Builds the machines chipmakers use to deposit, etch, inspect and measure the lay
 
 ## Bull case / bear case
 
-- **Bull:** Fiscal Q4 beat ($10.41B revenue, $4.16 EPS), a fiscal Q1 guide ($11.10B, $4.35) above consensus, record fiscal 2026 revenue of $34.45B and management's call for 2027 wafer-fab equipment spending to grow more than 30% anchor the case; New Street upgraded it to Buy ($463) on Dec. 8 seeing WFE at $349B by 2029, TD Cowen ($500) named it a 2027 top idea, and Bernstein's top-pick call, UBS's Buy ($575), ~$2B quarterly buybacks and a proposed CHIPS tax-credit extension add support.
-- **Bear:** The stock swings with AI-spending sentiment (about -6% Dec. 4, -3% to -5% Dec. 7 and about -8% intraday Dec. 10 after the Fed's rate hike) and sits well below its October high; more than 10 firms cut targets after earnings, including Morgan Stanley to $375 (Equal-Weight), Summit Insights downgraded to Hold on clean-room limits, export-control bills being pushed into the defense bill and the MATCH Act threaten China tool sales (roughly a quarter or more of revenue), supply constraints capped the guide, and GuruFocus rates it modestly above fair value.
+- **Bull:** Fiscal Q4 beat ($10.41B revenue, $4.16 EPS), a fiscal Q1 guide ($11.10B, $4.35) above consensus, record fiscal 2026 revenue of $34.45B and management's call for 2027 wafer-fab equipment spending to grow more than 30% anchor the case; New Street upgraded it to Buy ($463) seeing WFE at $349B by 2029, TD Cowen ($500) named it a 2027 top idea, UBS has a Buy ($575), buybacks run about $2B a quarter, and the China tool curbs stalled with the defense bill on Dec. 10.
+- **Bear:** The stock swings with AI-spending and rate sentiment (it led the Dec. 10 selloff and is down ~17% in a month despite a 4% bounce on Dec. 11); more than 10 firms cut targets after earnings, including Morgan Stanley to $375 (Equal-Weight), Summit Insights downgraded to Hold, TrendForce sees NAND prices falling from early 2027, and the MATCH Act and other export curbs still in the defense bill threaten China sales (28% of Q4 revenue).

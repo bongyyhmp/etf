@@ -4,7 +4,7 @@ ticker: MU
 company: Micron Technology
 sector: Technology
 held_by: [SOXX, SMH, XLK, QQQ, VGT, VTV]
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [stock]
 ---
 
@@ -18,7 +18,7 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 
 | ETF | Weight |
 |---|---|
-| [[SOXX]] | 8.1% |
+| [[SOXX]] | 7.8% |
 | [[SMH]] | 4.8% |
 | [[XLK]] | 3.8% |
 | [[QQQ]] | 3.6% |
@@ -27,6 +27,7 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 
 ## Recent news
 
+- **2026-12-11** — Micron closed up 6.62% at $756.75 ([Chip Dispatch](https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss)) after saying it is the first memory maker to ship qualified automotive-grade LPDDR6 samples (about 80% more bandwidth than LPDDR5X, built on its 1-gamma node, aimed at driver-assistance and robotaxi systems), per Invezz. Invezz also reported Citi cut its target to $1,000 from $1,300 on Dec. 10 (Buy kept; it expects an in-line report with steady-to-higher DRAM contract prices), while Deutsche Bank kept Buy but cut its 2027-28 EPS estimates, modeling a 15% drop in non-HBM DRAM prices in 2028. Benzinga put consensus for the Dec. 17 report at $38.27 EPS on ~$61.81B revenue. ([source](https://invezz.com/news/2026/12/11/why-is-micron-stock-rallying-on-friday/), [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64037162/micron-earnings-preview-street-expects-61-8-billion-revenue-up-355))
 - **2026-12-10** — Micron held up better than most chip stocks in a broad selloff: after slipping about 1.7% premarket as the Fed's hike and Nvidia's warning on partner financing weighed (Reuters via FMT), it was edging higher by late morning, extending Wednesday's rally (Yahoo Finance); Seoul Economic Daily confirmed Wednesday's close as +11.11%, tied to the end of its CHIPS Act buyback restriction. A Dec. 10 close was not found. ([source](https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html), [Free Malaysia Today/Reuters](https://www.freemalaysiatoday.com/category/business/2026/12/10/wall-street-futures-fall-as-nvidia-warning-hawkish-fed-weigh-on-sentiment), [Seoul Economic Daily](https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent))
 - **2026-12-09** — Micron was listed among the day's biggest gainers, with a 24/7 Wall St. quote showing $739.08 (+11.1%), on the first day its CHIPS Act limits on share repurchases lapsed under a $35.16B authorization (Mitrade); no source found tied the move to a specific announcement. ([source](https://247wallst.com/investing/2026/12/09/live-forget-beating-estimates-will-broadcoms-q4-earnings-tonight-show-it-can-overcome-ais-headwinds/), [Mitrade](https://www.mitrade.com/insights/news/live-news/article-8-2299916-20261207))
 - **2026-12-08** — Micron slipped more than 1% after Monday's slide; Stifel lowered its target to $1,000 from $1,500 but kept a Buy rating. ([source](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html))
@@ -38,13 +39,12 @@ Makes memory chips (DRAM, NAND), including high-bandwidth memory used in AI serv
 - **2026-12-01** — WSTS's autumn forecast raised its 2026 global chip-market estimate to about $1.80T (+126.6%), with memory up 344.8% to about $1.02T, the first year above $1T, and projected 2027 sales of about $2.60T, including roughly $1.53T of memory. ([source](https://www.vlsi.kr/en/wsts-autumn-2026-forecast-flash-en/))
 - **2026-11-30** — Micron closed up 6.7% at $690.46 (it was up about 8.3% near $701 in the early afternoon), among the day's strongest chip gainers as the SOX rose 2.74%; it still ended November down 22.0%. ([source](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), [Motley Fool](https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/))
 - **2026-11-30** — The Motley Fool tied the gain to a 6.2% jump in South Korea's KOSPI after regulators and financial firms agreed to fund a ~10.76T won (about $8.1B) market-stabilization fund, and to SK hynix saying it will double its daily share buyback; it noted Micron expects demand to exceed supply in 2027 and 2028. ([source](https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/))
-- **2026-11-27** — Micron closed up 7.60% (about $647) as memory names led the chip rebound and the Philadelphia chip index rose 4.69%; the Motley Fool called it an oversold bounce and noted the stock is still roughly 45% below its June peak. ([source](https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey)) ([source](https://www.fool.com/investing/2026/11/27/why-micron-investors-are-giving-thanks-after-thanksgiving/))
 
 ## Coming up
 
-- **2026-12-17** — fiscal Q1 2027 earnings (date announced by Micron on Nov 19, per Pluang and FinanceFeeds and confirmed by TECHi and the Motley Fool; company guided revenue of about $61.5B and adjusted EPS of about $38.15)
+- **2026-12-17** — fiscal Q1 2027 earnings after the close (call 2:30 p.m. MT); company guided revenue of about $61.5B (±$1.5B) and adjusted EPS of about $38.15, with consensus near $61.81B and $38.27 (Benzinga)
 
 ## Bull case / bear case
 
-- **Bull:** Analysts (RBC Buy at $1,500, KeyBanc Overweight at $1,750, Stifel Buy at $1,000 after a Dec. 8 cut, UBS Buy at $1,100, and Goldman Sachs, which upgraded to Buy at $1,100 on Dec. 3) cite AI memory demand, FQ1 guidance of ~$61.5B revenue with ~86% gross margin, ~75% of 2027 output committed and $32B of take-or-pay deals; CEO Sanjay Mehrotra expects supply to be even tighter in 2027-28, buybacks under a $35.16B authorization could begin Dec. 9, and the Motley Fool notes a single-digit P/E.
-- **Bear:** Bernstein downgraded to Market Perform ($760) on Dec. 7, expecting NAND and DRAM prices to peak within a year, and Goldman, despite upgrading, cut its target on new capacity around 2028; BNP Paribas (Neutral, $775) warns hyperscaler orders may exceed needs, TrendForce sees DRAM prices falling in 2028, and Stifel trimmed its target. Coverage also cites sensitivity to AI-spending doubts (OpenAI report on Dec. 4), peak-cycle margins, a DRAM price-fixing suit and a price far below the June high.
+- **Bull:** Analysts (RBC Buy at $1,500, KeyBanc Overweight at $1,750, Citi and Stifel Buy at $1,000 after recent cuts, UBS Buy and a top pick, Goldman Buy at $1,100, Deutsche Bank Buy) cite AI memory demand, FQ1 guidance of ~$61.5B revenue with ~86% gross margin, ~75% of 2027 output committed, $32B of take-or-pay deals and a $35.16B buyback now unlocked; the LPDDR6 automotive sampling adds a new product angle, Micron has beaten EPS estimates eight quarters running, and the stock rose about 10% over five sessions into Dec. 11.
+- **Bear:** Bernstein downgraded to Market Perform ($760) on Dec. 7, expecting NAND and DRAM prices to peak within a year; Citi cut its target to $1,000 from $1,300 on lower multiples, Deutsche Bank models a 15% drop in non-HBM DRAM prices in 2028, Goldman flags new capacity around 2028, BNP Paribas (Neutral) warns hyperscaler orders may exceed needs and TrendForce sees NAND contract prices starting to fall in early 2027. Coverage also cites peak-cycle margins, sensitivity to AI-spending doubts and a price still far below the June high.

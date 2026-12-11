@@ -4,18 +4,18 @@ ticker: VOO
 issuer: Vanguard
 aum: $969B
 expense_ratio: 0.03%
-return_ytd: 7.1
-return_1y: 7.3
-data_as_of: 2026-12-09
+return_ytd: 4.0
+return_1y: 3.5
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # VOO — Vanguard S&P 500 ETF
 
-> [!info] Snapshot (returns as of Dec 9, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** S&P 500 (about 500 of the largest US companies)  
 > **Issuer:** Vanguard · **Assets:** $969B · **Expense ratio:** 0.03%  
-> **Return:** +7.1% this year · +7.3% over 1 year (dividends reinvested)  
+> **Return:** +4.0% this year · +3.5% over 1 year (dividends reinvested)  
 > **Holdings:** 504 stocks · top 10 ≈ 38% of the fund
 
 ## Top 10 holdings
@@ -48,6 +48,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-12-11** — The S&P 500 fell 2.9% on Dec 10, its worst day in nearly three weeks, after sticky November inflation and a day after the Fed's rate hike; it edged up 0.3% to 7,066.17 on Dec 11 but lost 3.2% for the week. ([Dec 10](https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high), [Dec 11](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html))
 - **2026-11-13** — Took in about $17.6B in the week ended Nov 6, the largest inflow of any single ETF that week, as investors added to broad funds during the selloff, per TD Securities data cited by InvestmentNews. ([source](https://www.investmentnews.com/etfs/etf-flows-surge-54bn-as-stocks-sell-off-and-markets-go-247/268997))
 - **2026-11-06** — Reported fund assets fell back below $1 trillion, to about $961B, after the Nov 5 selloff. ([source](https://chartrow.com/lists/biggest-etfs))
 - **2026-11-05** — Reported fund assets moved back to about $1.00 trillion after the Nov 4 post-election rally (data before the Nov 5 selloff). ([source](https://chartrow.com/lists/biggest-etfs))
@@ -59,3 +60,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/voo/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)
+- [Daily total returns, dividends reinvested (IVV, VOO, SPY, VTI, QQQ)](https://totalrealreturns.com/n/VOO,IVV,SPY,VTI,QQQ)

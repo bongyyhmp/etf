@@ -2,20 +2,20 @@
 type: etf
 ticker: IVV
 issuer: BlackRock iShares
-aum: $831B
+aum: $803B
 expense_ratio: 0.03%
-return_ytd: 7.1
-return_1y: 7.3
-data_as_of: 2026-12-09
+return_ytd: 4.0
+return_1y: 3.5
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # IVV — iShares Core S&P 500 ETF
 
-> [!info] Snapshot (returns as of Dec 9, 2026; assets as of Dec 9)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets from iShares as of Dec 10)
 > **Tracks:** S&P 500  
-> **Issuer:** BlackRock iShares · **Assets:** $831B · **Expense ratio:** 0.03%  
-> **Return:** +7.1% this year · +7.3% over 1 year (dividends reinvested)  
+> **Issuer:** BlackRock iShares · **Assets:** $803B · **Expense ratio:** 0.03%  
+> **Return:** +4.0% this year · +3.5% over 1 year (dividends reinvested)  
 
 
 This fund tracks the same index as [[VOO]], so it holds the same stocks; the weights below come from IVV's own latest filing.
@@ -51,6 +51,7 @@ This fund tracks the same index as [[VOO]], so it holds the same stocks; the wei
 ## News log
 
 - *Updates are added here, newest first.*
+- **2026-12-11** — Investors pulled an estimated $8.41B (about 1.0% of assets) in the week ended Dec 4, the largest outflow among the 78 big ETFs Unusual Whales tracks, and another estimated $3.77B on Dec 9, per GuruFocus. The S&P 500 fell 2.9% on Dec 10, its worst day in nearly three weeks, after sticky November inflation and a day after the Fed's rate hike; it edged up 0.3% to 7,066.17 on Dec 11 but lost 3.2% for the week. ([flows](https://unusualwhales.com/news/etf-flows-us-stock-funds-outflows-ivv-qqq-smh-rsp-inflow-week-2026-12-08), [Dec 9](https://www.gurufocus.com/news/9252249/etf-activity-iwr-leads-inflows-as-ivv-spy-shed-on-wednesday), [Dec 10](https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high), [Dec 11](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html))
 - **2026-11-13** — Took in about $7.0B in the week ended Nov 6, per TD Securities data cited by InvestmentNews; VOO led all ETFs with $17.6B while SPY lost $7.0B. ([source](https://www.investmentnews.com/etfs/etf-flows-surge-54bn-as-stocks-sell-off-and-markets-go-247/268997))
 
 ## Sources
@@ -59,3 +60,4 @@ This fund tracks the same index as [[VOO]], so it holds the same stocks; the wei
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets, daily YTD return)](https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf-ivv)
 - [Daily total returns, dividends reinvested (IVV, QQQ, SCHD, VGT)](https://totalrealreturns.com/n/IVV,QQQ,SCHD,VXUS,VNQ,VGT,BND)
+- [Daily total returns, dividends reinvested (IVV, VOO, SPY, VTI, QQQ)](https://totalrealreturns.com/n/VOO,IVV,SPY,VTI,QQQ)

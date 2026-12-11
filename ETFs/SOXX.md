@@ -2,38 +2,38 @@
 type: etf
 ticker: SOXX
 issuer: BlackRock iShares
-aum: $38B
+aum: $36B
 expense_ratio: 0.33%
-return_ytd: 35.5
-return_1y: 43.3
-data_as_of: 2026-12-09
+return_ytd: 28.5
+return_1y: 22.5
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # SOXX — iShares Semiconductor ETF
 
-> [!info] Snapshot (YTD return and assets from iShares as of Dec 9, 2026; 1-year return from ChartRow as of Dec 3)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close, matching iShares' Dec 10 YTD figure; assets from iShares as of Dec 10)
 > **Tracks:** NYSE Semiconductor Index (30 US-listed chip companies)  
-> **Issuer:** BlackRock iShares · **Assets:** $38B · **Expense ratio:** 0.33%  
-> **Return:** +35.5% this year · +43.3% over 1 year (dividends reinvested)  
-> **Holdings:** 30 stocks · top 10 ≈ 61% of the fund
+> **Issuer:** BlackRock iShares · **Assets:** $36B · **Expense ratio:** 0.33%  
+> **Return:** +28.5% this year · +22.5% over 1 year (dividends reinvested)  
+> **Holdings:** 30 stocks · top 10 ≈ 62% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
-| 1 | [[AMD]] — Advanced Micro Devices | 9.8% |
-| 2 | [[MU]] — Micron Technology | 8.1% |
-| 3 | [[AVGO]] — Broadcom | 8.0% |
-| 4 | [[NVDA]] — NVIDIA | 7.4% |
-| 5 | [[TXN]] — Texas Instruments | 5.0% |
-| 6 | [[TSM]] — Taiwan Semiconductor (TSMC) | 4.9% |
-| 7 | [[NXPI]] — NXP Semiconductors | 4.6% |
-| 8 | [[ADI]] — Analog Devices | 4.5% |
-| 9 | [[MPWR]] — Monolithic Power Systems | 4.5% |
-| 10 | [[KLAC]] — KLA | 4.1% |
+| 1 | [[AVGO]] — Broadcom | 9.1% |
+| 2 | [[AMD]] — Advanced Micro Devices | 9.1% |
+| 3 | [[MU]] — Micron Technology | 7.8% |
+| 4 | [[INTC]] — Intel | 6.2% |
+| 5 | [[NVDA]] — NVIDIA | 6.0% |
+| 6 | [[TXN]] — Texas Instruments | 5.4% |
+| 7 | [[ADI]] — Analog Devices | 4.7% |
+| 8 | [[QCOM]] — Qualcomm | 4.7% |
+| 9 | [[NXPI]] — NXP Semiconductors | 4.5% |
+| 10 | [[MPWR]] — Monolithic Power Systems | 4.4% |
 
-*Holdings from the fund's Jun 30, 2026 SEC filing; weights estimated by ChartRow at Dec 3, 2026 prices (previously Nov 27). Same ten names; Micron moved up to #2 and NVIDIA slipped to #4, and NXP moved ahead of Analog Devices. KLA (4.13%) holds #10 just ahead of [[MRVL]] — Marvell (4.11%) and [[INTC]] — Intel (4.06%).*
+*Holdings and weights as of Dec 10, 2026 from Stock Analysis (data via Finnhub), cross-checked against Schwab's Dec 9 list, which has the same ten names (previously ChartRow estimates from the Jun 30 filing at Dec 3 prices). [[INTC]] — Intel (6.24%) and [[QCOM]] — Qualcomm (4.67%) are now in the top 10, and Broadcom (9.13%) edged past AMD (9.07%) for #1. [[KLAC]] — KLA (4.07%) slipped to #11 and [[TSM]] — Taiwan Semiconductor (3.13%) to #14, with [[MRVL]] — Marvell (3.59%) at #12.*
 
 ## Sector mix
 
@@ -41,6 +41,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-12-11** — Chip stocks whipsawed to end the week: the PHLX Semiconductor Index fell 4.7% to 8,794.95 on Dec 10 as a paused, Anthropic-linked data-center project and Nvidia's late quarterly filing revived AI-financing worries (holdings AMD -6.9% and Nvidia -5.5%, while Broadcom rose about 2% after its earnings beat), then jumped 4.24% to 9,167.84 on Dec 11, led by Broadcom (+8.7%) and Micron (+6.6%), with Nvidia up 1.6%. Separately, the fund took in an estimated $979M (about 2.8% of assets) in the week ended Dec 4, per Unusual Whales. ([Dec 10](https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey), [stocks](https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/), [Dec 11](https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026), [flows](https://unusualwhales.com/news/etf-flows-us-stock-funds-outflows-ivv-qqq-smh-rsp-inflow-week-2026-12-08))
 - **2026-12-07** — Chip stocks extended their slide: the PHLX Semiconductor Index was down about 4% in early-afternoon trading, more than twice the Nasdaq 100's drop, with holdings Micron (-7.7% midday, after a Bernstein downgrade on memory pricing), Intel (-5.9%), AMD (-5.2%) and Broadcom (-2.4%) lower; holding Nvidia closed down about 5.7% ahead of a Wednesday deadline for its delayed quarterly filing. ([source](https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/), [Nvidia](https://www.swissinfo.ch/eng/stocks-fall-as-pressure-on-nvidia-keeps-mounting:-markets-wrap/92497430))
 - **2026-12-04** — The PHLX Semiconductor Index sank 6.4% after a report that OpenAI is behind its Q4 revenue targets and a weak November jobs report; holdings AMD (-8.0%), Nvidia (-7.8%), Broadcom (-7.8%) and Intel (-7.2%) fell sharply, and after the close Nvidia said it could not file its quarterly report on time and had found material weaknesses in its financial controls. ([source](https://stockanalysis.com/news/stocks-fall-chip-selloff-openai-nvidia-jobs/))
 - **2026-12-03** — Chip stocks rebounded as the PHLX Semiconductor Index closed up about 3.9% even as Nvidia slipped 0.8% during Jensen Huang's Senate testimony; Micron (about +7% late, after a Goldman upgrade to Buy), AMD (about +6%), Intel and Texas Instruments (about +4% intraday) and NXP (about +8% late) were among the gainers. ([source](https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c), [stocks](https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/), [Nvidia](https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today))
@@ -62,7 +63,10 @@ tags: [etf]
 - **2026-10-30** — Fell about 8% as the semiconductor index slid roughly 7% in a chip rout triggered by Intel's weak Q4 guidance. ([source](https://finance.biggo.com/news/e843ba2b-1691-487d-b819-4b3f6dc2f1b9))
 
 ## Sources
-- [Fund holdings](https://chartrow.com/quote/soxx/holdings)
+- [Earlier holdings estimates (ChartRow)](https://chartrow.com/quote/soxx/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets)](https://www.ishares.com/us/products/239705/ishares-semiconductor-etf-soxx)
 - [BlackRock fund page (assets, holdings count)](https://www.blackrock.com/us/individual/products/239705/ishares-semiconductor-etf)
+- [Daily total returns, dividends reinvested (SOXX, SMH)](https://totalrealreturns.com/n/SOXX,SMH)
+- [Daily holdings (Stock Analysis)](https://stockanalysis.com/etf/SOXX/holdings/)
+- [Holdings cross-check (Schwab)](https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=soxx)

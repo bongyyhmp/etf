@@ -4,18 +4,18 @@ ticker: VGT
 issuer: Vanguard
 aum: $171B
 expense_ratio: 0.09%
-return_ytd: 11.9
-return_1y: 8.8
-data_as_of: 2026-12-09
+return_ytd: 7.4
+return_1y: 4.0
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # VGT — Vanguard Information Technology ETF
 
-> [!info] Snapshot (returns as of Dec 9, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** MSCI US IMI Information Technology 25/50  
 > **Issuer:** Vanguard · **Assets:** $171B · **Expense ratio:** 0.09%  
-> **Return:** +11.9% this year · +8.8% over 1 year (dividends reinvested)  
+> **Return:** +7.4% this year · +4.0% over 1 year (dividends reinvested)  
 > **Holdings:** 317 stocks · top 10 ≈ 63% of the fund
 
 ## Top 10 holdings
@@ -50,3 +50,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/vgt/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Daily total returns, dividends reinvested (IVV, QQQ, SCHD, VGT)](https://totalrealreturns.com/n/IVV,QQQ,SCHD,VXUS,VNQ,VGT,BND)
+- [Daily total returns, dividends reinvested (XLK, VGT)](https://totalrealreturns.com/n/XLK,VGT)

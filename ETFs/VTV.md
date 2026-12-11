@@ -4,18 +4,18 @@ ticker: VTV
 issuer: Vanguard
 aum: $192B
 expense_ratio: 0.03%
-return_ytd: 19.8
-return_1y: 20.7
-data_as_of: 2026-12-03
+return_ytd: 16.2
+return_1y: 16.4
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # VTV — Vanguard Value ETF
 
-> [!info] Snapshot (returns as of Dec 3, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** CRSP US Large Cap Value  
 > **Issuer:** Vanguard · **Assets:** $192B · **Expense ratio:** 0.03%  
-> **Return:** +19.8% this year · +20.7% over 1 year (dividends reinvested)  
+> **Return:** +16.2% this year · +16.4% over 1 year (dividends reinvested)  
 > **Holdings:** 306 stocks · top 10 ≈ 23% of the fund
 
 ## Top 10 holdings
@@ -54,3 +54,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/vtv/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Vanguard fee cut announcement (Feb 2, 2026)](https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-to-deliver-more-than-half-a-billion-in-expected-savings-to-investors-since-2025-020226.html)
+- [Daily total returns, dividends reinvested (VTV)](https://totalrealreturns.com/n/VTV)

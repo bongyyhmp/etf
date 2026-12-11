@@ -2,38 +2,38 @@
 type: etf
 ticker: SMH
 issuer: VanEck
-aum: $55B
+aum: $53B
 expense_ratio: 0.35%
-return_ytd: 21.1
-return_1y: 29.2
-data_as_of: 2026-12-09
+return_ytd: 14.8
+return_1y: 10.9
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # SMH — VanEck Semiconductor ETF
 
-> [!info] Snapshot (YTD return and assets from VanEck as of Dec 9, 2026; 1-year return from ChartRow as of Dec 3)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close, matching VanEck's Dec 10 YTD figure; assets and holdings from VanEck as of Dec 10)
 > **Tracks:** MVIS US Listed Semiconductor 25  
-> **Issuer:** VanEck · **Assets:** $55B · **Expense ratio:** 0.35%  
-> **Return:** +21.1% this year · +29.2% over 1 year (dividends reinvested)  
-> **Holdings:** 25 stocks · top 10 ≈ 67% of the fund
+> **Issuer:** VanEck · **Assets:** $53B · **Expense ratio:** 0.35%  
+> **Return:** +14.8% this year · +10.9% over 1 year (dividends reinvested)  
+> **Holdings:** 25 stocks · top 10 ≈ 68% of the fund
 
 ## Top 10 holdings
 
 | # | Stock | Weight |
 |---|---|---|
 | 1 | [[NVDA]] — NVIDIA | 15.7% |
-| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.6% |
-| 3 | [[AVGO]] — Broadcom | 6.5% |
+| 2 | [[TSM]] — Taiwan Semiconductor (TSMC) | 9.7% |
+| 3 | [[AVGO]] — Broadcom | 7.0% |
 | 4 | [[TXN]] — Texas Instruments | 6.5% |
-| 5 | [[AMD]] — Advanced Micro Devices | 5.6% |
+| 5 | [[AMD]] — Advanced Micro Devices | 5.5% |
 | 6 | [[ADI]] — Analog Devices | 4.9% |
 | 7 | [[MU]] — Micron Technology | 4.8% |
 | 8 | [[KLAC]] — KLA | 4.7% |
-| 9 | [[QCOM]] — Qualcomm | 4.6% |
-| 10 | [[ASML]] — ASML Holding | 4.5% |
+| 9 | [[ASML]] — ASML Holding | 4.5% |
+| 10 | [[QCOM]] — Qualcomm | 4.5% |
 
-*Holdings and weights from VanEck's daily fund holdings as of Dec 9, 2026 (previously ChartRow estimates from the Sep 30 filing at Dec 3 prices). Same ten names; Micron (4.76%) moved ahead of KLA (4.67%) to #7. SK hynix (4.46%) is #11, just behind ASML (4.51%), with [[AMAT]] — Applied Materials (4.14%) at #12. VanEck reports net assets of $55.5B, well below the $75B filing-based figure used before.*
+*Holdings and weights from VanEck's daily fund holdings as of Dec 10, 2026 (previously Dec 9). Same ten names; Broadcom's weight rose to 7.03% (from 6.5%), and ASML and Qualcomm are tied at 4.52%, with VanEck listing ASML first. VanEck reports net assets of $52.8B.*
 
 ## Sector mix
 
@@ -41,6 +41,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-12-11** — Chip stocks whipsawed to end the week: the PHLX Semiconductor Index fell 4.7% to 8,794.95 on Dec 10 as a paused, Anthropic-linked data-center project and Nvidia's late quarterly filing revived AI-financing worries (top holding Nvidia -5.5% and AMD -6.9%, while Broadcom rose about 2% after its earnings beat), then jumped 4.24% to 9,167.84 on Dec 11, led by Broadcom (+8.7%) and Micron (+6.6%), with Nvidia up 1.6%. Separately, investors pulled an estimated $3.83B (about 7.2% of assets) in the week ended Dec 4, the third-largest outflow among the 78 big ETFs Unusual Whales tracks. ([Dec 10](https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey), [stocks](https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/), [Dec 11](https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026), [flows](https://unusualwhales.com/news/etf-flows-us-stock-funds-outflows-ivv-qqq-smh-rsp-inflow-week-2026-12-08))
 - **2026-12-07** — Chip stocks extended their slide: the PHLX Semiconductor Index was down about 4% in early-afternoon trading, more than twice the Nasdaq 100's drop, with holdings Micron (-7.7% midday, after a Bernstein downgrade on memory pricing), Intel (-5.9%), AMD (-5.2%) and Broadcom (-2.4%) lower; top holding Nvidia closed down about 5.7% ahead of a Wednesday deadline for its delayed quarterly filing. ([source](https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/), [Nvidia](https://www.swissinfo.ch/eng/stocks-fall-as-pressure-on-nvidia-keeps-mounting:-markets-wrap/92497430))
 - **2026-12-04** — The PHLX Semiconductor Index sank 6.4% after a report that OpenAI is behind its Q4 revenue targets and a weak November jobs report; top holding Nvidia (-7.8%), AMD (-8.0%), Broadcom (-7.8%) and Intel (-7.2%) fell sharply, and after the close Nvidia said it could not file its quarterly report on time and had found material weaknesses in its financial controls. ([source](https://stockanalysis.com/news/stocks-fall-chip-selloff-openai-nvidia-jobs/))
 - **2026-12-03** — Chip stocks rebounded as the PHLX Semiconductor Index closed up about 3.9% even as Nvidia slipped 0.8% during Jensen Huang's Senate testimony; Micron (about +7% late, after a Goldman upgrade to Buy), AMD (about +6%), Intel and Texas Instruments (about +4% intraday) and NXP (about +8% late) were among the gainers. ([source](https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c), [stocks](https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/), [Nvidia](https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today))
@@ -66,3 +67,4 @@ tags: [etf]
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets, daily YTD return, daily holdings)](https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/overview/?ahp=bypass)
 - [Issuer daily holdings](https://www.vaneck.com/etf/equity/smh/holdings)
+- [Daily total returns, dividends reinvested (SOXX, SMH)](https://totalrealreturns.com/n/SOXX,SMH)

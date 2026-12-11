@@ -2,20 +2,20 @@
 type: etf
 ticker: SCHD
 issuer: Schwab
-aum: $124B
+aum: $121B
 expense_ratio: 0.06%
-return_ytd: 32.5
-return_1y: 33.7
-data_as_of: 2026-12-09
+return_ytd: 29.3
+return_1y: 28.7
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # SCHD — Schwab U.S. Dividend Equity ETF
 
-> [!info] Snapshot (as of Dec 9, 2026)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets and holdings from Schwab as of Dec 10)
 > **Tracks:** Dow Jones U.S. Dividend 100 (quality dividend payers)  
-> **Issuer:** Schwab · **Assets:** $124B · **Expense ratio:** 0.06%  
-> **Return:** +32.5% this year · +33.7% over 1 year (dividends reinvested)  
+> **Issuer:** Schwab · **Assets:** $121B · **Expense ratio:** 0.06%  
+> **Return:** +29.3% this year · +28.7% over 1 year (dividends reinvested)  
 > **Holdings:** 102 holdings · top 10 ≈ 41% of the fund
 
 ## Top 10 holdings
@@ -23,17 +23,17 @@ tags: [etf]
 | # | Stock | Weight |
 |---|---|---|
 | 1 | [[PG]] — Procter & Gamble | 4.7% |
-| 2 | [[TXN]] — Texas Instruments | 4.4% |
-| 3 | [[HD]] — Home Depot | 4.3% |
-| 4 | [[KO]] — Coca-Cola | 4.3% |
-| 5 | [[AMGN]] — Amgen | 4.3% |
+| 2 | [[HD]] — Home Depot | 4.3% |
+| 3 | [[KO]] — Coca-Cola | 4.3% |
+| 4 | [[AMGN]] — Amgen | 4.3% |
+| 5 | [[TXN]] — Texas Instruments | 4.2% |
 | 6 | [[CVX]] — Chevron | 4.0% |
 | 7 | [[COP]] — ConocoPhillips | 3.9% |
-| 8 | [[PEP]] — PepsiCo | 3.8% |
-| 9 | [[VZ]] — Verizon Communications | 3.8% |
-| 10 | [[ABT]] — Abbott Laboratories | 3.8% |
+| 8 | [[VZ]] — Verizon Communications | 3.8% |
+| 9 | [[PEP]] — PepsiCo | 3.8% |
+| 10 | [[ABT]] — Abbott Laboratories | 3.7% |
 
-*Holdings and weights from Schwab's daily fund holdings as of Dec 9, 2026 (previously Dec 3). Abbott Laboratories (3.75%) returned to the top 10 and [[QCOM]] — Qualcomm dropped out; Coca-Cola (4.29%) moved up to #4 and Verizon (3.80%) to #9.*
+*Holdings and weights from Schwab's daily fund holdings as of Dec 10, 2026 (previously Dec 9). Same ten names; Texas Instruments (4.24%) slipped from #2 to #5, and Verizon (3.83%) moved ahead of PepsiCo (3.82%) to #8.*
 
 ## Sector mix
 
@@ -59,3 +59,4 @@ tags: [etf]
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Issuer fund page (assets, daily holdings)](https://www.schwabassetmanagement.com/products/schd)
 - [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)
+- [Daily total returns, dividends reinvested (SPY, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,QQQ)

@@ -4,18 +4,18 @@ ticker: QQQ
 issuer: Invesco
 aum: $490B
 expense_ratio: 0.18%
-return_ytd: 6.8
-return_1y: 5.1
-data_as_of: 2026-12-09
+return_ytd: 3.3
+return_1y: 1.3
+data_as_of: 2026-12-10
 tags: [etf]
 ---
 
 # QQQ — Invesco QQQ Trust
 
-> [!info] Snapshot (returns as of Dec 9, 2026; assets from ChartRow, based on the latest fund filing)
+> [!info] Snapshot (Returns from TotalRealReturns as of the Dec 10, 2026 close; assets from ChartRow, based on the latest fund filing)
 > **Tracks:** Nasdaq-100 (100 largest non-financial Nasdaq companies)  
 > **Issuer:** Invesco · **Assets:** $490B · **Expense ratio:** 0.18%  
-> **Return:** +6.8% this year · +5.1% over 1 year (dividends reinvested)  
+> **Return:** +3.3% this year · +1.3% over 1 year (dividends reinvested)  
 > **Holdings:** 101 stocks · top 10 ≈ 50% of the fund
 
 ## Top 10 holdings
@@ -46,6 +46,7 @@ tags: [etf]
 
 ## News log
 
+- **2026-12-11** — Saw an estimated $3.92B outflow in the week ended Dec 4, per Unusual Whales, then an estimated $2.06B inflow on Dec 9, per GuruFocus. The Nasdaq Composite fell 3.0% on Dec 10 and rebounded 1.1% on Dec 11 as chip stocks led, ending the week down 2.5%. ([flows](https://unusualwhales.com/news/etf-flows-us-stock-funds-outflows-ivv-qqq-smh-rsp-inflow-week-2026-12-08), [Dec 9](https://www.gurufocus.com/news/9252249/etf-activity-iwr-leads-inflows-as-ivv-spy-shed-on-wednesday), [Dec 10](https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high), [Dec 11](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html))
 - **2026-12-04** — The Nasdaq 100 fell 2.6% as tech was the worst S&P 500 sector (-3.8%) amid AI worries tied to a report on OpenAI's revenue shortfall; holdings Nvidia and Broadcom both dropped 7.8% and AMD 8.0%. The index lost about another 1.6% on Dec 7 as Nvidia (about -5.7%) and Tesla (about -11%, after SpaceX merger talks ended) slid. ([source](https://stockanalysis.com/news/stocks-fall-chip-selloff-openai-nvidia-jobs/), [Dec 7](https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/), [close](https://www.swissinfo.ch/eng/stocks-fall-as-pressure-on-nvidia-keeps-mounting:-markets-wrap/92497430))
 - **2026-11-30** — Rose 1.10% to $658.15 as tech led the market higher on the last day of November, with the Nasdaq Composite up 1.4%; the fund still ended the month about 4.7% lower and about 13.4% below its Oct 6 record close. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026), [index](https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/))
 - **2026-11-27** — Rose 2.69% to $650.99 in the shortened Black Friday session, led by chip stocks, for a weekly gain of about 7%; the Nasdaq-100 closed up 2.61% at 26,726.39. ([source](https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026), [index](https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d), [week](https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026))
@@ -60,3 +61,4 @@ tags: [etf]
 - [Fund holdings](https://chartrow.com/quote/qqq/holdings)
 - [Assets, fees and returns](https://chartrow.com/lists/biggest-etfs)
 - [Daily total returns, dividends reinvested (S&P 500 funds, VTI, SCHD, QQQ)](https://totalrealreturns.com/n/SPY,SCHD,VOO,VTI,QQQ)
+- [Daily total returns, dividends reinvested (IVV, VOO, SPY, VTI, QQQ)](https://totalrealreturns.com/n/VOO,IVV,SPY,VTI,QQQ)

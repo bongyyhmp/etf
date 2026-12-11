@@ -3,8 +3,8 @@ type: stock
 ticker: QCOM
 company: Qualcomm
 sector: Technology
-held_by: [SMH, SCHD]
-updated: 2026-12-10
+held_by: [SOXX, SMH]
+updated: 2026-12-11
 tags: [stock]
 ---
 
@@ -18,11 +18,13 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 
 | ETF | Weight |
 |---|---|
-| [[SMH]] | 4.6% |
-| [[SCHD]] | below top 10 (dropped out in Schwab's Dec 9 holdings; was 3.9%) |
+| [[SOXX]] | 4.7% |
+| [[SMH]] | 4.5% |
 
 ## Recent news
 
+- **2026-12-11** — Qualcomm rose 2.43% to $155.65 as chip stocks rebounded (PHLX Semiconductor Index +4.24%), per 24/7 Wall St., which noted that Micron climbed despite memory-cost comments from Qualcomm's Nakul Duggal. ([source](https://247wallst.com/investing/2026/12/11/a-65-year-old-who-bought-1000-micron-shares-at-264-just-watched-it-shrug-off-a-qualcomm-warning-and-climb-7-heres-how-much-his-gain-has-grown/), [index](https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss))
+- **2026-12-10** — Qualcomm fell 5.6% to about $152 in a sector-wide selloff (30 of 32 large chipmakers fell), with no company news, per Trefis. At Barclays' tech conference, EVP Nakul Duggal said memory supply is not improving and prices remain very high, called 2027 a difficult memory year and expects some demand reduction, though he was not particularly worried about the auto business given long design cycles (ad-hoc-news, citing Stocktwits). ([source](https://www.trefis.com/stock/qcom/articles/634237/why-did-qualcomm-stock-fall/2026-12-11), [Duggal](https://www.ad-hoc-news.de/boerse/news/corporate-news/qualcomm-stock-duggal-warns-memory-costs-may-curb-demand/70666080))
 - **2026-12-09** — Qualcomm opened about 1.9% higher as chip stocks bounced ahead of the Fed decision (the chip index +1.6% at the open, Micron +8.4%), per Upstox. ([source](https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/))
 - **2026-12-08** — 24/7 Wall St. counted 24 Holds, 8 Buys and 2 Strong Buys with a consensus target near $185, and noted fiscal 2027 EPS estimates slipping to $9.62 from $10.18 over 90 days; Trefis said February's report will be the first test of management's forecast of more than $650M of first-quarter data-center sales, against a mid-single-digit drop in phone-chip revenue as Apple orders fade. ([source](https://247wallst.com/investing/2026/12/08/qualcomm-stock-could-gain-25-as-ai-demand-expands/), [Trefis](https://www.trefis.com/stock/qcom/articles/632112/what-will-decide-qualcomm-stock-over-the-next-six-months/2026-12-08))
 - **2026-12-07** — Qualcomm fell 3.7% to $155.93 with no specific catalyst, leaving it down 8.2% over a week and about 40% below its 52-week high (GuruFocus). ([source](https://www.gurufocus.com/news/9243104/qualcomm-inc-qcom-shares-fall-37-what-gf-score-of-86-tells-investors))
@@ -33,8 +35,6 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 - **2026-12-01** — Sonatus said it is working with Qualcomm to run in-vehicle AI on the Snapdragon Cockpit Elite platform, starting with detecting emerging vehicle-quality problems to cut warranty costs; Snapdragon Cockpit platforms are in more than 100M vehicles. ([source](https://www.just-auto.com/news/sonatus-partners-qualcomm-in-vehicle-ai/))
 - **2026-12-01** — Trefis said the roughly 13x trailing P/E is flattered by one unusually profitable March quarter and that on cash flow the stock (~$171) is priced near the market (~16x), with the outlook resting on whether auto and data-center growth offsets a stalling phone business; it pointed to the Feb. 2, 2027 report. ([source](https://www.trefis.com/stock/qcom/articles/630141/is-qualcomm-stock-a-buy-today-or-just-cheap-looking/2026-12-01))
 - **2026-11-30** — Qualcomm lagged a rising chip group, down 2.69% at $174.44 at 3:35 p.m. ET (S&P 500 +0.70%), per Finexus, which noted it was left off Morgan Stanley strategist Mike Wilson's new fresh-money buy list (which added Broadcom, TSMC, ASML and Lam Research) and cited worries about Apple's shift to in-house modems; a closing figure was not found. 24/7 Wall St. said the stock rose 8.8% in November through Friday. ([source](https://api.finexus.net/api/news/earnings/130702/html)) ([source](https://www.roic.ai/news/morgan-stanleys-wilson-says-correction-is-over-unveils-10-fresh-money-buys-11-30-2026)) ([source](https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/))
-- **2026-11-27** — Qualcomm gained in the shortened session: TradingKey logged a 4.33% rise and Trending Topics a 6.3% gain, while GuruFocus had it at $175.71 (+4.18%) at 10:54 a.m. ET as chip stocks rebounded and investors weighed the new executive awards tied to $250-$500 share-price hurdles; TradingKey also cited hopes for on-device AI upgrades and holiday premium-phone demand. ([source](https://www.tradingkey.com/news/market-movers/262325483-market-movers-qcom-20261127)) ([source](https://www.trendingtopics.eu/ai-stocks-black-friday-rally/)) ([source](https://www.tradingview.com/news/gurufocus:f4cf10215094b:0-qualcomm-stocks-climb-4-18-after-tying-ceo-award-to-500-share-price/))
-- **2026-11-25** — Qualcomm fell 4.5% to $157.54 in morning trading (session low $155.38) per Investing.com, which cited October PCE inflation of 3.8%, reports of new tariffs on trading partners including China (a key market for its Android customers) and a roughly 7% early chip-index drop; the index later recovered to close down 0.7% (Techi), and JournalArta put Qualcomm's close at $168.66, up 2.24% on below-average volume of about 14.1M shares. ([source](https://journalarta.com/en/2026/11/27/qualcomm-stock-climbs-to-168-66-as-chipmaker-sets-500-target-for-ceo/)) The board also approved long-term equity awards worth about $65M for CEO Cristiano Amon (~$50M) and CFO-COO Akash Palkhiwala (~$15M) to reward its diversification push (GuruFocus via Yahoo); Investing.com said the awards carry share-price hurdles up to $500. ([source](https://www.investing.com/news/stock-market-news/why-is-qualcomm-stock-sliding-today-93CH-5051127)) ([source](https://finance.yahoo.com/markets/stocks/articles/65-million-reason-why-qualcomm-115831855.html)) ([source](https://www.techi.com/chip-stocks-recover-early-slide-nasdaq-close-november-25/))
 
 ## Coming up
 
@@ -45,4 +45,4 @@ Designs chips and modems for smartphones, cars and PCs, and licenses wireless pa
 ## Bull case / bear case
 
 - **Bull:** Supporters (StoneX, TD Cowen, Rosenblatt Buy at $205, Daiwa at $200) cite fast non-handset growth: auto revenue up ~89% to a record $2B quarter (BMW win, Sonatus in-vehicle AI work), custom AI accelerators shipping to Amazon since October toward a $5B fiscal 2027 data-center goal and a $7B exit run rate (24/7 Wall St.), price increases reaching margins in the second half of fiscal 2027, licensing renewals locked in through fiscal 2030, a new $20B buyback authorization and a valuation near 15x forward earnings.
-- **Bear:** Most analysts are cautious (24/7 Wall St. counts 24 Holds; Barclays and BofA Sell, Bernstein Hold at $155) and fiscal 2027 EPS estimates have been cut; they point to a 26% handset revenue drop, the Apple modem wind-down, flat-to-lower 2027 phone shipments, memory-cost inflation and gross margin that fell every quarter of fiscal 2026 (Trefis), with data-center revenue resting on two customers and diluting margins early; the stock is about 40% below its 52-week high after -3.7% on Dec. 7.
+- **Bear:** Most analysts are cautious (24/7 Wall St. counts 24 Holds; Barclays and BofA Sell, Bernstein Hold at $155) and fiscal 2027 EPS estimates have been cut; they point to a 26% handset revenue drop, the Apple modem wind-down, flat-to-lower 2027 phone shipments, memory-cost inflation (EVP Nakul Duggal on Dec. 10 called 2027 a difficult memory year and expects some demand reduction) and gross margin that fell every quarter of fiscal 2026 (Trefis), with data-center revenue resting on two customers and diluting margins early; the stock is about 40% below its 52-week high after -3.7% on Dec. 7 and -5.6% on Dec. 10.
